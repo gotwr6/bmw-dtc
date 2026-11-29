@@ -1,0 +1,1175 @@
+[
+ {
+  "query": "sveiki, kreivai dirba motoras, jaucisai kad nedirba keli puodai",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "top": [
+   "P0204",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": true,
+  "conf": 0.138
+ },
+ {
+  "query": "kreivai dirba motoras, jauciasi kad nedirba keli puodai. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "top": [
+   "P0203",
+   "P0204",
+   "P0202"
+  ],
+  "abstain": true,
+  "conf": 0.133
+ },
+ {
+  "query": "turiu x5 e70 3.0d, važiuojant pardeda kratyti ir mirksėti variklio lemputė ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "top": [
+   "P0335",
+   "P0234",
+   "P0700"
+  ],
+  "abstain": false,
+  "conf": 0.196
+ },
+ {
+  "query": "važiuojant pradeda kratyti ir mirksėti variklio lemputė, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "top": [
+   "P0335",
+   "29CF",
+   "29CE"
+  ],
+  "abstain": false,
+  "conf": 0.187
+ },
+ {
+  "query": "sveiki, pirmas puodas nedirba, kratosi motoras",
+  "type": "symptom",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "top": [
+   "P0201",
+   "P0202",
+   "P0206"
+  ],
+  "abstain": false,
+  "conf": 0.159
+ },
+ {
+  "query": "sveiki, pirmas puodas nedirba, kratosi mootras",
+  "type": "symptom",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "top": [
+   "P0201",
+   "P0202",
+   "P0206"
+  ],
+  "abstain": false,
+  "conf": 0.169
+ },
+ {
+  "query": "keičiau žvakes bet 2 cilindras vis tiek nedega",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "top": [
+   "P0202",
+   "P0302",
+   "P0203"
+  ],
+  "abstain": false,
+  "conf": 0.202
+ },
+ {
+  "query": "mano e60 530i - keiciau zvakes bet 2 cilindras vis tiek nedega ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "top": [
+   "P0202",
+   "P0302",
+   "P0203"
+  ],
+  "abstain": false,
+  "conf": 0.18
+ },
+ {
+  "query": "Mano F10 520d - antras puodas nedirba, kratosi motoras",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "top": [
+   "P0202",
+   "P0201",
+   "P0206"
+  ],
+  "abstain": false,
+  "conf": 0.16
+ },
+ {
+  "query": "E87 118d: antras puodas nedirba, kratosi motoras ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "top": [
+   "P0202",
+   "P0201",
+   "P0206"
+  ],
+  "abstain": false,
+  "conf": 0.146
+ },
+ {
+  "query": "keičiau žvakes bet 3 cilindras vis tiek nedega",
+  "type": "symptom",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "top": [
+   "P0203",
+   "P0303",
+   "P0204"
+  ],
+  "abstain": false,
+  "conf": 0.207
+ },
+ {
+  "query": "keiciau vzakes bet 3 cilindras vis tiek nedega",
+  "type": "symptom",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "top": [
+   "P0203",
+   "P0204",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.22
+ },
+ {
+  "query": "F20 116i: trecias puodas nedirba, kratosi motoras, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "top": [
+   "P0203",
+   "29CF",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.171
+ },
+ {
+  "query": "trecias puodas nedirba, kratosi motoras ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "top": [
+   "P0203",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": false,
+  "conf": 0.179
+ },
+ {
+  "query": "turiu e46 318i, keičiau žvakes bet 4 cilindras vis tiek nedega ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "top": [
+   "P0204",
+   "P0304",
+   "P0203"
+  ],
+  "abstain": false,
+  "conf": 0.172
+ },
+ {
+  "query": "f30 320d: ketvirtas puodas nedirba, kratosi motoras, ar galmia važiuoti?",
+  "type": "symptom",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "top": [
+   "P0204",
+   "29D0",
+   "P0304"
+  ],
+  "abstain": false,
+  "conf": 0.212
+ },
+ {
+  "query": "ketvirtas puoads nedirba, kratosi motoras ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "top": [
+   "P0204",
+   "29D0",
+   "P0304"
+  ],
+  "abstain": false,
+  "conf": 0.219
+ },
+ {
+  "query": "keičiau žavkes bet 5 cilindras vis tiek nedega ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "top": [
+   "P0205",
+   "P0203",
+   "P0204"
+  ],
+  "abstain": false,
+  "conf": 0.196
+ },
+ {
+  "query": "turiu x3 f25 20d, penktas puodas nedirba, kratosi motoras, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "top": [
+   "P0205",
+   "29D1",
+   "P0203"
+  ],
+  "abstain": false,
+  "conf": 0.18
+ },
+ {
+  "query": "penktas puodas nedirba, kratsoi motoras, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "top": [
+   "P0205",
+   "29D1",
+   "P0203"
+  ],
+  "abstain": false,
+  "conf": 0.194
+ },
+ {
+  "query": "Sveiki, keiciau zvakes bet 6 cilindras vis tiek nedega",
+  "type": "symptom",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "top": [
+   "P0206",
+   "P0306",
+   "P0203"
+  ],
+  "abstain": false,
+  "conf": 0.191
+ },
+ {
+  "query": "sestas puodas nedirba, kratosi motoras ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "top": [
+   "P0206",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": false,
+  "conf": 0.166
+ },
+ {
+  "query": "utriu e60 530i, sestas puodas nedirba, kratosi motoras ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "top": [
+   "P0206",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": false,
+  "conf": 0.159
+ },
+ {
+  "query": "girdisi metalinis tarškėjimas spaudžiant gazą, trauka prastesnė. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0325"
+  ],
+  "top": [
+   "29F2",
+   "P0087",
+   "2FBF"
+  ],
+  "abstain": false,
+  "conf": 0.199
+ },
+ {
+  "query": "E46 318i: girdisi metalinis tarškėjimas spaudžiant gazą, trauka prastesnė. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0325"
+  ],
+  "top": [
+   "29F2",
+   "P0087",
+   "2FBF"
+  ],
+  "abstain": false,
+  "conf": 0.196
+ },
+ {
+  "query": "šaltma orui dyzelis ilgai suka starteriu, rūksta baltai, ar galima važiuoti?",
+  "type": "symptom",
+  "target": [
+   "P0380",
+   "P0670"
+  ],
+  "top": [
+   "P0335",
+   "29DC",
+   "P0380"
+  ],
+  "abstain": false,
+  "conf": 0.171
+ },
+ {
+  "query": "turiu f30 320d, mirksi spyruokles lempute ir sukniai pasileidzia. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0380",
+   "P0670"
+  ],
+  "top": [
+   "2FBF",
+   "P0380",
+   "P0300"
+  ],
+  "abstain": false,
+  "conf": 0.151
+ },
+ {
+  "query": "Turiu F10 520d, kažkur pučia oras pro šalį, variklis dirba liesai ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "top": [
+   "P0455",
+   "P0174",
+   "P2096"
+  ],
+  "abstain": true,
+  "conf": 0.114
+ },
+ {
+  "query": "Mano F20 116i - kazkur pucia oras pro sali, variklis dirba liesai, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "top": [
+   "P0174",
+   "P2096",
+   "P0203"
+  ],
+  "abstain": true,
+  "conf": 0.111
+ },
+ {
+  "query": "pasiurbia orą, tikriausiai kartreio vožtuvas, plaukioja apsukos",
+  "type": "symptom",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "top": [
+   "P0505",
+   "P0171",
+   "P0113"
+  ],
+  "abstain": false,
+  "conf": 0.179
+ },
+ {
+  "query": "ant laisvų šokinėja, galvoju kad vakuumo žarna praleidžia ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "top": [
+   "P0505",
+   "2FBF",
+   "P0455"
+  ],
+  "abstain": false,
+  "conf": 0.193
+ },
+ {
+  "query": "mano e60 530i - ant laisvu sokineja, galvoju kad vakuumo zarna praleidzia",
+  "type": "symptom",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "top": [
+   "P0505",
+   "2FBF",
+   "P0171"
+  ],
+  "abstain": false,
+  "conf": 0.202
+ },
+ {
+  "query": "turiu e60 530i, iš išmetimo smirdi nesudegęs kuras, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097"
+  ],
+  "top": [
+   "2D60",
+   "P0491",
+   "2AA1"
+  ],
+  "abstain": true,
+  "conf": 0.113
+ },
+ {
+  "query": "Mano E60 530i - is ismetimo smirdi nesudeges kuras. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097"
+  ],
+  "top": [
+   "2AA1",
+   "P0015",
+   "P0013"
+  ],
+  "abstain": false,
+  "conf": 0.149
+ },
+ {
+  "query": "e60 530i: hpfp problema, uzgesta ir meta avarini rezima ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1"
+  ],
+  "top": [
+   "P0606",
+   "P0102",
+   "2C57"
+  ],
+  "abstain": false,
+  "conf": 0.281
+ },
+ {
+  "query": "HPFP problema, uzgesta ir meta avarini erzima",
+  "type": "symptom",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1"
+  ],
+  "top": [
+   "P0606",
+   "P0102",
+   "29CC"
+  ],
+  "abstain": false,
+  "conf": 0.274
+ },
+ {
+  "query": "kuro rapmoje per didelis spaudimas",
+  "type": "symptom",
+  "target": [
+   "P0088"
+  ],
+  "top": [
+   "P0455",
+   "P0442",
+   "P0172"
+  ],
+  "abstain": false,
+  "conf": 0.266
+ },
+ {
+  "query": "turiu x5 e70 3.0d, kuro rampoje per didelis spaudimas, ar galima važiuoti?",
+  "type": "symptom",
+  "target": [
+   "P0088"
+  ],
+  "top": [
+   "P0087",
+   "P0088",
+   "29F2"
+  ],
+  "abstain": false,
+  "conf": 0.293
+ },
+ {
+  "query": "mano f10 520d - slėgio reguliatorius neleidžia nuleisti slėgio, ar galima važiuoti?",
+  "type": "symptom",
+  "target": [
+   "P0088"
+  ],
+  "top": [
+   "2FBF",
+   "P0088",
+   "2C57"
+  ],
+  "abstain": false,
+  "conf": 0.221
+ },
+ {
+  "query": "sveiki, slegio reguliatroius neleidzia nuleisti slegio",
+  "type": "symptom",
+  "target": [
+   "P0088"
+  ],
+  "top": [
+   "2FBF",
+   "P0088",
+   "29F2"
+  ],
+  "abstain": false,
+  "conf": 0.268
+ },
+ {
+  "query": "po oro filtro jutiklis kaltas, nėra traukos",
+  "type": "symptom",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103"
+  ],
+  "top": [
+   "258300",
+   "245700",
+   "P2002"
+  ],
+  "abstain": false,
+  "conf": 0.193
+ },
+ {
+  "query": "po oro filtro jutiklis kaltas, nėra traukos",
+  "type": "symptom",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103"
+  ],
+  "top": [
+   "258300",
+   "245700",
+   "P2002"
+  ],
+  "abstain": false,
+  "conf": 0.193
+ },
+ {
+  "query": "bmw e90 320i: oro temperatūros sensorius įsiurbime neveikia, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0113"
+  ],
+  "top": [
+   "P0116",
+   "P0113",
+   "P0118"
+  ],
+  "abstain": false,
+  "conf": 0.287
+ },
+ {
+  "query": "sveiki, oro temperaturos sensorius isiurbime neveikia ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0113"
+  ],
+  "top": [
+   "P0116",
+   "P0113",
+   "P0118"
+  ],
+  "abstain": false,
+  "conf": 0.296
+ },
+ {
+  "query": "boost per aukstas, wastegate uztsriges ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0234"
+  ],
+  "top": [
+   "30FF",
+   "2C57",
+   "120308"
+  ],
+  "abstain": false,
+  "conf": 0.331
+ },
+ {
+  "query": "turiu x5 e70 3.0d, boost per aukštas, wastegate užstrigęs. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0234"
+  ],
+  "top": [
+   "30FF",
+   "2C57",
+   "P0234"
+  ],
+  "abstain": false,
+  "conf": 0.319
+ },
+ {
+  "query": "Mano F30 320d - turbo douda per daug slėgio ir nukerta galią",
+  "type": "symptom",
+  "target": [
+   "P0234"
+  ],
+  "top": [
+   "2C57",
+   "120308",
+   "29F2"
+  ],
+  "abstain": false,
+  "conf": 0.2
+ },
+ {
+  "query": "Mano X5 E70 3.0d - turbo duoda per daug slegio ir nukerta galia. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0234"
+  ],
+  "top": [
+   "2C57",
+   "120308",
+   "29F2"
+  ],
+  "abstain": false,
+  "conf": 0.179
+ },
+ {
+  "query": "tuiru x5 e70 3.0d, turbina nebeduoda slegio, vaziuoja kaip atmosferinis, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308"
+  ],
+  "top": [
+   "28DE00",
+   "P0234",
+   "481A"
+  ],
+  "abstain": false,
+  "conf": 0.165
+ },
+ {
+  "query": "Sveiki, turbina nebeduoda slėgio, važiuoja kaip atmosferinis, ar galima važiuoti?",
+  "type": "symptom",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308"
+  ],
+  "top": [
+   "28DE00",
+   "P0234",
+   "P0299"
+  ],
+  "abstain": false,
+  "conf": 0.16
+ },
+ {
+  "query": "Sveiki, boost solenoidas neturi kontakto",
+  "type": "symptom",
+  "target": [
+   "P0045",
+   "2ABC"
+  ],
+  "top": [
+   "30FF",
+   "P0013",
+   "P0045"
+  ],
+  "abstain": false,
+  "conf": 0.173
+ },
+ {
+  "query": "BMW E90 320i: boost solenoidas neturi kontakto, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0045",
+   "2ABC"
+  ],
+  "top": [
+   "30FF",
+   "P0013",
+   "P0045"
+  ],
+  "abstain": false,
+  "conf": 0.155
+ },
+ {
+  "query": "F10 520d: alknūinis ir skirstymo velenai neatitinka, sunkiai užsiveda",
+  "type": "symptom",
+  "target": [
+   "P0016"
+  ],
+  "top": [
+   "2DA1",
+   "2D9F",
+   "2AA1"
+  ],
+  "abstain": false,
+  "conf": 0.43
+ },
+ {
+  "query": "alkuninis ir skirstymo velenai neatitinka, sunkiai uzsiveda, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "P0016"
+  ],
+  "top": [
+   "2DA1",
+   "2D9F",
+   "P0016"
+  ],
+  "abstain": false,
+  "conf": 0.438
+ },
+ {
+  "query": "Mano 335i 2008 m. - kolenvalo daviklis, motoras issijungia vaziuojant",
+  "type": "symptom",
+  "target": [
+   "P0335"
+  ],
+  "top": [
+   "P0234",
+   "P0335",
+   "P0700"
+  ],
+  "abstain": false,
+  "conf": 0.214
+ },
+ {
+  "query": "kolenvalo daviklis, motoras išsijungia važiuojant ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0335"
+  ],
+  "top": [
+   "P0234",
+   "P0335",
+   "P0700"
+  ],
+  "abstain": false,
+  "conf": 0.208
+ },
+ {
+  "query": "turiu 335i 2008 m., šaltam varikliui neveikia oro siurbliukas",
+  "type": "symptom",
+  "target": [
+   "P0491"
+  ],
+  "top": [
+   "2A7C",
+   "2A7A",
+   "P0030"
+  ],
+  "abstain": false,
+  "conf": 0.236
+ },
+ {
+  "query": "sveiki, šaltam varikliui neveikia oro siurbliukas",
+  "type": "symptom",
+  "target": [
+   "P0491"
+  ],
+  "top": [
+   "2A7C",
+   "2A7A",
+   "P0030"
+  ],
+  "abstain": false,
+  "conf": 0.251
+ },
+ {
+  "query": "Turiu E60 530i, sodziu jutiklis ismetime meta klaida, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "2BA100"
+  ],
+  "top": [
+   "2AA1",
+   "2D61",
+   "2D60"
+  ],
+  "abstain": false,
+  "conf": 0.16
+ },
+ {
+  "query": "Turiu 335i 2008 m., sodziu juitklis ismetime meta klaida ka daryti?",
+  "type": "symptom",
+  "target": [
+   "2BA100"
+  ],
+  "top": [
+   "2D61",
+   "P2463",
+   "P0130"
+  ],
+  "abstain": true,
+  "conf": 0.139
+ },
+ {
+  "query": "335i 2008 m.: ziema motoras nesusyla, pecius pucia vesiai",
+  "type": "symptom",
+  "target": [
+   "P0128",
+   "P0597"
+  ],
+  "top": [
+   "P0491",
+   "P0016",
+   "P0117"
+  ],
+  "abstain": true,
+  "conf": 0.074
+ },
+ {
+  "query": "mano 335i 2008 m. - ziema motoras nesusyla, pecius pucia vesiai ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0128",
+   "P0597"
+  ],
+  "top": [
+   "P0491",
+   "P0455",
+   "P0016"
+  ],
+  "abstain": true,
+  "conf": 0.069
+ },
+ {
+  "query": "mano e87 118d - borto tinkle mazai voltu ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0562"
+  ],
+  "top": [
+   "P0563",
+   "P0562",
+   "P0500"
+  ],
+  "abstain": false,
+  "conf": 0.17
+ },
+ {
+  "query": "borto tinkle mazai voltu",
+  "type": "symptom",
+  "target": [
+   "P0562"
+  ],
+  "top": [
+   "P0563",
+   "P0562",
+   "P0500"
+  ],
+  "abstain": false,
+  "conf": 0.205
+ },
+ {
+  "query": "F30 320d: ikrovimas per didelis",
+  "type": "symptom",
+  "target": [
+   "P0563"
+  ],
+  "top": [
+   "P0455",
+   "245700",
+   "P0563"
+  ],
+  "abstain": false,
+  "conf": 0.196
+ },
+ {
+  "query": "Sveiki, ikrovimas per didelis",
+  "type": "symptom",
+  "target": [
+   "P0563"
+  ],
+  "top": [
+   "P0455",
+   "245700",
+   "P0563"
+  ],
+  "abstain": false,
+  "conf": 0.183
+ },
+ {
+  "query": "sugedo motoro smegenys, kas cia gaeltu buti?",
+  "type": "symptom",
+  "target": [
+   "P0606"
+  ],
+  "top": [
+   "P0491",
+   "P0203",
+   "29CF"
+  ],
+  "abstain": true,
+  "conf": 0.093
+ },
+ {
+  "query": "Sveiki, sugedo motoro smegenys",
+  "type": "symptom",
+  "target": [
+   "P0606"
+  ],
+  "top": [
+   "P2002",
+   "P0134",
+   "P0171"
+  ],
+  "abstain": true,
+  "conf": 0.093
+ },
+ {
+  "query": "skaitytuvas nemato variklio kompiuterio. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "U0100"
+  ],
+  "top": [
+   "P0597",
+   "P0101",
+   "P0299"
+  ],
+  "abstain": true,
+  "conf": 0.136
+ },
+ {
+  "query": "F10 520d: skaitytuvas nemato variklio kompiuterio ką daryti?",
+  "type": "symptom",
+  "target": [
+   "U0100"
+  ],
+  "top": [
+   "P0597",
+   "P0299",
+   "P0171"
+  ],
+  "abstain": true,
+  "conf": 0.132
+ },
+ {
+  "query": "rysio klaida su mtooro bloku",
+  "type": "symptom",
+  "target": [
+   "U0100"
+  ],
+  "top": [
+   "U0121",
+   "U0100",
+   "P0606"
+  ],
+  "abstain": false,
+  "conf": 0.226
+ },
+ {
+  "query": "sveiki, ryšio klaida su motoro bloku. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "U0100"
+  ],
+  "top": [
+   "U0121",
+   "U0100",
+   "P0606"
+  ],
+  "abstain": false,
+  "conf": 0.171
+ },
+ {
+  "query": "mano e60 530i - abs modulis neatsako per magistrale, kas cia agletu buti?",
+  "type": "symptom",
+  "target": [
+   "U0121"
+  ],
+  "top": [
+   "U0100",
+   "P0442",
+   "U0121"
+  ],
+  "abstain": false,
+  "conf": 0.163
+ },
+ {
+  "query": "turiu e46 318i, abs modulis neatsako per magistralę ką daryti?",
+  "type": "symptom",
+  "target": [
+   "U0121"
+  ],
+  "top": [
+   "U0100",
+   "P0442",
+   "U0121"
+  ],
+  "abstain": false,
+  "conf": 0.174
+ },
+ {
+  "query": "f10 520d: dega abs ir dsc po stebules keitimo",
+  "type": "symptom",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "top": [
+   "U0121",
+   "C0040",
+   "C0035"
+  ],
+  "abstain": false,
+  "conf": 0.259
+ },
+ {
+  "query": "Mano 335i 2008 m. - dega ABS ir DSC po stebulės keitimo",
+  "type": "symptom",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "top": [
+   "U0121",
+   "C0040",
+   "C0035"
+  ],
+  "abstain": false,
+  "conf": 0.249
+ },
+ {
+  "query": "X5 E70 3.0d: kur yra salono filtras",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "245800",
+   "P2002",
+   "P0087"
+  ],
+  "abstain": false,
+  "conf": 0.211
+ },
+ {
+  "query": "truiu x3 f25 20d, kur yra salono filtras, ar galima važiuoti?",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "481A",
+   "P2002",
+   "245700"
+  ],
+  "abstain": false,
+  "conf": 0.183
+ },
+ {
+  "query": "kaip atnauijnti navigacijos žemėlapius",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "P0597",
+   "P0325",
+   "P0015"
+  ],
+  "abstain": false,
+  "conf": 0.151
+ },
+ {
+  "query": "kaip atnaujinti navigacijos zemelapius",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "P0597",
+   "P0325",
+   "P0015"
+  ],
+  "abstain": false,
+  "conf": 0.146
+ }
+]

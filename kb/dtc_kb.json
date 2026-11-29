@@ -1,0 +1,3475 @@
+[
+ {
+  "code": "P0300",
+  "aliases": [
+   "29CC"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_multi",
+  "title": "Atsitiktiniai arba keli uždegimo praleidimai",
+  "description": "Variklio valdymo blokas užfiksavo degimo praleidimus keliuose cilindruose arba jų negali priskirti vienam cilindrui.",
+  "symptoms": [
+   "variklis dreba ir trūkčioja",
+   "nelygios laisvosios apsukos",
+   "mirksi variklio kontrolinė lemputė",
+   "silpnesnė trauka"
+  ],
+  "causes": [
+   "nusidėvėjusios uždegimo žvakės",
+   "silpnos uždegimo ritės",
+   "oro nuotėkis įsiurbimo kolektoriuje",
+   "per mažas kuro slėgis",
+   "užsiteršę purkštukai"
+  ],
+  "actions": [
+   "nuskaityti, ar kartu nėra konkretaus cilindro kodų (P0301–P0306)",
+   "patikrinti kuro slėgį ir oro nuotėkį",
+   "apžiūrėti žvakes ir rites"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0087",
+   "P0171"
+  ]
+ },
+ {
+  "code": "29CC",
+  "aliases": [
+   "P0300"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_multi",
+  "title": "Uždegimo praleidimai keliuose cilindruose (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimus keliuose cilindruose. Tai BMW atitikmuo bendram kodui P0300.",
+  "symptoms": [
+   "variklis dreba ir trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "uždegimo žvakės ir ritės",
+   "kuro slėgio problema",
+   "oro nuotėkis",
+   "purkštukai"
+  ],
+  "actions": [
+   "pirmiausia patikrinti kuro sistemos kodus (29DC, 29F2)",
+   "sukeisti rites tarp cilindrų ir stebėti, ar gedimas keliauja"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "BMW DME kodų sąrašas (revue-technique-auto.fr)",
+  "related": [
+   "29DC",
+   "29F2"
+  ]
+ },
+ {
+  "code": "P0301",
+  "aliases": [
+   "29CD"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl1",
+  "title": "Uždegimo praleidimas 1 cilindre",
+  "description": "Variklio valdymo blokas užfiksavo, kad pirmame cilindre mišinys dega netolygiai arba visai neužsidega.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "dreba laisvosiomis apsukomis",
+   "mirksi variklio lemputė",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "1 cilindro uždegimo žvakė",
+   "1 cilindro uždegimo ritė",
+   "1 cilindro purkštukas",
+   "mažas kompresijos slėgis"
+  ],
+  "actions": [
+   "sukeisti 1 cilindro ritę su gretimu cilindru ir patikrinti, ar klaida persikelia",
+   "patikrinti žvakę ir jos tarpelį",
+   "jei klaida lieka tame pačiame cilindre, matuoti kompresiją"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0201"
+  ]
+ },
+ {
+  "code": "29CD",
+  "aliases": [
+   "P0301"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl1",
+  "title": "Uždegimo praleidimas 1 cilindre (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimą pirmame cilindre. BMW atitikmuo bendram kodui P0301.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "1 cilindro uždegimo žvakė",
+   "1 cilindro ritė",
+   "1 cilindro purkštukas (N54 dažnai)"
+  ],
+  "actions": [
+   "sukeisti 1 cilindro ritę su gretimu",
+   "pakeisti žvakes",
+   "N54 varikliui patikrinti purkštuką"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0302",
+  "aliases": [
+   "29CE"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl2",
+  "title": "Uždegimo praleidimas 2 cilindre",
+  "description": "Variklio valdymo blokas užfiksavo, kad antrame cilindre mišinys dega netolygiai arba visai neužsidega.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "dreba laisvosiomis apsukomis",
+   "mirksi variklio lemputė",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "2 cilindro uždegimo žvakė",
+   "2 cilindro uždegimo ritė",
+   "2 cilindro purkštukas",
+   "mažas kompresijos slėgis"
+  ],
+  "actions": [
+   "sukeisti 2 cilindro ritę su gretimu cilindru ir patikrinti, ar klaida persikelia",
+   "patikrinti žvakę ir jos tarpelį",
+   "jei klaida lieka tame pačiame cilindre, matuoti kompresiją"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0202"
+  ]
+ },
+ {
+  "code": "29CE",
+  "aliases": [
+   "P0302"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl2",
+  "title": "Uždegimo praleidimas 2 cilindre (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimą antrame cilindre. BMW atitikmuo bendram kodui P0302.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "2 cilindro uždegimo žvakė",
+   "2 cilindro ritė",
+   "2 cilindro purkštukas (N54 dažnai)"
+  ],
+  "actions": [
+   "sukeisti 2 cilindro ritę su gretimu",
+   "pakeisti žvakes",
+   "N54 varikliui patikrinti purkštuką"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0303",
+  "aliases": [
+   "29CF"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl3",
+  "title": "Uždegimo praleidimas 3 cilindre",
+  "description": "Variklio valdymo blokas užfiksavo, kad trečiame cilindre mišinys dega netolygiai arba visai neužsidega.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "dreba laisvosiomis apsukomis",
+   "mirksi variklio lemputė",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "3 cilindro uždegimo žvakė",
+   "3 cilindro uždegimo ritė",
+   "3 cilindro purkštukas",
+   "mažas kompresijos slėgis"
+  ],
+  "actions": [
+   "sukeisti 3 cilindro ritę su gretimu cilindru ir patikrinti, ar klaida persikelia",
+   "patikrinti žvakę ir jos tarpelį",
+   "jei klaida lieka tame pačiame cilindre, matuoti kompresiją"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0203"
+  ]
+ },
+ {
+  "code": "29CF",
+  "aliases": [
+   "P0303"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl3",
+  "title": "Uždegimo praleidimas 3 cilindre (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimą trečiame cilindre. BMW atitikmuo bendram kodui P0303.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "3 cilindro uždegimo žvakė",
+   "3 cilindro ritė",
+   "3 cilindro purkštukas (N54 dažnai)"
+  ],
+  "actions": [
+   "sukeisti 3 cilindro ritę su gretimu",
+   "pakeisti žvakes",
+   "N54 varikliui patikrinti purkštuką"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0304",
+  "aliases": [
+   "29D0"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl4",
+  "title": "Uždegimo praleidimas 4 cilindre",
+  "description": "Variklio valdymo blokas užfiksavo, kad ketvirtame cilindre mišinys dega netolygiai arba visai neužsidega.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "dreba laisvosiomis apsukomis",
+   "mirksi variklio lemputė",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "4 cilindro uždegimo žvakė",
+   "4 cilindro uždegimo ritė",
+   "4 cilindro purkštukas",
+   "mažas kompresijos slėgis"
+  ],
+  "actions": [
+   "sukeisti 4 cilindro ritę su gretimu cilindru ir patikrinti, ar klaida persikelia",
+   "patikrinti žvakę ir jos tarpelį",
+   "jei klaida lieka tame pačiame cilindre, matuoti kompresiją"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0204"
+  ]
+ },
+ {
+  "code": "29D0",
+  "aliases": [
+   "P0304"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl4",
+  "title": "Uždegimo praleidimas 4 cilindre (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimą ketvirtame cilindre. BMW atitikmuo bendram kodui P0304.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "4 cilindro uždegimo žvakė",
+   "4 cilindro ritė",
+   "4 cilindro purkštukas (N54 dažnai)"
+  ],
+  "actions": [
+   "sukeisti 4 cilindro ritę su gretimu",
+   "pakeisti žvakes",
+   "N54 varikliui patikrinti purkštuką"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0305",
+  "aliases": [
+   "29D1"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl5",
+  "title": "Uždegimo praleidimas 5 cilindre",
+  "description": "Variklio valdymo blokas užfiksavo, kad penktame cilindre mišinys dega netolygiai arba visai neužsidega.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "dreba laisvosiomis apsukomis",
+   "mirksi variklio lemputė",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "5 cilindro uždegimo žvakė",
+   "5 cilindro uždegimo ritė",
+   "5 cilindro purkštukas",
+   "mažas kompresijos slėgis"
+  ],
+  "actions": [
+   "sukeisti 5 cilindro ritę su gretimu cilindru ir patikrinti, ar klaida persikelia",
+   "patikrinti žvakę ir jos tarpelį",
+   "jei klaida lieka tame pačiame cilindre, matuoti kompresiją"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0205"
+  ]
+ },
+ {
+  "code": "29D1",
+  "aliases": [
+   "P0305"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl5",
+  "title": "Uždegimo praleidimas 5 cilindre (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimą penktame cilindre. BMW atitikmuo bendram kodui P0305.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "5 cilindro uždegimo žvakė",
+   "5 cilindro ritė",
+   "5 cilindro purkštukas (N54 dažnai)"
+  ],
+  "actions": [
+   "sukeisti 5 cilindro ritę su gretimu",
+   "pakeisti žvakes",
+   "N54 varikliui patikrinti purkštuką"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0306",
+  "aliases": [
+   "29D2"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl6",
+  "title": "Uždegimo praleidimas 6 cilindre",
+  "description": "Variklio valdymo blokas užfiksavo, kad šeštame cilindre mišinys dega netolygiai arba visai neužsidega.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "dreba laisvosiomis apsukomis",
+   "mirksi variklio lemputė",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "6 cilindro uždegimo žvakė",
+   "6 cilindro uždegimo ritė",
+   "6 cilindro purkštukas",
+   "mažas kompresijos slėgis"
+  ],
+  "actions": [
+   "sukeisti 6 cilindro ritę su gretimu cilindru ir patikrinti, ar klaida persikelia",
+   "patikrinti žvakę ir jos tarpelį",
+   "jei klaida lieka tame pačiame cilindre, matuoti kompresiją"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0206"
+  ]
+ },
+ {
+  "code": "29D2",
+  "aliases": [
+   "P0306"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_cyl6",
+  "title": "Uždegimo praleidimas 6 cilindre (BMW)",
+  "description": "BMW DME užfiksavo degimo praleidimą šeštame cilindre. BMW atitikmuo bendram kodui P0306.",
+  "symptoms": [
+   "variklis trūkčioja",
+   "mirksi variklio lemputė",
+   "galia gali būti apribota"
+  ],
+  "causes": [
+   "6 cilindro uždegimo žvakė",
+   "6 cilindro ritė",
+   "6 cilindro purkštukas (N54 dažnai)"
+  ],
+  "actions": [
+   "sukeisti 6 cilindro ritę su gretimu",
+   "pakeisti žvakes",
+   "N54 varikliui patikrinti purkštuką"
+  ],
+  "severity": 3,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "29D9",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "misfire_lowfuel",
+  "title": "Uždegimo praleidimas esant mažam kuro lygiui bake",
+  "description": "Degimo praleidimas užfiksuotas tuo metu, kai bake buvo labai mažai kuro, todėl kuro siurblys galėjo įsiurbti oro.",
+  "symptoms": [
+   "trūkčiojo, kai degė kuro rezervo lemputė",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "važiavimas su beveik tuščiu baku"
+  ],
+  "actions": [
+   "įpilti kuro",
+   "ištrinti klaidą ir stebėti, ar kartojasi"
+  ],
+  "severity": 1,
+  "engines": [
+   "N52",
+   "N54",
+   "N55"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0325",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "knock_sensor",
+  "title": "Detonacijos jutiklio 1 grandinė (1 cilindrų eilė)",
+  "description": "Valdymo blokas negauna tinkamo signalo iš detonacijos jutiklio, todėl apsaugai vėlina uždegimą.",
+  "symptoms": [
+   "silpnesnė trauka",
+   "didesnės sąnaudos",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "pažeistas jutiklio laidas ar jungtis",
+   "sugedęs jutiklis",
+   "netinkamas priveržimo momentas"
+  ],
+  "actions": [
+   "patikrinti jungtį ir laidus",
+   "matuoti jutiklio varžą",
+   "keičiant laikytis priveržimo momento"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0380",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DDE",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "glow_plugs",
+  "title": "Kaitinimo žvakių grandinė A",
+  "description": "Dyzelinio variklio valdymo blokas aptiko kaitinimo žvakių grandinės gedimą.",
+  "symptoms": [
+   "sunkiai užsiveda šaltas",
+   "balti dūmai po užvedimo",
+   "mirksi kaitinimo spiralės lemputė"
+  ],
+  "causes": [
+   "perdegusi kaitinimo žvakė",
+   "kaitinimo valdymo blokas",
+   "pažeisti laidai"
+  ],
+  "actions": [
+   "matuoti kiekvienos žvakės varžą",
+   "patikrinti kaitinimo bloką"
+  ],
+  "severity": 1,
+  "engines": [
+   "N47",
+   "N57",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0670"
+  ]
+ },
+ {
+  "code": "P0670",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DDE",
+  "system": "Uždegimas ir kaitinimas",
+  "concept": "glow_plugs",
+  "title": "Kaitinimo žvakių valdymo bloko grandinė",
+  "description": "Sutrikęs ryšys arba valdymas tarp variklio bloko ir kaitinimo žvakių valdymo bloko.",
+  "symptoms": [
+   "sunkiai užsiveda šaltame ore",
+   "kaitinimo lemputė"
+  ],
+  "causes": [
+   "sugedęs kaitinimo valdymo blokas",
+   "jungties korozija",
+   "saugiklis"
+  ],
+  "actions": [
+   "patikrinti saugiklį ir maitinimą",
+   "patikrinti bloko jungtį"
+  ],
+  "severity": 1,
+  "engines": [
+   "N47",
+   "N57",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0380"
+  ]
+ },
+ {
+  "code": "P0171",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "lean_mixture",
+  "title": "Per liesas mišinys (1 cilindrų eilė)",
+  "description": "Ilgalaikė kuro korekcija pasiekė ribą: į variklį patenka per daug oro arba per mažai kuro.",
+  "symptoms": [
+   "nelygios laisvosios apsukos",
+   "trūkčiojimas įsibėgėjant",
+   "švilpimas iš variklio skyriaus"
+  ],
+  "causes": [
+   "oro nuotėkis (vakuumo žarnos, karterio ventiliacijos vožtuvas)",
+   "nešvarus arba sugedęs oro masės matuoklis",
+   "silpnas kuro siurblys",
+   "nuotėkis išmetimo kolektoriuje prieš lambda zondą"
+  ],
+  "actions": [
+   "dūmų testu ieškoti oro nuotėkio",
+   "BMW varikliuose patikrinti karterio ventiliacijos vožtuvą ir alyvos pylimo dangtelį",
+   "patikrinti kuro slėgį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0174",
+   "P0101"
+  ]
+ },
+ {
+  "code": "P0174",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "lean_mixture",
+  "title": "Per liesas mišinys (2 cilindrų eilė)",
+  "description": "Antroje cilindrų eilėje kuro korekcija pasiekė ribą dėl per lieso mišinio.",
+  "symptoms": [
+   "nelygios apsukos",
+   "silpnesnė trauka"
+  ],
+  "causes": [
+   "oro nuotėkis",
+   "oro masės matuoklis",
+   "kuro slėgis"
+  ],
+  "actions": [
+   "jei kartu yra P0171, ieškoti bendros priežasties: oro nuotėkio arba kuro slėgio"
+  ],
+  "severity": 2,
+  "engines": [
+   "V8 ir V12 benzininiai (N62, N63)"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0171"
+  ]
+ },
+ {
+  "code": "P0172",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "rich_mixture",
+  "title": "Per riebus mišinys (1 cilindrų eilė)",
+  "description": "Kuro korekcija pasiekė ribą, nes mišinyje per daug kuro.",
+  "symptoms": [
+   "benzino kvapas išmetamosiose dujose",
+   "juodi dūmai",
+   "padidėjusios kuro sąnaudos"
+  ],
+  "causes": [
+   "nesandarus purkštukas",
+   "per didelis kuro slėgis",
+   "sugedęs lambda zondas",
+   "užsikimšęs oro filtras"
+  ],
+  "actions": [
+   "patikrinti purkštukų sandarumą",
+   "patikrinti lambda zondo signalą"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0175"
+  ]
+ },
+ {
+  "code": "P0175",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "rich_mixture",
+  "title": "Per riebus mišinys (2 cilindrų eilė)",
+  "description": "Antroje cilindrų eilėje mišinyje per daug kuro.",
+  "symptoms": [
+   "benzino kvapas",
+   "didelės sąnaudos"
+  ],
+  "causes": [
+   "purkštukai",
+   "lambda zondas",
+   "kuro slėgio reguliavimas"
+  ],
+  "actions": [
+   "patikrinti, ar kartu nėra P0172"
+  ],
+  "severity": 2,
+  "engines": [
+   "V8 ir V12 benzininiai (N62, N63)"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0172"
+  ]
+ },
+ {
+  "code": "P2096",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "lean_mixture",
+  "title": "Korekcija po katalizatoriaus: per liesas (1 eilė)",
+  "description": "Antrasis lambda zondas už katalizatoriaus rodo, kad mišinys liesas, ir papildoma korekcija pasiekė ribą.",
+  "symptoms": [
+   "dažnai be juntamų simptomų",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "nuotėkis išmetimo sistemoje",
+   "senstantis pirmasis lambda zondas",
+   "oro nuotėkis įsiurbime"
+  ],
+  "actions": [
+   "patikrinti išmetimo sistemos sandarumą prieš zondus",
+   "palyginti abiejų zondų signalus"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P2097",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "rich_mixture",
+  "title": "Korekcija po katalizatoriaus: per riebus (1 eilė)",
+  "description": "Antrasis lambda zondas už katalizatoriaus rodo riebų mišinį.",
+  "symptoms": [
+   "dažnai be simptomų",
+   "kartais sieros kvapas"
+  ],
+  "causes": [
+   "lambda zondas",
+   "nesandarūs purkštukai",
+   "katalizatoriaus būklė"
+  ],
+  "actions": [
+   "patikrinti lambda zondų signalus"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0087",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_low_pressure",
+  "title": "Per žemas kuro slėgis rampoje",
+  "description": "Kuro slėgis aukšto slėgio rampoje yra mažesnis už reikalingą.",
+  "symptoms": [
+   "sunkiai užsiveda",
+   "trūkčioja spaudžiant akceleratorių",
+   "variklio galia sumažinta"
+  ],
+  "causes": [
+   "silpnas žemo slėgio kuro siurblys bake",
+   "aukšto slėgio kuro siurblys",
+   "užsikimšęs kuro filtras",
+   "slėgio jutiklis"
+  ],
+  "actions": [
+   "matuoti žemo slėgio sistemą prieš keičiant aukšto slėgio siurblį",
+   "patikrinti kuro filtrą"
+  ],
+  "severity": 3,
+  "engines": [
+   "N54",
+   "N55",
+   "N20",
+   "N47",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "29DC",
+   "29F2"
+  ]
+ },
+ {
+  "code": "P0088",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_high_pressure",
+  "title": "Per aukštas kuro slėgis rampoje",
+  "description": "Kuro slėgis rampoje viršija leistiną ribą.",
+  "symptoms": [
+   "nelygus darbas",
+   "galia sumažinta",
+   "kartais užgęsta"
+  ],
+  "causes": [
+   "slėgio reguliavimo vožtuvas",
+   "rampos slėgio jutiklis",
+   "valdymo bloko programinė įranga"
+  ],
+  "actions": [
+   "patikrinti rampos slėgio jutiklio signalą",
+   "patikrinti slėgio reguliavimo vožtuvą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54",
+   "N55",
+   "N47",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "29DC",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_low_pressure",
+  "title": "Purškimo išjungimas cilindre: per žemas aukšto slėgio sistemos slėgis",
+  "description": "DME išjungė purškimą, nes aukšto slėgio kuro sistemoje slėgis per mažas. Dažnai kartu būna 2FBF, 29F1, 29F2 ir uždegimo praleidimų kodai.",
+  "symptoms": [
+   "ilgai sukasi starteris",
+   "trūkčioja ir dingsta galia",
+   "pranešimas apie sumažintą variklio galią"
+  ],
+  "causes": [
+   "aukšto slėgio kuro siurblys (HPFP)",
+   "žemo slėgio siurblys bake",
+   "slėgio jutiklis ar jo laidai"
+  ],
+  "actions": [
+   "vykdyti BMW aukšto slėgio sistemos testą",
+   "išmatuoti žemo slėgio sistemą manometru",
+   "patikrinti, ar DME programinė įranga atnaujinta"
+  ],
+  "severity": 3,
+  "engines": [
+   "N54"
+  ],
+  "source": "NHTSA PE08032 / BMW SI dėl HPFP",
+  "related": [
+   "2FBF",
+   "29F2",
+   "29F1",
+   "P0087"
+  ]
+ },
+ {
+  "code": "2FBF",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_low_pressure",
+  "title": "Kuro slėgis leidžiant purškimą: per žemas",
+  "description": "Užvedimo metu, kai DME leidžia pradėti purškimą, kuro slėgis buvo per mažas.",
+  "symptoms": [
+   "ilgai užsiveda",
+   "ypač užvedant karštą variklį"
+  ],
+  "causes": [
+   "aukšto slėgio kuro siurblys",
+   "DME programinė įranga",
+   "žemo slėgio sistema"
+  ],
+  "actions": [
+   "atnaujinti DME programinę įrangą",
+   "patikrinti HPFP pagal BMW testą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "BMW SI B12 55 06; NHTSA PE08032",
+  "related": [
+   "29DC"
+  ]
+ },
+ {
+  "code": "29F1",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_low_pressure",
+  "title": "Aukštas kuro slėgis: signalas netikėtinas",
+  "description": "Aukšto slėgio jutiklio rodmuo neatitinka laukiamo pagal darbo režimą.",
+  "symptoms": [
+   "trūkčiojimas",
+   "sunkus užvedimas"
+  ],
+  "causes": [
+   "aukšto slėgio jutiklis",
+   "HPFP",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jutiklio jungtį",
+   "vykdyti aukšto slėgio testą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "NHTSA PE08032",
+  "related": [
+   "29DC",
+   "29F2"
+  ]
+ },
+ {
+  "code": "29F2",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_low_pressure",
+  "title": "Aukštas kuro slėgis: slėgis nukrito žemiau ribos",
+  "description": "Slėgis aukšto slėgio rampoje nukrito žemiau leistinos ribos.",
+  "symptoms": [
+   "galia sumažinta",
+   "trūkčioja spaudžiant gazą"
+  ],
+  "causes": [
+   "žemo slėgio siurblys bake",
+   "aukšto slėgio siurblys"
+  ],
+  "actions": [
+   "pirma patikrinti žemo slėgio pusę, tada HPFP"
+  ],
+  "severity": 3,
+  "engines": [
+   "N54"
+  ],
+  "source": "NHTSA PE08032",
+  "related": [
+   "29DC"
+  ]
+ },
+ {
+  "code": "2AAF",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "fuel_low_pressure",
+  "title": "Kuro siurblio valdymo tikėtinumas: integralinė dalis už ribų",
+  "description": "Kuro siurblio valdymo reguliatoriaus integralinė dalis išėjo už ribų. Jei tai vienintelis kodas, BMW nurodo, kad tai dažnai DME jautrumas, o ne žemo slėgio sistemos gedimas.",
+  "symptoms": [
+   "dažnai be simptomų",
+   "kartais kartu su uždegimo praleidimais"
+  ],
+  "causes": [
+   "DME diagnostikos jautrumas",
+   "žemo slėgio kuro sistema (tik jei yra kitų kodų)"
+  ],
+  "actions": [
+   "jei tai vienintelis kodas, dalių nekeisti",
+   "jei kartu yra 29DC ar uždegimo kodai, diagnozuoti kuro sistemą"
+  ],
+  "severity": 1,
+  "engines": [
+   "N54"
+  ],
+  "source": "BMW SI B13 05 09",
+  "related": [
+   "29DC"
+  ]
+ },
+ {
+  "code": "P0201",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "injector_cyl1",
+  "title": "Purkštuko grandinė / atvira grandinė, 1 cilindras",
+  "description": "Valdymo blokas aptiko pirmame cilindro purkštuko elektros grandinės gedimą: nutrūkęs laidas, trumpasis jungimas arba sugedusi apvija.",
+  "symptoms": [
+   "1 cilindras nedirba",
+   "variklis dreba",
+   "variklio lemputė",
+   "silpna trauka"
+  ],
+  "causes": [
+   "1 cilindro purkštuko jungtis",
+   "pažeistas laidas",
+   "sugedęs purkštukas"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "matuoti purkštuko varžą",
+   "patikrinti laidus iki valdymo bloko"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0301"
+  ]
+ },
+ {
+  "code": "P0202",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "injector_cyl2",
+  "title": "Purkštuko grandinė / atvira grandinė, 2 cilindras",
+  "description": "Valdymo blokas aptiko antrame cilindro purkštuko elektros grandinės gedimą: nutrūkęs laidas, trumpasis jungimas arba sugedusi apvija.",
+  "symptoms": [
+   "2 cilindras nedirba",
+   "variklis dreba",
+   "variklio lemputė",
+   "silpna trauka"
+  ],
+  "causes": [
+   "2 cilindro purkštuko jungtis",
+   "pažeistas laidas",
+   "sugedęs purkštukas"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "matuoti purkštuko varžą",
+   "patikrinti laidus iki valdymo bloko"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0302"
+  ]
+ },
+ {
+  "code": "P0203",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "injector_cyl3",
+  "title": "Purkštuko grandinė / atvira grandinė, 3 cilindras",
+  "description": "Valdymo blokas aptiko trečiame cilindro purkštuko elektros grandinės gedimą: nutrūkęs laidas, trumpasis jungimas arba sugedusi apvija.",
+  "symptoms": [
+   "3 cilindras nedirba",
+   "variklis dreba",
+   "variklio lemputė",
+   "silpna trauka"
+  ],
+  "causes": [
+   "3 cilindro purkštuko jungtis",
+   "pažeistas laidas",
+   "sugedęs purkštukas"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "matuoti purkštuko varžą",
+   "patikrinti laidus iki valdymo bloko"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0303"
+  ]
+ },
+ {
+  "code": "P0204",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "injector_cyl4",
+  "title": "Purkštuko grandinė / atvira grandinė, 4 cilindras",
+  "description": "Valdymo blokas aptiko ketvirtame cilindro purkštuko elektros grandinės gedimą: nutrūkęs laidas, trumpasis jungimas arba sugedusi apvija.",
+  "symptoms": [
+   "4 cilindras nedirba",
+   "variklis dreba",
+   "variklio lemputė",
+   "silpna trauka"
+  ],
+  "causes": [
+   "4 cilindro purkštuko jungtis",
+   "pažeistas laidas",
+   "sugedęs purkštukas"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "matuoti purkštuko varžą",
+   "patikrinti laidus iki valdymo bloko"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0304"
+  ]
+ },
+ {
+  "code": "P0205",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "injector_cyl5",
+  "title": "Purkštuko grandinė / atvira grandinė, 5 cilindras",
+  "description": "Valdymo blokas aptiko penktame cilindro purkštuko elektros grandinės gedimą: nutrūkęs laidas, trumpasis jungimas arba sugedusi apvija.",
+  "symptoms": [
+   "5 cilindras nedirba",
+   "variklis dreba",
+   "variklio lemputė",
+   "silpna trauka"
+  ],
+  "causes": [
+   "5 cilindro purkštuko jungtis",
+   "pažeistas laidas",
+   "sugedęs purkštukas"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "matuoti purkštuko varžą",
+   "patikrinti laidus iki valdymo bloko"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0305"
+  ]
+ },
+ {
+  "code": "P0206",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Kuro sistema ir mišinys",
+  "concept": "injector_cyl6",
+  "title": "Purkštuko grandinė / atvira grandinė, 6 cilindras",
+  "description": "Valdymo blokas aptiko šeštame cilindro purkštuko elektros grandinės gedimą: nutrūkęs laidas, trumpasis jungimas arba sugedusi apvija.",
+  "symptoms": [
+   "6 cilindras nedirba",
+   "variklis dreba",
+   "variklio lemputė",
+   "silpna trauka"
+  ],
+  "causes": [
+   "6 cilindro purkštuko jungtis",
+   "pažeistas laidas",
+   "sugedęs purkštukas"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "matuoti purkštuko varžą",
+   "patikrinti laidus iki valdymo bloko"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0306"
+  ]
+ },
+ {
+  "code": "P0101",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "maf",
+  "title": "Oro masės matuoklio (MAF) diapazonas / veikimas",
+  "description": "Oro masės matuoklio signalas neatitinka pagal apsukas ir apkrovą apskaičiuoto oro kiekio.",
+  "symptoms": [
+   "silpna trauka",
+   "trūkčioja",
+   "dyzelyje juodi dūmai"
+  ],
+  "causes": [
+   "nešvarus matuoklis",
+   "oro nuotėkis po matuoklio",
+   "užsikimšęs oro filtras"
+  ],
+  "actions": [
+   "patikrinti oro žarnas tarp matuoklio ir droselio",
+   "palyginti matuoklio rodmenis su norma"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0171"
+  ]
+ },
+ {
+  "code": "P0102",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "maf",
+  "title": "Oro masės matuoklio (MAF) grandinė: žemas signalas",
+  "description": "Oro masės matuoklio signalas per žemas arba jo nėra.",
+  "symptoms": [
+   "užgęsta po užvedimo",
+   "silpna trauka",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "atjungta jungtis",
+   "nutrūkęs laidas",
+   "sugedęs matuoklis"
+  ],
+  "actions": [
+   "patikrinti jungtį ir maitinimą",
+   "matuoti signalo įtampą"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0103",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "maf",
+  "title": "Oro masės matuoklio (MAF) grandinė: aukštas signalas",
+  "description": "Oro masės matuoklio signalas per aukštas.",
+  "symptoms": [
+   "nelygus darbas",
+   "riebus mišinys"
+  ],
+  "causes": [
+   "trumpasis jungimas į maitinimą",
+   "sugedęs matuoklis"
+  ],
+  "actions": [
+   "patikrinti laidus",
+   "pakeisti matuoklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0106",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "map_sensor",
+  "title": "Įsiurbimo kolektoriaus slėgio (MAP) jutiklio diapazonas / veikimas",
+  "description": "Įsiurbimo kolektoriaus slėgio jutiklio rodmuo netikėtinas.",
+  "symptoms": [
+   "nelygios apsukos",
+   "silpna trauka"
+  ],
+  "causes": [
+   "jutiklis",
+   "vakuumo nuotėkis",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jutiklio rodmenį išjungus variklį (turi būti artimas atmosferos slėgiui)"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "195002",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "map_sensor",
+  "title": "Diferencinio slėgio (įsiurbimo kolektoriaus slėgio) jutiklis",
+  "description": "N20 ir N26 varikliuose užfiksuotas įsiurbimo kolektoriaus slėgio jutiklio gedimas.",
+  "symptoms": [
+   "variklio lemputė",
+   "kartais galia sumažinta"
+  ],
+  "causes": [
+   "įsiurbimo kolektoriaus slėgio jutiklis"
+  ],
+  "actions": [
+   "vykdyti testą ISTA programa",
+   "pakeisti jutiklį pagal BMW nurodymą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N20",
+   "N26"
+  ],
+  "source": "BMW SI B12 01 15",
+  "related": []
+ },
+ {
+  "code": "P0113",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "iat",
+  "title": "Įsiurbiamo oro temperatūros jutiklis: aukštas signalas",
+  "description": "Įsiurbiamo oro temperatūros jutiklio signalas per aukštas, dažniausiai dėl atviros grandinės.",
+  "symptoms": [
+   "dažnai be simptomų",
+   "sunkesnis užvedimas šaltame ore"
+  ],
+  "causes": [
+   "atjungta jungtis",
+   "nutrūkęs laidas",
+   "sugedęs jutiklis"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "palyginti rodmenį su lauko temperatūra"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0234",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "overboost",
+  "title": "Turbokompresoriaus perpūtimas",
+  "description": "Pripūtimo slėgis viršijo leistiną ribą.",
+  "symptoms": [
+   "staiga dingsta trauka važiuojant",
+   "įsijungia avarinis režimas"
+  ],
+  "causes": [
+   "užstrigęs apėjimo vožtuvas (wastegate)",
+   "valdymo vožtuvas",
+   "slėgio jutiklis",
+   "programinės įrangos keitimai (tiuningas)"
+  ],
+  "actions": [
+   "patikrinti wastegate valdymą",
+   "patikrinti vakuumo žarnas"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54",
+   "N55",
+   "N20",
+   "N47",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0299",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "underboost",
+  "title": "Turbokompresoriaus nepakankamas pripūtimas",
+  "description": "Pripūtimo slėgis mažesnis už reikiamą.",
+  "symptoms": [
+   "nėra traukos",
+   "švilpimas",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "oro nuotėkis tarp turbinos ir variklio (interkulerio žarnos)",
+   "nusidėvėjęs turbokompresorius",
+   "wastegate vožtuvas",
+   "vakuumo sistema"
+  ],
+  "actions": [
+   "dūmų testu tikrinti pripūtimo traktą",
+   "patikrinti wastegate"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54",
+   "N55",
+   "N20",
+   "N47",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "30FF",
+   "2C57"
+  ]
+ },
+ {
+  "code": "30FF",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "underboost",
+  "title": "Turbokompresorius: per žemas pripūtimo slėgis",
+  "description": "N54 variklio DME nustatė, kad pripūtimo slėgis nepasiekia tikslinio.",
+  "symptoms": [
+   "silpna trauka",
+   "nelygios apsukos",
+   "barška wastegate"
+  ],
+  "causes": [
+   "wastegate vožtuvų tarpai",
+   "boost valdymo solenoidai",
+   "oro nuotėkis",
+   "slėgio jutiklis"
+  ],
+  "actions": [
+   "dūmų testas",
+   "patikrinti boost solenoidus",
+   "patikrinti wastegate"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "bendruomenės šaltinis (bmwtuning.co), ne BMW SI",
+  "related": [
+   "P0299"
+  ]
+ },
+ {
+  "code": "2C57",
+  "aliases": [
+   "120308"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "underboost",
+  "title": "Pripūtimo slėgio reguliavimas: slėgis per žemas (tikėtinumas)",
+  "description": "N55 DME nustatė, kad realus pripūtimo slėgis per žemas, ir gali įjungti avarinį režimą.",
+  "symptoms": [
+   "avarinis režimas",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "nuotėkis pripūtimo trakte",
+   "wastegate",
+   "turbokompresorius"
+  ],
+  "actions": [
+   "pirmiausia diagnozuoti kitus DME kodus (kuro slėgis, alkūninio veleno jutiklis)",
+   "dūmų testas"
+  ],
+  "severity": 2,
+  "engines": [
+   "N55"
+  ],
+  "source": "BMW SI B12 16 11",
+  "related": []
+ },
+ {
+  "code": "120308",
+  "aliases": [
+   "2C57"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "underboost",
+  "title": "Pripūtimo slėgio reguliavimas: slėgis per žemas (F serija)",
+  "description": "F serijos N55 atitikmuo kodui 2C57.",
+  "symptoms": [
+   "avarinis režimas",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "nuotėkis pripūtimo trakte",
+   "wastegate",
+   "turbokompresorius"
+  ],
+  "actions": [
+   "dūmų testas",
+   "patikrinti kitus DME kodus"
+  ],
+  "severity": 2,
+  "engines": [
+   "N55"
+  ],
+  "source": "BMW SI B12 16 11",
+  "related": []
+ },
+ {
+  "code": "3100",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "underboost",
+  "title": "Pripūtimo reguliavimas išjungtas: slėgio kėlimas uždraustas",
+  "description": "Antrinis N54 kodas: DME uždraudė kelti pripūtimo slėgį, dažniausiai po VANOS gedimo.",
+  "symptoms": [
+   "labai silpna trauka",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "pirminis gedimas kitoje sistemoje (dažniausiai VANOS 2A82 / 2A87)"
+  ],
+  "actions": [
+   "diagnozuoti pirminį kodą, tada ištrinti 3100"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "BMW SI B11 02 08",
+  "related": [
+   "2A82",
+   "2A87"
+  ]
+ },
+ {
+  "code": "P0045",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "boost_control_electrical",
+  "title": "Turbokompresoriaus pripūtimo valdymo grandinė A / atvira grandinė",
+  "description": "Aptiktas pripūtimo valdymo vožtuvo (solenoido) elektros grandinės gedimas.",
+  "symptoms": [
+   "galia sumažinta",
+   "nėra pripūtimo"
+  ],
+  "causes": [
+   "solenoido jungtis",
+   "laidai",
+   "sugedęs solenoidas"
+  ],
+  "actions": [
+   "matuoti solenoido varžą",
+   "patikrinti jungtį"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54",
+   "N55",
+   "N47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "2ABC",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "boost_control_electrical",
+  "title": "Pripūtimo slėgio jutiklis: elektros gedimas",
+  "description": "Pripūtimo slėgio jutiklio elektros grandinės gedimas.",
+  "symptoms": [
+   "galia sumažinta",
+   "netolygus pripūtimas"
+  ],
+  "causes": [
+   "jutiklio jungtis",
+   "laidai",
+   "sugedęs jutiklis"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "patikrinti 5 V maitinimą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "P0505",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Oro tiekimas ir pripūtimas",
+  "concept": "idle",
+  "title": "Laisvųjų apsukų valdymo sistema",
+  "description": "Laisvosios apsukos nesilaiko tikslinės reikšmės.",
+  "symptoms": [
+   "apsukos šokinėja",
+   "užgęsta sustojus",
+   "per aukštos laisvosios apsukos"
+  ],
+  "causes": [
+   "nešvari droselinė sklendė",
+   "oro nuotėkis",
+   "laisvųjų apsukų vožtuvas"
+  ],
+  "actions": [
+   "išvalyti droselį ir atlikti adaptaciją",
+   "ieškoti oro nuotėkio"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0010",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "Įsiurbimo skirstymo veleno reguliatoriaus grandinė (1 eilė)",
+  "description": "Įsiurbimo veleno reguliavimo (VANOS) solenoido elektros grandinės gedimas.",
+  "symptoms": [
+   "nelygios laisvosios apsukos",
+   "silpna trauka apačioje"
+  ],
+  "causes": [
+   "VANOS solenoido jungtis",
+   "sugedęs solenoidas",
+   "laidai"
+  ],
+  "actions": [
+   "matuoti solenoido varžą",
+   "patikrinti jungtį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0011",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "Įsiurbimo velenas per daug paankstintas arba sistemos veikimas (1 eilė)",
+  "description": "Įsiurbimo skirstymo veleno padėtis neatitinka tikslinės: velenas per daug paankstintas arba reguliatorius nespėja.",
+  "symptoms": [
+   "nelygios apsukos",
+   "silpna trauka",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "sena ar netinkama alyva",
+   "užsikimšęs VANOS solenoido filtras",
+   "VANOS mechanizmas",
+   "ištempta grandinė"
+  ],
+  "actions": [
+   "patikrinti alyvos lygį ir būklę",
+   "išvalyti arba pakeisti VANOS solenoidą"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0012",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "Įsiurbimo velenas per daug pavėlintas (1 eilė)",
+  "description": "Įsiurbimo skirstymo velenas lieka pavėlintoje padėtyje.",
+  "symptoms": [
+   "silpna trauka",
+   "nelygios apsukos"
+  ],
+  "causes": [
+   "VANOS solenoidas",
+   "alyvos slėgis",
+   "VANOS mechanizmas"
+  ],
+  "actions": [
+   "patikrinti alyvą",
+   "patikrinti solenoidą"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0013",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "Išmetimo skirstymo veleno reguliatoriaus grandinė (1 eilė)",
+  "description": "Išmetimo veleno VANOS solenoido elektros grandinės gedimas.",
+  "symptoms": [
+   "nelygios apsukos",
+   "silpna trauka"
+  ],
+  "causes": [
+   "solenoido jungtis",
+   "sugedęs solenoidas"
+  ],
+  "actions": [
+   "matuoti solenoido varžą"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0014",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "Išmetimo velenas per daug paankstintas arba sistemos veikimas (1 eilė)",
+  "description": "Išmetimo skirstymo veleno padėtis neatitinka tikslinės.",
+  "symptoms": [
+   "nelygios apsukos",
+   "silpna trauka"
+  ],
+  "causes": [
+   "alyvos būklė",
+   "VANOS solenoidas",
+   "VANOS mechanizmas"
+  ],
+  "actions": [
+   "patikrinti alyvą",
+   "sukeisti įsiurbimo ir išmetimo solenoidus vietomis ir stebėti, ar gedimas persikelia"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0015",
+  "aliases": [
+   "2A87"
+  ],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "Išmetimo velenas per daug pavėlintas (1 eilė)",
+  "description": "Išmetimo skirstymo velenas lieka pavėlintas. MSV80 DME (N51/N52) šį gedimą kaupia kaip 2A87.",
+  "symptoms": [
+   "silpna trauka",
+   "nelygios apsukos",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "VANOS solenoidas",
+   "išmetimo VANOS mechanizmas",
+   "išmetimo veleno padėties jutiklis"
+  ],
+  "actions": [
+   "sukeisti solenoidus vietomis",
+   "jei gedimas lieka, tikrinti jutiklį ir VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N51",
+   "N52"
+  ],
+  "source": "SAE J2012-DA; e90post.com (MSV80 atitikmuo)",
+  "related": []
+ },
+ {
+  "code": "2A82",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "VANOS įsiurbimas: užstrigęs mechaniškai",
+  "description": "Įsiurbimo velenas vėluoja arba nepasiekia tikslinės padėties. DME gali apriboti galią ir parodyti pranešimą; N54 varikliui kartu gali būti 3100.",
+  "symptoms": [
+   "sumažinta galia",
+   "pranešimas prietaisų skydelyje",
+   "po variklio išjungimo ir užvedimo dažnai vėl veikia normaliai"
+  ],
+  "causes": [
+   "VANOS solenoidas",
+   "alyvos tiekimas į VANOS",
+   "guolių juosta ir stačiakampiai žiedai ant veleno"
+  ],
+  "actions": [
+   "atlikti BMW testo planą",
+   "keisti VANOS solenoidus, alyvą ir filtrą",
+   "velenų nekeisti: BMW nurodo keisti tik guolių juostą ir žiedus, jei reikia"
+  ],
+  "severity": 2,
+  "engines": [
+   "N52",
+   "N54"
+  ],
+  "source": "BMW SI B11 02 08",
+  "related": [
+   "3100"
+  ]
+ },
+ {
+  "code": "2A87",
+  "aliases": [
+   "P0015"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "VANOS išmetimas: užstrigęs mechaniškai",
+  "description": "Išmetimo velenas vėluoja arba nepasiekia tikslinės padėties. MSV80 DME šis kodas atitinka P0015.",
+  "symptoms": [
+   "sumažinta galia",
+   "pranešimas prietaisų skydelyje",
+   "nelygios apsukos"
+  ],
+  "causes": [
+   "VANOS solenoidas",
+   "alyvos tiekimas į VANOS",
+   "išmetimo VANOS mechanizmas"
+  ],
+  "actions": [
+   "atlikti BMW testo planą",
+   "keisti VANOS solenoidus, alyvą ir filtrą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N52",
+   "N54"
+  ],
+  "source": "BMW SI B11 02 08",
+  "related": [
+   "3100"
+  ]
+ },
+ {
+  "code": "2A7C",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "VANOS įsiurbimas: šalto užvedimo metu",
+  "description": "Šalto užvedimo metu įsiurbimo VANOS nepasiekė reikiamos padėties.",
+  "symptoms": [
+   "barškesys po šalto užvedimo",
+   "nelygios apsukos šaltam varikliui"
+  ],
+  "causes": [
+   "VANOS mechanizmas",
+   "alyvos klampumas",
+   "VANOS solenoidas"
+  ],
+  "actions": [
+   "patikrinti alyvos specifikaciją",
+   "patikrinti VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "2A7A",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "VANOS išmetimas: šalto užvedimo metu",
+  "description": "Šalto užvedimo metu išmetimo VANOS nepasiekė reikiamos padėties.",
+  "symptoms": [
+   "barškesys po šalto užvedimo",
+   "nelygios apsukos šaltam varikliui"
+  ],
+  "causes": [
+   "VANOS mechanizmas",
+   "alyvos klampumas",
+   "VANOS solenoidas"
+  ],
+  "actions": [
+   "patikrinti alyvą",
+   "patikrinti išmetimo VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "2D5A",
+  "aliases": [
+   "130104"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "VANOS įsiurbimas: valdymo klaida, velenas užstrigęs",
+  "description": "DME nustatė, kad įsiurbimo velenas užstrigęs ir nereaguoja į valdymą.",
+  "symptoms": [
+   "variklio lemputė",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "sugedęs VANOS mechanizmas",
+   "atsilaisvinę ar nutrūkę VANOS varžtai"
+  ],
+  "actions": [
+   "patikrinti VANOS mechanizmo varžtus",
+   "keisti VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12; SI B12 15 13",
+  "related": []
+ },
+ {
+  "code": "2D5B",
+  "aliases": [
+   "130108"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "VANOS įsiurbimas: valdymo klaida, padėtis nepasiekta",
+  "description": "Įsiurbimo velenas nepasiekia tikslinės padėties.",
+  "symptoms": [
+   "variklio lemputė",
+   "nelygus darbas"
+  ],
+  "causes": [
+   "VANOS mechanizmas",
+   "solenoidas",
+   "alyvos slėgis"
+  ],
+  "actions": [
+   "vykdyti ISTA testą",
+   "patikrinti VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "2D60",
+  "aliases": [
+   "130304"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "VANOS išmetimas: valdymo klaida, velenas užstrigęs",
+  "description": "Išmetimo velenas užstrigęs ir nereaguoja į valdymą.",
+  "symptoms": [
+   "variklio lemputė",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "sugedęs VANOS mechanizmas",
+   "atsilaisvinę VANOS varžtai"
+  ],
+  "actions": [
+   "patikrinti VANOS varžtus",
+   "keisti išmetimo VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "2D61",
+  "aliases": [
+   "130308"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "VANOS išmetimas: valdymo klaida, padėtis nepasiekta",
+  "description": "Išmetimo velenas nepasiekia tikslinės padėties.",
+  "symptoms": [
+   "variklio lemputė",
+   "nelygus darbas"
+  ],
+  "causes": [
+   "VANOS mechanizmas",
+   "solenoidas"
+  ],
+  "actions": [
+   "vykdyti ISTA testą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "130104",
+  "aliases": [
+   "2D5A"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "VANOS įsiurbimas: valdymo klaida, velenas užstrigęs (F serija)",
+  "description": "F serijos atitikmuo kodui 2D5A.",
+  "symptoms": [
+   "variklio lemputė",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "VANOS mechanizmas",
+   "VANOS varžtai"
+  ],
+  "actions": [
+   "keisti VANOS mechanizmą pagal BMW instrukciją 11 36 046"
+  ],
+  "severity": 2,
+  "engines": [
+   "F serija (pvz. F10, F25, F30)"
+  ],
+  "source": "BMW SI B12 15 13",
+  "related": []
+ },
+ {
+  "code": "130108",
+  "aliases": [
+   "2D5B"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "intake_vanos",
+  "title": "VANOS įsiurbimas: valdymo klaida, padėtis nepasiekta (F serija)",
+  "description": "F serijos atitikmuo kodui 2D5B.",
+  "symptoms": [
+   "variklio lemputė",
+   "nelygus darbas",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "VANOS solenoidas",
+   "VANOS mechanizmas",
+   "alyvos tiekimas"
+  ],
+  "actions": [
+   "vykdyti ISTA testą",
+   "keisti solenoidą arba mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "F serija (pvz. F10, F25, F30)"
+  ],
+  "source": "BMW SI B11 02 08; SI B12 15 13",
+  "related": []
+ },
+ {
+  "code": "130304",
+  "aliases": [
+   "2D60"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "VANOS išmetimas: valdymo klaida, velenas užstrigęs (F serija)",
+  "description": "F serijos atitikmuo kodui 2D60.",
+  "symptoms": [
+   "variklio lemputė",
+   "galia sumažinta"
+  ],
+  "causes": [
+   "VANOS mechanizmas",
+   "VANOS varžtai"
+  ],
+  "actions": [
+   "keisti išmetimo VANOS mechanizmą"
+  ],
+  "severity": 2,
+  "engines": [
+   "F serija (pvz. F10, F25, F30)"
+  ],
+  "source": "BMW SI B12 15 13",
+  "related": []
+ },
+ {
+  "code": "130308",
+  "aliases": [
+   "2D61"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "exhaust_vanos",
+  "title": "VANOS išmetimas: valdymo klaida, padėtis nepasiekta (F serija)",
+  "description": "F serijos atitikmuo kodui 2D61.",
+  "symptoms": [
+   "variklio lemputė",
+   "nelygus darbas"
+  ],
+  "causes": [
+   "VANOS solenoidas",
+   "VANOS mechanizmas"
+  ],
+  "actions": [
+   "vykdyti ISTA testą"
+  ],
+  "severity": 2,
+  "engines": [
+   "F serija (pvz. F10, F25, F30)"
+  ],
+  "source": "BMW SI B11 02 08; SI B12 15 13",
+  "related": []
+ },
+ {
+  "code": "P0016",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "timing_chain",
+  "title": "Alkūninio ir skirstymo veleno padėčių nesutapimas (1 eilė, jutiklis A)",
+  "description": "Alkūninio ir skirstymo velenų signalų tarpusavio padėtis išėjo iš leistinų ribų.",
+  "symptoms": [
+   "barškesys užvedant",
+   "sunkus užvedimas",
+   "silpna trauka"
+  ],
+  "causes": [
+   "ištempta skirstymo grandinė",
+   "grandinės įtempėjas",
+   "jutiklio gedimas",
+   "netiksliai sumontuoti velenai po remonto"
+  ],
+  "actions": [
+   "nedelsiant tikrinti grandinės ištempimą",
+   "N47 ir N20 varikliuose grandinės gedimas gali sugadinti variklį"
+  ],
+  "severity": 3,
+  "engines": [
+   "N47",
+   "N20",
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0340",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "cam_sensor",
+  "title": "Skirstymo veleno padėties jutiklio grandinė A (1 eilė)",
+  "description": "Valdymo blokas negauna tinkamo skirstymo veleno padėties jutiklio signalo.",
+  "symptoms": [
+   "ilgai užsiveda",
+   "kartais užgęsta",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "sugedęs jutiklis",
+   "alyva jungtyje",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jungtį (ar nėra alyvos)",
+   "pakeisti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "2A9A",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "cam_sensor",
+  "title": "Įsiurbimo skirstymo veleno jutiklis: signalas",
+  "description": "Įsiurbimo skirstymo veleno jutiklio signalo gedimas.",
+  "symptoms": [
+   "ilgai užsiveda",
+   "nelygus darbas"
+  ],
+  "causes": [
+   "jutiklis",
+   "jungtis",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "pakeisti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "2AA1",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "cam_sensor",
+  "title": "Išmetimo skirstymo veleno jutiklis: signalas",
+  "description": "Išmetimo skirstymo veleno jutiklio signalo gedimas.",
+  "symptoms": [
+   "ilgai užsiveda",
+   "nelygus darbas"
+  ],
+  "causes": [
+   "jutiklis",
+   "jungtis",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "pakeisti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "N54"
+  ],
+  "source": "N54 kodų sąrašas (spoolstreet.com)",
+  "related": []
+ },
+ {
+  "code": "2D9F",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "cam_sensor",
+  "title": "Įsiurbimo skirstymo veleno jutiklis: signalas netikėtinas",
+  "description": "Įsiurbimo veleno jutiklio signalas neatitinka alkūninio veleno signalo.",
+  "symptoms": [
+   "ilgai užsiveda",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "jutiklis",
+   "VANOS mechanizmas",
+   "jutiklio ratas"
+  ],
+  "actions": [
+   "vykdyti ISTA testą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "2DA1",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DME",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "cam_sensor",
+  "title": "Išmetimo skirstymo veleno jutiklis: signalas netikėtinas",
+  "description": "Išmetimo veleno jutiklio signalas neatitinka alkūninio veleno signalo.",
+  "symptoms": [
+   "ilgai užsiveda",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "jutiklis",
+   "VANOS mechanizmas"
+  ],
+  "actions": [
+   "vykdyti ISTA testą"
+  ],
+  "severity": 2,
+  "engines": [
+   "E serijos benzininiai"
+  ],
+  "source": "BMW SI B12 14 12",
+  "related": []
+ },
+ {
+  "code": "P0335",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Skirstymo velenai ir VANOS",
+  "concept": "crank_sensor",
+  "title": "Alkūninio veleno padėties jutiklio grandinė A",
+  "description": "Nėra arba netinkamas alkūninio veleno padėties jutiklio signalas.",
+  "symptoms": [
+   "variklis neužsiveda",
+   "staiga užgęsta važiuojant",
+   "tachometras nerodo apsukų sukant starteriu"
+  ],
+  "causes": [
+   "sugedęs jutiklis",
+   "pažeisti laidai",
+   "pažeistas jutiklio ratas"
+  ],
+  "actions": [
+   "patikrinti jutiklio signalą",
+   "pakeisti jutiklį"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0420",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "catalyst",
+  "title": "Katalizatoriaus efektyvumas žemiau ribos (1 eilė)",
+  "description": "Lambda zondas už katalizatoriaus rodo, kad katalizatorius nebesaugo pakankamai deguonies, t. y. blogai valo išmetamąsias dujas.",
+  "symptoms": [
+   "dažnai be juntamų simptomų",
+   "sieros (supuvusių kiaušinių) kvapas",
+   "nepraeina techninės apžiūros"
+  ],
+  "causes": [
+   "susidėvėjęs katalizatorius",
+   "sugedęs antrasis lambda zondas",
+   "nuotėkis išmetime",
+   "ilgalaikiai uždegimo praleidimai"
+  ],
+  "actions": [
+   "pirmiausia sutvarkyti uždegimo ir mišinio kodus",
+   "patikrinti antrojo zondo signalą"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0430"
+  ]
+ },
+ {
+  "code": "P0430",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "catalyst",
+  "title": "Katalizatoriaus efektyvumas žemiau ribos (2 eilė)",
+  "description": "Antros cilindrų eilės katalizatorius blogai valo išmetamąsias dujas.",
+  "symptoms": [
+   "dažnai be simptomų",
+   "nepraeina techninės apžiūros"
+  ],
+  "causes": [
+   "katalizatorius",
+   "lambda zondas",
+   "nuotėkis išmetime"
+  ],
+  "actions": [
+   "patikrinti zondus ir išmetimo sandarumą"
+  ],
+  "severity": 1,
+  "engines": [
+   "6 cilindrų su dviem katalizatoriais, V8"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0420"
+  ]
+ },
+ {
+  "code": "P0030",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "o2_sensor",
+  "title": "Lambda zondo šildymo valdymo grandinė (1 eilė, 1 zondas)",
+  "description": "Pirmojo lambda zondo šildytuvo grandinės gedimas.",
+  "symptoms": [
+   "dažnai be simptomų",
+   "didesnės sąnaudos šaltam varikliui"
+  ],
+  "causes": [
+   "sugedęs zondo šildytuvas",
+   "saugiklis",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti saugiklį",
+   "matuoti šildytuvo varžą",
+   "pakeisti zondą"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0130",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "o2_sensor",
+  "title": "Lambda zondo grandinė (1 eilė, 1 zondas)",
+  "description": "Pirmojo lambda zondo signalas neteisingas arba jo nėra.",
+  "symptoms": [
+   "padidėjusios sąnaudos",
+   "nelygus darbas"
+  ],
+  "causes": [
+   "sugedęs zondas",
+   "laidai",
+   "nuotėkis išmetime prieš zondą"
+  ],
+  "actions": [
+   "patikrinti zondo signalą",
+   "pakeisti zondą"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0133",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "o2_sensor",
+  "title": "Lambda zondas lėtai reaguoja (1 eilė, 1 zondas)",
+  "description": "Pirmasis lambda zondas per lėtai reaguoja į mišinio pokyčius.",
+  "symptoms": [
+   "padidėjusios sąnaudos"
+  ],
+  "causes": [
+   "pasenęs zondas",
+   "užterštas zondas"
+  ],
+  "actions": [
+   "pakeisti zondą"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0134",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "o2_sensor",
+  "title": "Lambda zondas: nėra aktyvumo (1 eilė, 1 zondas)",
+  "description": "Pirmojo lambda zondo signalas nekinta.",
+  "symptoms": [
+   "padidėjusios sąnaudos",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "sugedęs zondas",
+   "nutrūkęs laidas",
+   "neveikia šildytuvas"
+  ],
+  "actions": [
+   "patikrinti laidus ir šildytuvą",
+   "pakeisti zondą"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0442",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "evap",
+  "title": "Garų surinkimo sistema: nedidelis nuotėkis",
+  "description": "Kuro garų surinkimo (EVAP) sistemoje aptiktas nedidelis nuotėkis.",
+  "symptoms": [
+   "jokių važiavimo simptomų",
+   "kartais kuro kvapas"
+  ],
+  "causes": [
+   "nesandarus bako dangtelis",
+   "įtrūkusi žarna",
+   "nuotėkio diagnostikos modulis"
+  ],
+  "actions": [
+   "patikrinti bako dangtelį ir jo tarpinę",
+   "dūmų testas"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0455",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "evap",
+  "title": "Garų surinkimo sistema: didelis nuotėkis",
+  "description": "EVAP sistemoje aptiktas didelis nuotėkis.",
+  "symptoms": [
+   "kuro kvapas",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "neuždarytas bako dangtelis",
+   "nukritusi žarna",
+   "anglies filtras"
+  ],
+  "actions": [
+   "užsukti dangtelį ir ištrinti klaidą",
+   "dūmų testas"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0456",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "evap",
+  "title": "Garų surinkimo sistema: labai mažas nuotėkis",
+  "description": "EVAP sistemoje aptiktas labai mažas nuotėkis.",
+  "symptoms": [
+   "jokių simptomų"
+  ],
+  "causes": [
+   "bako dangtelio tarpinė",
+   "smulkus žarnos įtrūkimas"
+  ],
+  "actions": [
+   "pakeisti dangtelį",
+   "dūmų testas"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0491",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Išmetimas ir emisijos",
+  "concept": "secondary_air",
+  "title": "Antrinio oro įpūtimo sistema: nepakankamas srautas (1 eilė)",
+  "description": "Šalto užvedimo metu antrinio oro siurblys nepučia pakankamai oro į išmetimą.",
+  "symptoms": [
+   "ūžimas po šalto užvedimo",
+   "dažnai be simptomų"
+  ],
+  "causes": [
+   "sugedęs antrinio oro siurblys",
+   "užstrigęs vožtuvas",
+   "užsikimšę kanalai galvutėje"
+  ],
+  "actions": [
+   "patikrinti siurblio veikimą šaltam varikliui",
+   "patikrinti vožtuvą"
+  ],
+  "severity": 1,
+  "engines": [
+   "N52",
+   "N62",
+   "senesni benzininiai"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0401",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "egr",
+  "title": "Išmetamųjų dujų recirkuliacija (EGR): nepakankamas srautas",
+  "description": "EGR sistema grąžina per mažai išmetamųjų dujų.",
+  "symptoms": [
+   "juodi dūmai",
+   "silpna trauka",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "apsinešęs EGR vožtuvas",
+   "užsikimšęs EGR aušintuvas",
+   "vakuumo valdymas"
+  ],
+  "actions": [
+   "išvalyti arba pakeisti EGR vožtuvą",
+   "patikrinti EGR aušintuvą"
+  ],
+  "severity": 2,
+  "engines": [
+   "N47",
+   "N57",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P2002",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "dpf",
+  "title": "Kietųjų dalelių filtro (DPF) efektyvumas žemiau ribos (1 eilė)",
+  "description": "DDE pagal slėgio skirtumą prieš filtrą ir už jo nustatė, kad dalelių filtras veikia netinkamai: per mažas skirtumas rodo pažeistą filtrą, per didelis ir ilgas rodo, kad filtras užsikimšęs ir nesiregeneruoja.",
+  "symptoms": [
+   "silpna trauka",
+   "avarinis režimas",
+   "dažna regeneracija"
+  ],
+  "causes": [
+   "dažni trumpi važiavimai",
+   "slėgio skirtumo jutiklis ar jo žarnos",
+   "pažeistas filtras",
+   "aušinimo sistemos gedimas, trukdantis regeneracijai"
+  ],
+  "actions": [
+   "važiuoti greitkeliu regeneracijai",
+   "patikrinti slėgio jutiklį ir žarnas",
+   "neskubėti keisti filtro"
+  ],
+  "severity": 2,
+  "engines": [
+   "N47",
+   "B47"
+  ],
+  "source": "SAE J2012-DA; go-parts.com (F30/F25 N47/B47)",
+  "related": []
+ },
+ {
+  "code": "P2463",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "dpf",
+  "title": "Kietųjų dalelių filtro (DPF) apribojimas: suodžių sankaupos",
+  "description": "Dalelių filtre susikaupė per daug suodžių.",
+  "symptoms": [
+   "silpna trauka",
+   "dalelių filtro lemputė"
+  ],
+  "causes": [
+   "trumpi važiavimai",
+   "nepavykusios regeneracijos",
+   "EGR ar purkštukų gedimai"
+  ],
+  "actions": [
+   "priverstinė regeneracija",
+   "ištirti, kodėl nevyko regeneracija"
+  ],
+  "severity": 2,
+  "engines": [
+   "N47",
+   "N57",
+   "B47"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "480A",
+  "aliases": [
+   "245700"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "dpf",
+  "title": "Dalelių filtras (DPF) užsikimšęs: aukštas išmetamųjų dujų slėgis",
+  "description": "M57 dyzelio DDE nustatė, kad dalelių filtras užsikimšęs suodžiais.",
+  "symptoms": [
+   "silpna trauka",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "netinkamas važiavimo profilis",
+   "išmetimo sistemos gedimai, trukdantys stebėsenai"
+  ],
+  "actions": [
+   "patikrinti slėgio žarną į filtrą",
+   "palyginti temperatūros jutiklius",
+   "atlikti regeneraciją pagal BMW"
+  ],
+  "severity": 2,
+  "engines": [
+   "M57"
+  ],
+  "source": "BMW SI B18 03 10",
+  "related": [
+   "481A"
+  ]
+ },
+ {
+  "code": "481A",
+  "aliases": [
+   "245800"
+  ],
+  "standard": "BMW gamintojo kodas (E serija, 4 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "dpf",
+  "title": "Dalelių filtras (DPF) smarkiai užsikimšęs: slėgis viršija maksimumą",
+  "description": "Po 480A ilgai važiuota toliau, filtras smarkiai užsikimšęs.",
+  "symptoms": [
+   "labai silpna trauka",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "ilgai ignoruotas 480A",
+   "regeneracija nevyko"
+  ],
+  "actions": [
+   "nevažinėti toliau",
+   "servise atlikti regeneraciją arba valyti filtrą"
+  ],
+  "severity": 3,
+  "engines": [
+   "M57"
+  ],
+  "source": "BMW SI B18 03 10",
+  "related": []
+ },
+ {
+  "code": "245700",
+  "aliases": [
+   "480A"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "dpf",
+  "title": "Dalelių filtro (DPF) sistema: filtras labai apkrautas (didelis slėgis)",
+  "description": "N47T/N57T DDE nustatė didelį išmetamųjų dujų slėgį prieš dalelių filtrą.",
+  "symptoms": [
+   "silpna trauka",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "trumpi važiavimai",
+   "slėgio jutiklis",
+   "pripūtimo trūkumas"
+  ],
+  "actions": [
+   "patikrinti slėgio jutiklį ir žarnas",
+   "regeneracija pagal BMW"
+  ],
+  "severity": 2,
+  "engines": [
+   "N47T",
+   "N57T"
+  ],
+  "source": "BMW SI B18 03 10; B18 01 17",
+  "related": []
+ },
+ {
+  "code": "245800",
+  "aliases": [
+   "481A"
+  ],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "dpf",
+  "title": "Dalelių filtro (DPF) sistema: filtras smarkiai užterštas",
+  "description": "Išmetamųjų dujų slėgis prieš filtrą viršija maksimumą.",
+  "symptoms": [
+   "labai silpna trauka",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "ilgai ignoruotas 245700"
+  ],
+  "actions": [
+   "kreiptis į servisą, toliau nevažinėti"
+  ],
+  "severity": 3,
+  "engines": [
+   "N47T",
+   "N57T"
+  ],
+  "source": "BMW SI B18 03 10",
+  "related": []
+ },
+ {
+  "code": "258300",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "exhaust_pressure_sensor",
+  "title": "Išmetamųjų dujų priešslėgio jutiklis: signalas per aukštas",
+  "description": "Priešslėgio jutiklio signalas per aukštas.",
+  "symptoms": [
+   "dalelių filtro įspėjimai",
+   "silpna trauka"
+  ],
+  "causes": [
+   "jutiklis",
+   "užsikimšusi jutiklio žarnelė",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jutiklio žarnelę",
+   "patikrinti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "N47T",
+   "N57T"
+  ],
+  "source": "BMW SI B18 01 17",
+  "related": []
+ },
+ {
+  "code": "28DE00",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "exhaust_pressure_sensor",
+  "title": "Išmetamųjų dujų slėgio jutiklis prieš turbiną: signalas netikėtinas",
+  "description": "Slėgis prieš turbiną dinamiškai netikėtinas. Dažna priežastis po remonto: sukeistos vienodai koduotos slėgio skirtumo ir slėgio jutiklių jungtys.",
+  "symptoms": [
+   "variklio lemputė po remonto"
+  ],
+  "causes": [
+   "sukeistos jutiklių jungtys",
+   "jutiklis"
+  ],
+  "actions": [
+   "patikrinti, ar jungtys nesukeistos",
+   "remontuojant pažymėti jungtis"
+  ],
+  "severity": 1,
+  "engines": [
+   "N57T"
+  ],
+  "source": "BMW SI B18 03 16",
+  "related": []
+ },
+ {
+  "code": "2BA100",
+  "aliases": [],
+  "standard": "BMW gamintojo kodas (F/G serija, 6 ženklų hex)",
+  "module": "DDE",
+  "system": "Išmetimas ir emisijos",
+  "concept": "particulate_sensor",
+  "title": "Kietųjų dalelių jutiklis: temperatūros matavimo elektros gedimas",
+  "description": "N47T dalelių jutiklio diagnostikos klaida. BMW nurodo, kad variklio darbui įtakos neturi; priežastis yra DDE programinė įranga.",
+  "symptoms": [
+   "jokių važiavimo simptomų",
+   "variklio lemputė"
+  ],
+  "causes": [
+   "nepalanki DDE programinė įranga"
+  ],
+  "actions": [
+   "atnaujinti DDE programinę įrangą ISTA/P"
+  ],
+  "severity": 1,
+  "engines": [
+   "N47T"
+  ],
+  "source": "BMW TSB N47T (F30/F31)",
+  "related": []
+ },
+ {
+  "code": "P0116",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Aušinimas",
+  "concept": "ect_sensor",
+  "title": "Aušinimo skysčio temperatūros jutiklio diapazonas / veikimas",
+  "description": "Aušinimo skysčio temperatūros jutiklio signalas netikėtinas.",
+  "symptoms": [
+   "temperatūros rodmuo šokinėja",
+   "ventiliatorius sukasi be reikalo"
+  ],
+  "causes": [
+   "sugedęs jutiklis",
+   "oras aušinimo sistemoje"
+  ],
+  "actions": [
+   "nuorinti aušinimo sistemą",
+   "pakeisti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0117",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Aušinimas",
+  "concept": "ect_sensor",
+  "title": "Aušinimo skysčio temperatūros jutiklis: žemas signalas",
+  "description": "Jutiklio signalas per žemas (dažniausiai trumpasis jungimas į masę).",
+  "symptoms": [
+   "ventiliatorius sukasi visu greičiu",
+   "sunkus užvedimas"
+  ],
+  "causes": [
+   "trumpasis jungimas",
+   "sugedęs jutiklis"
+  ],
+  "actions": [
+   "patikrinti laidus",
+   "pakeisti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0118",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Aušinimas",
+  "concept": "ect_sensor",
+  "title": "Aušinimo skysčio temperatūros jutiklis: aukštas signalas",
+  "description": "Jutiklio signalas per aukštas (dažniausiai atvira grandinė).",
+  "symptoms": [
+   "ventiliatorius sukasi visu greičiu",
+   "temperatūros rodmuo neteisingas"
+  ],
+  "causes": [
+   "atjungta jungtis",
+   "nutrūkęs laidas",
+   "sugedęs jutiklis"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "pakeisti jutiklį"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0128",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Aušinimas",
+  "concept": "thermostat",
+  "title": "Aušinimo skysčio temperatūra žemesnė už termostato reguliavimo temperatūrą",
+  "description": "Variklis per ilgai nepasiekia darbinės temperatūros, dažniausiai dėl atvirai užstrigusio termostato.",
+  "symptoms": [
+   "variklis ilgai šyla",
+   "šildymas silpnas",
+   "didesnės sąnaudos"
+  ],
+  "causes": [
+   "atvirai užstrigęs termostatas",
+   "temperatūros jutiklis"
+  ],
+  "actions": [
+   "pakeisti termostatą",
+   "patikrinti temperatūros jutiklį"
+  ],
+  "severity": 1,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0597"
+  ]
+ },
+ {
+  "code": "P0597",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME",
+  "system": "Aušinimas",
+  "concept": "thermostat",
+  "title": "Termostato šildytuvo valdymo grandinė / atvira grandinė",
+  "description": "BMW naudoja elektra valdomą (žemėlapinį) termostatą; aptiktas jo šildytuvo grandinės gedimas.",
+  "symptoms": [
+   "variklio lemputė",
+   "temperatūra gali būti aukštesnė nei įprasta"
+  ],
+  "causes": [
+   "sugedęs termostato šildytuvas",
+   "jungtis",
+   "laidai"
+  ],
+  "actions": [
+   "patikrinti jungtį",
+   "pakeisti termostatą"
+  ],
+  "severity": 1,
+  "engines": [
+   "N52",
+   "N54",
+   "N55",
+   "N20"
+  ],
+  "source": "SAE J2012-DA",
+  "related": [
+   "P0128"
+  ]
+ },
+ {
+  "code": "P0562",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Elektra, valdymo blokai ir ryšys",
+  "concept": "low_voltage",
+  "title": "Sistemos įtampa žema",
+  "description": "Valdymo blokas užfiksavo per žemą borto tinklo įtampą.",
+  "symptoms": [
+   "sunkiai sukasi starteris",
+   "dega kelios kontrolinės lemputės",
+   "elektronikos trikdžiai"
+  ],
+  "causes": [
+   "išsikrovęs ar senas akumuliatorius",
+   "generatorius",
+   "neužregistruotas naujas akumuliatorius (BMW)",
+   "blogas masės kontaktas"
+  ],
+  "actions": [
+   "patikrinti akumuliatorių ir generatoriaus įkrovimą",
+   "pakeitus akumuliatorių, jį užregistruoti"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0563",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Elektra, valdymo blokai ir ryšys",
+  "concept": "high_voltage",
+  "title": "Sistemos įtampa aukšta",
+  "description": "Borto tinklo įtampa viršija normą.",
+  "symptoms": [
+   "perdega lemputės",
+   "elektronikos trikdžiai"
+  ],
+  "causes": [
+   "generatoriaus reguliatorius",
+   "netinkamas krovimas iš išorės"
+  ],
+  "actions": [
+   "matuoti įkrovimo įtampą užvestam varikliui"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0606",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DDE",
+  "system": "Elektra, valdymo blokai ir ryšys",
+  "concept": "ecu_internal",
+  "title": "Valdymo bloko procesoriaus gedimas",
+  "description": "Variklio valdymo blokas aptiko vidinį savo procesoriaus gedimą.",
+  "symptoms": [
+   "užgęsta",
+   "neužsiveda",
+   "avarinis režimas"
+  ],
+  "causes": [
+   "vidinis bloko gedimas",
+   "programinės įrangos klaida",
+   "maitinimo ar masės problema"
+  ],
+  "actions": [
+   "patikrinti bloko maitinimą ir masę",
+   "atnaujinti programinę įrangą",
+   "tik tada svarstyti bloko keitimą"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "U0100",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "Visi blokai",
+  "system": "Elektra, valdymo blokai ir ryšys",
+  "concept": "lost_comm_ecm",
+  "title": "Prarastas ryšys su variklio valdymo bloku",
+  "description": "Kitas blokas CAN magistrale nebegauna pranešimų iš variklio valdymo bloko.",
+  "symptoms": [
+   "dega daug kontrolinių lempučių",
+   "variklis gali neužsivesti"
+  ],
+  "causes": [
+   "variklio bloko maitinimas",
+   "CAN laidai",
+   "drėgmė jungtyse"
+  ],
+  "actions": [
+   "patikrinti variklio bloko saugiklius ir masę",
+   "patikrinti CAN magistralę"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "U0121",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "Visi blokai",
+  "system": "Elektra, valdymo blokai ir ryšys",
+  "concept": "lost_comm_abs",
+  "title": "Prarastas ryšys su ABS valdymo bloku",
+  "description": "Kiti blokai negauna pranešimų iš ABS / DSC bloko.",
+  "symptoms": [
+   "dega ABS ir DSC lemputės",
+   "spidometras gali neveikti"
+  ],
+  "causes": [
+   "ABS bloko maitinimas",
+   "CAN laidai",
+   "ABS blokas"
+  ],
+  "actions": [
+   "patikrinti ABS bloko saugiklius",
+   "patikrinti CAN jungtis"
+  ],
+  "severity": 3,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0700",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "EGS",
+  "system": "Transmisija ir važiuoklė",
+  "concept": "transmission",
+  "title": "Pavarų dėžės valdymo sistema (prašymas įjungti lemputę)",
+  "description": "Pavarų dėžės blokas turi savo klaidą ir paprašė įjungti variklio lemputę. Tikrasis kodas yra pavarų dėžės bloke.",
+  "symptoms": [
+   "kietai perjungia pavaras",
+   "avarinis režimas",
+   "pavarų dėžės pranešimas"
+  ],
+  "causes": [
+   "bet koks pavarų dėžės gedimas",
+   "žemas alyvos lygis dėžėje"
+  ],
+  "actions": [
+   "nuskaityti pavarų dėžės bloką (EGS) atskirai"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi su automatine dėže"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "P0500",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DME/DSC",
+  "system": "Transmisija ir važiuoklė",
+  "concept": "vss",
+  "title": "Transporto priemonės greičio jutiklis A",
+  "description": "Valdymo blokas negauna tinkamo greičio signalo.",
+  "symptoms": [
+   "spidometras nerodo",
+   "kruizo kontrolė neveikia"
+  ],
+  "causes": [
+   "rato greičio jutiklis",
+   "ABS blokas",
+   "laidai"
+  ],
+  "actions": [
+   "nuskaityti ABS/DSC bloką",
+   "patikrinti rato greičio jutiklius"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "C0035",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DSC",
+  "system": "Transmisija ir važiuoklė",
+  "concept": "wheel_speed",
+  "title": "Kairiojo priekinio rato greičio jutiklio grandinė",
+  "description": "Kairiojo priekinio rato greičio jutiklio signalas neteisingas arba jo nėra.",
+  "symptoms": [
+   "dega ABS ir DSC lemputės",
+   "neveikia stabilumo kontrolė"
+  ],
+  "causes": [
+   "sugedęs jutiklis",
+   "pažeistas laidas",
+   "pažeistas jutiklio žiedas"
+  ],
+  "actions": [
+   "patikrinti jutiklį ir laidą",
+   "patikrinti žiedą stebulėje"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ },
+ {
+  "code": "C0040",
+  "aliases": [],
+  "standard": "SAE J2012 (bendras OBD-II kodas)",
+  "module": "DSC",
+  "system": "Transmisija ir važiuoklė",
+  "concept": "wheel_speed",
+  "title": "Dešiniojo priekinio rato greičio jutiklio grandinė",
+  "description": "Dešiniojo priekinio rato greičio jutiklio signalas neteisingas arba jo nėra.",
+  "symptoms": [
+   "dega ABS ir DSC lemputės",
+   "neveikia stabilumo kontrolė"
+  ],
+  "causes": [
+   "sugedęs jutiklis",
+   "pažeistas laidas",
+   "pažeistas jutiklio žiedas"
+  ],
+  "actions": [
+   "patikrinti jutiklį ir laidą"
+  ],
+  "severity": 2,
+  "engines": [
+   "visi"
+  ],
+  "source": "SAE J2012-DA",
+  "related": []
+ }
+]

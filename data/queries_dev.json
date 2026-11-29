@@ -1,0 +1,5156 @@
+[
+ {
+  "type": "code_exact",
+  "query": "P0300",
+  "target": [
+   "P0300"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0300",
+  "target": [
+   "P0300"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo P-0300",
+  "target": [
+   "P0300"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29CC",
+  "target": [
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 29cc",
+  "target": [
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "e87 118d meta klaida 29cc, kas čia galėtų būti?",
+  "target": [
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0301",
+  "target": [
+   "P0301"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0301",
+  "target": [
+   "P0301"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "F30 320d: skatiytuvas rodo PO301",
+  "target": [
+   "P0301"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29CD",
+  "target": [
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "29cd klaida",
+  "target": [
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "e87 118d: e87 118d meta klaida 29cd",
+  "target": [
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0302",
+  "target": [
+   "P0302"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO302",
+  "target": [
+   "P0302"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu E46 318i, E87 118d meta PO302, kas čia galėtų būti?",
+  "target": [
+   "P0302"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29CE",
+  "target": [
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 29CE",
+  "target": [
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "išmetė klaidą klaida 29CE, kas čia galėtų būti?",
+  "target": [
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0303",
+  "target": [
+   "P0303"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0303",
+  "target": [
+   "P0303"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "bmw e90 320i meta p0 303",
+  "target": [
+   "P0303"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29CF",
+  "target": [
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x29CF",
+  "target": [
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "mano x3 f25 20d - skaitytuvas rodo 29cf klaida ka daryti?",
+  "target": [
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0304",
+  "target": [
+   "P0304"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0304",
+  "target": [
+   "P0304"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "F30 320d meta kodas p0304",
+  "target": [
+   "P0304"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29D0",
+  "target": [
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 29d0",
+  "target": [
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu F30 320d, skaitytuvas rodo kodas 29d0. Kiek kainuos?",
+  "target": [
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0305",
+  "target": [
+   "P0305"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0305",
+  "target": [
+   "P0305"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "F20 116i, klaida klaida P0305",
+  "target": [
+   "P0305"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29D1",
+  "target": [
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "29d1",
+  "target": [
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, f30 320d meta kodas 29d1",
+  "target": [
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0306",
+  "target": [
+   "P0306"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0306",
+  "target": [
+   "P0306"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano F20 116i - E60 530i meta kodas p0306",
+  "target": [
+   "P0306"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29D2",
+  "target": [
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 29d2",
+  "target": [
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo kodas 29d2. Kiek kainuos?",
+  "target": [
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "29D9",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 29d9",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "mano x3 f25 20d - išmetė klaidą 29d9 klaida, ar galima važiuoti?",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0325",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0325",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "BMW E90 320i meta P-0325. Kiek kainuos?",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0380",
+  "target": [
+   "P0380"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0380",
+  "target": [
+   "P0380"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano F30 320d - skaitytuvas rodo P-0380",
+  "target": [
+   "P0380"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0670",
+  "target": [
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0670",
+  "target": [
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "mano x3 f25 20d - e46 318i meta kodas p0670",
+  "target": [
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0171",
+  "target": [
+   "P0171"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0171",
+  "target": [
+   "P0171"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "X5 E70 3.0d: ismete kliada klaida P0171",
+  "target": [
+   "P0171"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0174",
+  "target": [
+   "P0174"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO174",
+  "target": [
+   "P0174"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "turiu bmw e90 320i, išmetė klaidą p0174 ką daryti?",
+  "target": [
+   "P0174"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0172",
+  "target": [
+   "P0172"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO172",
+  "target": [
+   "P0172"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, E87 118d meta p0172",
+  "target": [
+   "P0172"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0175",
+  "target": [
+   "P0175"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO175",
+  "target": [
+   "P0175"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, F30 320d meta p0 175",
+  "target": [
+   "P0175"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P2096",
+  "target": [
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 2096",
+  "target": [
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "BMW E90 320i: E87 118d meta P-2096. Kiek kainuos?",
+  "target": [
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P2097",
+  "target": [
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p2097",
+  "target": [
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano F10 520d - E60 530i meta klaida P2097 ka daryti?",
+  "target": [
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0087",
+  "target": [
+   "P0087"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0087",
+  "target": [
+   "P0087"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "X5 E70 3.0d: skatiytuvas rodo p0087",
+  "target": [
+   "P0087"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0088",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0088",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, skaitytuavs rodo po088",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "29DC",
+  "target": [
+   "29DC"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 29DC",
+  "target": [
+   "29DC"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu 335i 2008 m., skaitytuvas rodo kodas 29dc. Kiek kainuos?",
+  "target": [
+   "29DC"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "2FBF",
+  "target": [
+   "2FBF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 2fbf",
+  "target": [
+   "2FBF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, ismete klaida kodas 2fbf",
+  "target": [
+   "2FBF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "29F1",
+  "target": [
+   "29F1"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "29f1",
+  "target": [
+   "29F1"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu E60 530i, E46 318i meta kodsa 29f1, ar galima vaziuoti?",
+  "target": [
+   "29F1"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "29F2",
+  "target": [
+   "29F2"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x29F2",
+  "target": [
+   "29F2"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "F20 116i, klaida 0x29F2",
+  "target": [
+   "29F2"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "2AAF",
+  "target": [
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 2AAF",
+  "target": [
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano BMW E90 320i - E46 318i, klaida 2aaf kalida",
+  "target": [
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0201",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 201",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano E60 530i - E60 530i meta P 0201, kas čia galėtų būti?",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0202",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO202",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, išmetė klaidą p0 202",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0203",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0203",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "335i 2008 m.: išmetė klaidą klaida P0203. Kiek kainuos?",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0204",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas p0204",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano F10 520d - skaitytuvas rodo p0204, ar galima vaziuoti?",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0205",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0205",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, skaitytuvas rodo p-0205, ar galima vaziuoti?",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0206",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 206",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_context",
+  "query": "x3 f25 20d meta kodas p0206 ką daryti?",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0101",
+  "target": [
+   "P0101"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO101",
+  "target": [
+   "P0101"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "335i 2008 m. meta p-0101, ar galima vaziuoti?",
+  "target": [
+   "P0101"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0102",
+  "target": [
+   "P0102"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0102",
+  "target": [
+   "P0102"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "ismete klaida p 0102, kas cia galetu buti?",
+  "target": [
+   "P0102"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0103",
+  "target": [
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas p0103",
+  "target": [
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuavs rodo P-0103, ar galima važiuoti?",
+  "target": [
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0106",
+  "target": [
+   "P0106"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0106",
+  "target": [
+   "P0106"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "f10 520d: e46 318i, klaiad po106",
+  "target": [
+   "P0106"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "195002",
+  "target": [
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x195002",
+  "target": [
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "utriu f20 116i, x5 e70 3.0d meta 195002",
+  "target": [
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0113",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO113",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "turiu e87 118d, ismete klaida p-0113, ar galima vaziuoti?",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0234",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0234",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo klaida p0234, ar galima važiuoti?",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0299",
+  "target": [
+   "P0299"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 299",
+  "target": [
+   "P0299"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "bmw e90 320i meta kodas p0299",
+  "target": [
+   "P0299"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "30FF",
+  "target": [
+   "30FF"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "30ff klaida",
+  "target": [
+   "30FF"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo 0x30FF, kas čia galėtų būti?",
+  "target": [
+   "30FF"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "2C57",
+  "target": [
+   "2C57"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x2C57",
+  "target": [
+   "2C57"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "X5 E70 3.0d: F10 520d meta 0x2C57",
+  "target": [
+   "2C57"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "120308",
+  "target": [
+   "120308"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 120308",
+  "target": [
+   "120308"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "išmetė klaidą 120308 klaida",
+  "target": [
+   "120308"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "3100",
+  "target": [
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 3100",
+  "target": [
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "F20 116i, kalida klaida 3100",
+  "target": [
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0045",
+  "target": [
+   "P0045"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P0045",
+  "target": [
+   "P0045"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "F10 520d: skaitytuvas rodo P 0045. Kiek kainuos?",
+  "target": [
+   "P0045"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "2ABC",
+  "target": [
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "2abc",
+  "target": [
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, x3 f25 20d meta 2abc klaida",
+  "target": [
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0505",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO505",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_context",
+  "query": "išmetė klaidą P 0505",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0010",
+  "target": [
+   "P0010"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0010",
+  "target": [
+   "P0010"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "išmetė klaidą kodas p0010",
+  "target": [
+   "P0010"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0011",
+  "target": [
+   "P0011"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0011",
+  "target": [
+   "P0011"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "F30 320d meta PO011",
+  "target": [
+   "P0011"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0012",
+  "target": [
+   "P0012"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0012",
+  "target": [
+   "P0012"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "mano bmw e90 320i - ismete kladia klaida p0012. kiek kainuos?",
+  "target": [
+   "P0012"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0013",
+  "target": [
+   "P0013"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P0013",
+  "target": [
+   "P0013"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo p-0013, kas čia galėtų būti?",
+  "target": [
+   "P0013"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0014",
+  "target": [
+   "P0014"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 014",
+  "target": [
+   "P0014"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "x3 f25 20d: skaitytuvas rodo p-0014, kas čia galėtų būti?",
+  "target": [
+   "P0014"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0015",
+  "target": [
+   "P0015"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0015",
+  "target": [
+   "P0015"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "335i 2008 m.: ismete klaida kodas p0015. kiek kainuos?",
+  "target": [
+   "P0015"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2A82",
+  "target": [
+   "2A82"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 2a82",
+  "target": [
+   "2A82"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu E46 318i, ismete klaida klaida 2A82",
+  "target": [
+   "2A82"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2A87",
+  "target": [
+   "2A87"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "2a87 klaida",
+  "target": [
+   "2A87"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, X3 F25 20d meta klaida 2A87",
+  "target": [
+   "2A87"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2A7C",
+  "target": [
+   "2A7C"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x2A7C",
+  "target": [
+   "2A7C"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "f10 520d: skaiyttuvas rodo 2a7c",
+  "target": [
+   "2A7C"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2A7A",
+  "target": [
+   "2A7A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "2a7a klaida",
+  "target": [
+   "2A7A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "X3 F25 20d meta 0x2A7A ka daryti?",
+  "target": [
+   "2A7A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2D5A",
+  "target": [
+   "2D5A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "2d5a klaida",
+  "target": [
+   "2D5A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano E60 530i - skaityutvas rodo 2d5a klaida, ar galima važiuoti?",
+  "target": [
+   "2D5A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2D5B",
+  "target": [
+   "2D5B"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 2d5b",
+  "target": [
+   "2D5B"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "e87 118d: skaitytuvas rodo kodas 2d5b, kas čia galėtų būti?",
+  "target": [
+   "2D5B"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2D60",
+  "target": [
+   "2D60"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 2D60",
+  "target": [
+   "2D60"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "335i 2008 m.: skaitytuvas rodo kliada 2d60 ka daryti?",
+  "target": [
+   "2D60"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2D61",
+  "target": [
+   "2D61"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 2d61",
+  "target": [
+   "2D61"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "F30 320d meta 0x2D61 ką daryti?",
+  "target": [
+   "2D61"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "130104",
+  "target": [
+   "130104"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 130104",
+  "target": [
+   "130104"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, X3 F25 20d meta 0x130104",
+  "target": [
+   "130104"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "130108",
+  "target": [
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x130108",
+  "target": [
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "isemte klaida 130108 klaida, kas cia galetu buti?",
+  "target": [
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "130304",
+  "target": [
+   "130304"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "130304",
+  "target": [
+   "130304"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "turiu f10 520d, e87 118d, klaida kodas 130304, kas cia galetu buti?",
+  "target": [
+   "130304"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "130308",
+  "target": [
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "130308 klaida",
+  "target": [
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu X3 F25 20d, išmetė klaidą kodas 130308",
+  "target": [
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0016",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 016",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Mano F20 116i - E46 318i, klaida klaida P0016. Kiek kainuos?",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0340",
+  "target": [
+   "P0340"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 340",
+  "target": [
+   "P0340"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "mano x5 e70 3.0d - šimetė klaidą kodas p0340",
+  "target": [
+   "P0340"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2A9A",
+  "target": [
+   "2A9A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "0x2A9A",
+  "target": [
+   "2A9A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "F20 116i meta 2a9a, kas cia galetu buti?",
+  "target": [
+   "2A9A"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2AA1",
+  "target": [
+   "2AA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 2aa1",
+  "target": [
+   "2AA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, ismete klaida 0x2aa1",
+  "target": [
+   "2AA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2D9F",
+  "target": [
+   "2D9F"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "2d9f",
+  "target": [
+   "2D9F"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "turiu x3 f25 20d, e87 118d meta 2d9f klaida, ar galima važiuoti?",
+  "target": [
+   "2D9F"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "2DA1",
+  "target": [
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 2da1",
+  "target": [
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu F30 320d, E46 318i, lkaida 2da1 klaida. Kiek kainuos?",
+  "target": [
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0335",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0335",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo klaida p0335 ka daryti?",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0420",
+  "target": [
+   "P0420"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P0420",
+  "target": [
+   "P0420"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo klaida P0420 ką daryti?",
+  "target": [
+   "P0420"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0430",
+  "target": [
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P0430",
+  "target": [
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "turiu e46 318i, skaitytuvas rodo p-0430, kas čia galėtų būti?",
+  "target": [
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0030",
+  "target": [
+   "P0030"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P 0030",
+  "target": [
+   "P0030"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "išmetė klaidą klaida P0030 ką daryti?",
+  "target": [
+   "P0030"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0130",
+  "target": [
+   "P0130"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO130",
+  "target": [
+   "P0130"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "F30 320d: F10 520d, klaida P-0130, kas cia gaeltu buti?",
+  "target": [
+   "P0130"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0133",
+  "target": [
+   "P0133"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas p0133",
+  "target": [
+   "P0133"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, x5 e70 3.0d meta kodas p0133",
+  "target": [
+   "P0133"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0134",
+  "target": [
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0134",
+  "target": [
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "x5 e70 3.0d, klaida p0134 ką daryti?",
+  "target": [
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0442",
+  "target": [
+   "P0442"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO442",
+  "target": [
+   "P0442"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "ismete klaida PO442. Kiek kainuos?",
+  "target": [
+   "P0442"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0455",
+  "target": [
+   "P0455"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 455",
+  "target": [
+   "P0455"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, skaitytuvas rodo klaida P0455. Kiek kainuos?",
+  "target": [
+   "P0455"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0456",
+  "target": [
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0456",
+  "target": [
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "F10 520d meta p0 456, ar galima važiuoti?",
+  "target": [
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0491",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "PO491",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "x5 e70 3.0d meta klaida p0491, ar galima važiuoti?",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0401",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas p0401",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "turui x3 f25 20d, skaitytuvas rodo klaida p0401, ar galima važiuoti?",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P2002",
+  "target": [
+   "P2002"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p2002",
+  "target": [
+   "P2002"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "F30 320d, klaida p2 002, ar galima vaziuoti?",
+  "target": [
+   "P2002"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P2463",
+  "target": [
+   "P2463"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P2463",
+  "target": [
+   "P2463"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "X3 F25 20d meta kodas p2463, kas cia galetu buti?",
+  "target": [
+   "P2463"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "480A",
+  "target": [
+   "480A"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 480a",
+  "target": [
+   "480A"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo klaida 480A ką daryti?",
+  "target": [
+   "480A"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "481A",
+  "target": [
+   "481A"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 481A",
+  "target": [
+   "481A"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo klaida 481a, ar galima važiuoti?",
+  "target": [
+   "481A"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "245700",
+  "target": [
+   "245700"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 245700",
+  "target": [
+   "245700"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo 245700 klaida. Kiek kainuos?",
+  "target": [
+   "245700"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "245800",
+  "target": [
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida 245800",
+  "target": [
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo 0x245800, ar galima vaziuoti?",
+  "target": [
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "258300",
+  "target": [
+   "258300"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "258300 klaida",
+  "target": [
+   "258300"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "x5 e70 3.0d: ismete klaida klaida 258300",
+  "target": [
+   "258300"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "28DE00",
+  "target": [
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "kodas 28de00",
+  "target": [
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "E46 318i: išmetė klaidą klaida 28DE00. Kiek kainuos?",
+  "target": [
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "2BA100",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_noisy",
+  "query": "2ba100",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_context",
+  "query": "bmw e90 320i, klaida kodas 2ba100. kiek kainuos?",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0116",
+  "target": [
+   "P0116"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0116",
+  "target": [
+   "P0116"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "Sveiki, skaitytvuas rodo P 0116 ka daryti?",
+  "target": [
+   "P0116"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0117",
+  "target": [
+   "P0117"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0117",
+  "target": [
+   "P0117"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "E60 530i, klaida PO117. Kiek kainuos?",
+  "target": [
+   "P0117"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0118",
+  "target": [
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 118",
+  "target": [
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "mano f10 520d - e87 118d meta p0118. kiek kainuos?",
+  "target": [
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0128",
+  "target": [
+   "P0128"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 128",
+  "target": [
+   "P0128"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, x3 f25 20d meta p-0128. kiek kainuos?",
+  "target": [
+   "P0128"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0597",
+  "target": [
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P0597",
+  "target": [
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, skaitytuvas rodo po597",
+  "target": [
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0562",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "klaida P0562",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_context",
+  "query": "skiatytuvas rodo p 0562",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0563",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0563",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo po563",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0606",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "p0 606",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_context",
+  "query": "F10 520d: 335i 2008 m. meta p0 606",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_exact",
+  "query": "U0100",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "U 0100",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_context",
+  "query": "skaitytuvas rodo U 0100. Kiek kainuos?",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_exact",
+  "query": "U0121",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_noisy",
+  "query": "u0 121",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, ismete klaida u-0121 ka daryti?",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0700",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0700",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_context",
+  "query": "sveiki, skaitytuavs rodo p-0700",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_exact",
+  "query": "P0500",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_noisy",
+  "query": "P-0500",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_context",
+  "query": "X3 F25 20d: išmetė klaidą PO500. Kiek kainuos?",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_exact",
+  "query": "C0035",
+  "target": [
+   "C0035"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_noisy",
+  "query": "c0035",
+  "target": [
+   "C0035"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_context",
+  "query": "turiu x3 f25 20d, ismete klaida kodas c0035, kas cia galetu buti?",
+  "target": [
+   "C0035"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_exact",
+  "query": "C0040",
+  "target": [
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_noisy",
+  "query": "c0 040",
+  "target": [
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "code_context",
+  "query": "Turiu E60 530i, E46 318i, klaida C 0040. Kiek kainuos?",
+  "target": [
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "variklis trūkčioja ir dreba, mirkis check engine, kas čia galėtų būti?",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, variklis trūkčioja ir dreba, mriksi check engine. kiek kainuos?",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "kratosi viass variklis, praleidineja keli cilindrai, ar galima vaziuoti?",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "f10 520d: kratosi visas variklis, praleidinėja keli cilindrai, kas čia galėtų būti?",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F10 520d, nelygiai dirba ant laisvu, kratosi vairas, lempute mirksi",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, nelygiai dirba ant laisvu, rkatosi vairas, lempute mirksi, kas cia galetu buti?",
+  "target": [
+   "P0300",
+   "29CC"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "mano bmw e90 320i - 1 cilindras nedirba, trūkčioja variklis. kiek kainuos?",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E60 530i, 1 cilindras nedirba, trukcioja variklis ka daryti?",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, diagnostika rodo praleidimą 1 cilindre, ar galima važiuoti?",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F10 520d, diagnostika rodo praleidimą 1 cilindre",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "X5 E70 3.0d: pimras cilindras praleidineja, dreba ant laisvu, ar galima vaziuoti?",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "mano f10 520d - pirmas cilindras praleidinėja, dreba ant laisvų, ar galima važiuoti?",
+  "target": [
+   "P0301",
+   "29CD"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "2 cilindras nedirba, trukcioja variklis",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "2 cilindras nedirba, trūkčioja variklis, ar galima važiuoti?",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano E46 318i - diagnostika rodo praleidimą 2 cilindre, ar galima važiuoti?",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: diagnostika rodo praleidimą 2 cilindre, ar galmia važiuoti?",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "antras cilindras praleidinėja, dreba ant laisvų, kas čia aglėtų būti?",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "antras cilindras praleidineja, dreba ant laisvu ka daryti?",
+  "target": [
+   "P0302",
+   "29CE"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu x5 e70 3.0d, 3 cilindras nedirba, trukcioja variklis",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu BMW E90 320i, 3 cilindras nedirba, trukcioja variklis ka daryti?",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "diagnostika rodo praleidima 3 cilindre",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, diagnostika rodo praleidimą 3 cilinrde ką daryti?",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "X3 F25 20d: trecias cilindras praleidineja, dreba ant laisvu. Kiek kainuos?",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, trečias cilindras praleidinėja, dreba ant laisvų. kiek kainuos?",
+  "target": [
+   "P0303",
+   "29CF"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano F10 520d - 4 cilindras nedirba, trukcioja variklis",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "4 cilindras nedirba, trukcioja variklis",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, diagnostika rodo praleidimą 4 cilindre",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, diagonstika rodo praleidimą 4 cilindre. Kiek kainuos?",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "mano f30 320d - ketvirtas cilindras praleidineja, dreba ant laisvu",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e60 530i, ketvirtas cilindras praleidineja, dreba ant laisvu, kas cia galetu buti?",
+  "target": [
+   "P0304",
+   "29D0"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, 5 cilindras nedirba, trukcioja variklis, kas cia galetu buti?",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "5 cilindras nedirba, trukcioja variklis",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "diagnostika rodo praleidima 5 cilindre, kas cia galetu buti?",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "diagnostika rodo praleidima 5 cilindre",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano 335i 2008 m. - penktas cilindras praleidinėja, dreba ant laisvų, ar galima važiuoti?",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "mano x5 e70 3.0d - penktas cilindras praleidineja, dreba ant laisvu, kas cia galetu buti?",
+  "target": [
+   "P0305",
+   "29D1"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu f20 116i, 6 cilindras nedirba, trūkčioja variklis",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, 6 cilindras nedirba, trūkčioja variklis, ar galima važiuoti?",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "diagnostika rodo praleidimą 6 cilindre",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, diagnostika rodo praleidimą 6 cilindre",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu x5 e70 3.0d, sestas cilindras praleidineja, dreba ant laisvu. kiek kainuos?",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "f30 320d: šeštas cilindras praleidinėja, dreba ant laisvų. kiek kainuos?",
+  "target": [
+   "P0306",
+   "29D2"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "pradejo trukcioti kai bake beveik neliko benzino ka daryti?",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, pradejo trukcioti kai bake beveik neliko benzino, kas cia galetu buti?",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, dega rezervo lempute ir motoras eme koseti",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "dega rezervo lempute ir motoras eme koseti ka daryti?",
+  "target": [
+   "29D9"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "detonacijos jutiklis, variklis silpnesnis, ar galima važiuoti?",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "e87 118d: detonacijos jutiklis, varilkis silpnesnis. kiek kainuos?",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "F10 520d: barska kalimas isibegejant ir maziau galios ka daryti?",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "barska kalimas isibegejant ir maziau galios ka daryti?",
+  "target": [
+   "P0325"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "ziema dyzelis sunkiai uzsiveda, ilgai mirksi spirale",
+  "target": [
+   "P0380",
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "ziema dyzelis sunkiai uzsiveda, ilgai mirksi spirale",
+  "target": [
+   "P0380",
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: kaitinimo žvakės, šaltą rytą vos užkuria. Kiek kainuos?",
+  "target": [
+   "P0380",
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu f30 320d, kaitinimo žvakės, šaltą rytą vos užkuria, ar aglima važiuoti?",
+  "target": [
+   "P0380",
+   "P0670"
+  ],
+  "system": "Uždegimas ir kaitinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "liesas mišinys, švilpia kažkas po kapotu",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "liesas misinys, svilpia kazkas po kapotu, kas cia galetu buti?",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu f30 320d, apsukos plaukia ir kuro korekcija ties riba",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, apsukos plaukia ir kuro korekcija ties riba ką daryti?",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu x5 e70 3.0d, švilpimas iš variklio, nelygios laisvos, per daug oro, kas čia galėtų būti?",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "švilpimas iš variklio, nelygios laisvos, per daug oro",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano x3 f25 20d - per riebus misinys, smirdi benzinu",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E60 530i, per riebus misinys, smirdi benzinu ka daryti?",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E46 318i, juodia ruksta pro duslintuva ir daug ryja, kas cia galetu buti?",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "juodai ruksta pro duslintuva ir daug ryja ka daryti?",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano X5 E70 3.0d - ilgai sukasi starteris kol uzsiveda, ypac karstas, kas cia galetu buti?",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1",
+   "29F2",
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "ilgai sukasi starteris kol užsiveda, ypač karštas ką daryti?",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1",
+   "29F2",
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, kuro slegis per mazas, trukcioja ir rodo sumazinta galia",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1",
+   "29F2",
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "kuro slėgis per mažas, trūkčioja ir rodo sumažintą galią",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1",
+   "29F2",
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano E46 318i - galvoju, kad mirsta auksto slegio kuro siurblys. Kiek kainuos?",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1",
+   "29F2",
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano 335i 2008 m. - galvoju, kad miršta aukšto slėgio kuro siurblys",
+  "target": [
+   "P0087",
+   "29DC",
+   "2FBF",
+   "29F1",
+   "29F2",
+   "2AAF"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "per aukstas kuro slegis rampoje, ar galima vaziuoti?",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, per aukštas kuro sėlgis rampoje, ar galima važiuoti?",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, rampos slėgis viršija normą, dirba nelygiai. Kiek kainuos?",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "rampos slėgis viršija normą, dirba nelygiai, ar galima važiuoti?",
+  "target": [
+   "P0088"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu bmw e90 320i, 1 cilindro purkstuko grnadine",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "e87 118d: 1 cilindro purkstuko grandine ka daryti?",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "nutrukes laidas iki pirmo purkstuko ka daryti?",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano F30 320d - nutrukes laidas iki pirmo purkstuko, ar galima vaziuoti?",
+  "target": [
+   "P0201"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "BMW E90 320i: 2 cilindro purkštuko grandinė. Kiek kainuos?",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "f20 116i: 2 cilindor purkštuko grandinė, ar galima važiuoti?",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e87 118d, nutrukes laidas iki antro purkstuko, ar gailma vaziuoti?",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu 335i 2008 m., nurtukes laidas iki antro purkstuko",
+  "target": [
+   "P0202"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "x3 f25 20d: 3 cilindro purkštuko grandinė",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu x5 e70 3.0d, 3 cilindro purkšutko grandinė. kiek kainuos?",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "nutrūkęs laidas iki trečio pukrštuko ką daryti?",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "nutrūkęs laidas iki trečio purkštuko ką daryti?",
+  "target": [
+   "P0203"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu 335i 2008 m., 4 cilindro purkstuko grandine ka daryti?",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, 4 cilindro purkštuko grandinė ką daryti?",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "nutrūkęs laidas iki ketvirto purkštuko",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano x5 e70 3.0d - nutrukes laidas iki ketvirto purkstuko, ar galima vaziuoti?",
+  "target": [
+   "P0204"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "5 cilindro purkstuko grandine ka daryti?",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, 5 cilindro purkštuko grandinė. Kiek kainuos?",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, nutrūkęs laidas iki penkto purkštuko",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano f10 520d - nutrukes laidas iki penkto purkstuko. kiek kainuos?",
+  "target": [
+   "P0205"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "6 cilindro purkstuko grandine",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "6 cilindro purkštuko grandinė, ar galima važiuoti?",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, nutrukes laidas iki sesot purkstuko. kiek kainuos?",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "nturūkęs laidas iki šešto purkštuko",
+  "target": [
+   "P0206"
+  ],
+  "system": "Kuro sistema ir mišinys"
+ },
+ {
+  "type": "symptom",
+  "query": "oro mases matuoklis, silpna trauka, ar galmia vaziuoti?",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, oro masės matuoklis, silpna trauka, ar galima važiuoti?",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano F10 520d - debitometras rodo nesamones, trukcioja, kas cia glaetu buti?",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F30 320d, debitometras rodo nesąmones, trūkčioja",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e87 118d, kolektoriaus slegio jutiklis",
+  "target": [
+   "P0106",
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "kloektoriaus slėgio jutiklis ką daryti?",
+  "target": [
+   "P0106",
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: įsiubrimo slėgio daviklis rodo neteisingai ką daryti?",
+  "target": [
+   "P0106",
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "isiurbimo slegio daviklis rodo neteisingai ka daryti?",
+  "target": [
+   "P0106",
+   "195002"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu f10 520d, isiurbiamo oro temperaturos jutiklis",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "įsiurbiamo oro temperatūros jutiklis, kas čia galėtų būti?",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, oro temperatūros daviklis rodo minus keturiasdešimt",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "oro temperatūros daviklis rodo minus keturiasdešimt",
+  "target": [
+   "P0113"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, turbina perpučia ir dingsta trauka",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turbina perpučia ir dnigsta trauka",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E87 118d, per didelis pripūtimas, meta į avarinį ką daryti?",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E60 530i, per didelis pripūtimas, meta į avarinį, ar galima važiuoti?",
+  "target": [
+   "P0234"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turbo nepučia, nėra traukso",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308",
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, turbo nepučia, nėra traukos. kiek kainuos?",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308",
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: per mzaas priputimas, svilpia turbina",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308",
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "f30 320d: per mžaas pripūtimas, švilpia turbina ką daryti?",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308",
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "priputimo slegis zemas, galia sumazinta, ar galima vaziuoti?",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308",
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, pripūtimo slėgis žemas, galia sumažinta, kas čia galėtų būti?",
+  "target": [
+   "P0299",
+   "30FF",
+   "2C57",
+   "120308",
+   "3100"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, turbo valdymo vožutvo elektros gedimas",
+  "target": [
+   "P0045",
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu X3 F25 20d, turbo valdymo vožtuvo elektros gedimas, ar galima važiuoti?",
+  "target": [
+   "P0045",
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "mano e60 530i - pripūtimo solenoido grandinė, ar galima važiuoti?",
+  "target": [
+   "P0045",
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: priputimo solenoido grandine",
+  "target": [
+   "P0045",
+   "2ABC"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "laisvos apsukos šokinėja, kas čia galėtų būti?",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "f10 520d: laisvos apsukos šokinėja, kas čia galtėų būti?",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E87 118d, sustojus užgęsta, apsukos krenta, ar galima važiuoti?",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "bmw e90 320i: sustojus užgęsta, apsukos krenta",
+  "target": [
+   "P0505"
+  ],
+  "system": "Oro tiekimas ir pripūtimas"
+ },
+ {
+  "type": "symptom",
+  "query": "BMW E90 320i: įsiurbimo VANOS, gaila sumažinta",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82",
+   "2A7C",
+   "2D5A",
+   "2D5B",
+   "130104",
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, įsiurbimo vanos, galia sumažinta",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82",
+   "2A7C",
+   "2D5A",
+   "2D5B",
+   "130104",
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F30 320d, vanosas isiurbimo puseje stringa",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82",
+   "2A7C",
+   "2D5A",
+   "2D5B",
+   "130104",
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "vanosas įsiurbimo pusėje stringa",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82",
+   "2A7C",
+   "2D5A",
+   "2D5B",
+   "130104",
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "mano bmw e90 320i - isiurbimo skirstymo velenas neatitinka padeties ka daryti?",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82",
+   "2A7C",
+   "2D5A",
+   "2D5B",
+   "130104",
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "isiurbimo sikrstymo velenas neatitinka padeties, ar galima vaziuoti?",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82",
+   "2A7C",
+   "2D5A",
+   "2D5B",
+   "130104",
+   "130108"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e87 118d, ismetimo vanos, silpna trauka",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87",
+   "2A7A",
+   "2D60",
+   "2D61",
+   "130304",
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "išmetimo VANOS, islpna trauka",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87",
+   "2A7A",
+   "2D60",
+   "2D61",
+   "130304",
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, vanosas ismetimo puseje uzstriges",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87",
+   "2A7A",
+   "2D60",
+   "2D61",
+   "130304",
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu f20 116i, vanosas ismetimo puseje uzstriges, ar galima vaziuoti?",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87",
+   "2A7A",
+   "2D60",
+   "2D61",
+   "130304",
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "mano 335i 2008 m. - išmetimo skirstymo velenas vėluoja",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87",
+   "2A7A",
+   "2D60",
+   "2D61",
+   "130304",
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano 335i 2008 m. - išmetimo skirstymo velenas vėluoja ką daryti?",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87",
+   "2A7A",
+   "2D60",
+   "2D61",
+   "130304",
+   "130308"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "mano x3 f25 20d - barska grandine uzveadnt",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, barska grandine uzvedant",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "skirstymo grandinė ištempta, velenai nesutampa",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, skirstymo grandine istempta, velneai nesutampa, ar galima vaziuoti?",
+  "target": [
+   "P0016"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F20 116i, skirstymo veleno daviklis ka daryti?",
+  "target": [
+   "P0340",
+   "2A9A",
+   "2AA1",
+   "2D9F",
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: skirstymo veleno daviklis. kiek kainuos?",
+  "target": [
+   "P0340",
+   "2A9A",
+   "2AA1",
+   "2D9F",
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, ilgai užsiveda, kaltas veleno jutiklis",
+  "target": [
+   "P0340",
+   "2A9A",
+   "2AA1",
+   "2D9F",
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "ilgai uzsiveda, kaltas evleno jutiklis. kiek kainuos?",
+  "target": [
+   "P0340",
+   "2A9A",
+   "2AA1",
+   "2D9F",
+   "2DA1"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, alkuninio veleno daviklis, neuzsiveda, kas cia galetu buti?",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "mano bmw e90 320i - alkuninio veleno daviklis, neuzsiveda, kas cia galetu buti?",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E46 318i, vaziuojant staiga uzgesta, tachometras nerodo, ar aglima vaziuoti?",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e60 530i, vaziuojant staiga uzgesta, tachometras nerodo",
+  "target": [
+   "P0335"
+  ],
+  "system": "Skirstymo velenai ir VANOS"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano F20 116i - katalizatorius blogai valo, nepraeisiu TA. Kiek kainuos?",
+  "target": [
+   "P0420",
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano BMW E90 320i - kataliztaorius blogai valo, nepraeisiu TA. Kiek kainuos?",
+  "target": [
+   "P0420",
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano E87 118d - smirdi sieros vandeniliu, katalizatoriaus efektyvumas. Kiek kainuos?",
+  "target": [
+   "P0420",
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F10 520d, smirdi sieros vandeniliu, katalizatoriaus efektyvumas",
+  "target": [
+   "P0420",
+   "P0430"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e60 530i, lambda zondas neveikia. kiek kainuos?",
+  "target": [
+   "P0030",
+   "P0130",
+   "P0133",
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "lambda ozndas neveikia, ar galima vaziuoti?",
+  "target": [
+   "P0030",
+   "P0130",
+   "P0133",
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "deguonies jutiklis prieš katalizatorių",
+  "target": [
+   "P0030",
+   "P0130",
+   "P0133",
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "mano e46 318i - deguonies jutiklis pries katalizatoriu. kiek kainuos?",
+  "target": [
+   "P0030",
+   "P0130",
+   "P0133",
+   "P0134"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "kuro garų sistema, nuotėkis ką daryti?",
+  "target": [
+   "P0442",
+   "P0455",
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "kuro garu sistema, nuotekis ka daryti?",
+  "target": [
+   "P0442",
+   "P0455",
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, užsidegė lmeputė po kuro pylimo, gal neužsukau dangtelio, kas čia galėtų būti?",
+  "target": [
+   "P0442",
+   "P0455",
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "x5 e70 3.0d: uzsidege lempute po kuro pylimo, gal neuzsukau dangtelio ka daryti?",
+  "target": [
+   "P0442",
+   "P0455",
+   "P0456"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu f10 520d, antrinio oro siurblys",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e60 530i, antrinio oro suirblys",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "F20 116i: po salto uzvedimo uzia ir rodo antrinio oro klaida",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e60 530i, po salto uzvedimo uzia ir rodo antrinio oro klaida",
+  "target": [
+   "P0491"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "egr vožutvas užsikimšęs, juodi dūmai ką daryti?",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano X5 E70 3.0d - EGR votzuvas uzsikimses, juodi dumai",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, recirkuliacijos voztuvas, dyzelis silpnas, ar galima vaziuoti?",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "f30 320d: recirkuliacijos vožtuvas, dyzelis silpnas, kas čia gaėltų būti?",
+  "target": [
+   "P0401"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, daleliu filtras uzsikimses, nera traukos",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A",
+   "245700",
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "mano 335i 2008 m. - daleliu filtars uzsikimses, nera traukos, ar galima vaziuoti?",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A",
+   "245700",
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu X5 E70 3.0d, vazineju trumpus atstumus po miesta, uzsidege DPF lempute, kas cia galetu buti?",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A",
+   "245700",
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "vazineju trumpus atstumus po miesta, uzsidege DPF lempute ka daryti?",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A",
+   "245700",
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu X5 E70 3.0d, saziu filtras nesiregeneruoja. Kiek kainuos?",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A",
+   "245700",
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano BMW E90 320i - saziu filtras nesiregeneruoja, kas cia gaeltu buti?",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A",
+   "245700",
+   "245800"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "X3 F25 20d: ismetamuuj duju slegio jutiklis, kas cia galetu buti?",
+  "target": [
+   "258300",
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "ismetamuju duju slegio jutiklis",
+  "target": [
+   "258300",
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "mano f10 520d - piresslegio daviklis rodo per daug ka daryti?",
+  "target": [
+   "258300",
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, priesslegio daviklis rodo per daug ka daryti?",
+  "target": [
+   "258300",
+   "28DE00"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu BMW E90 320i, kiteuju daleliu jutiklis",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "bmw e90 320i: kietųjų dalelių jutiklis. kiek kainuos?",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E87 118d, dalelių sensorius, elektros klaida ką daryti?",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "daleliu sensorius, elektros klaida",
+  "target": [
+   "2BA100"
+  ],
+  "system": "Išmetimas ir emisijos"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano E87 118d - aušinimo skysčio temperatūros jutiklis, ar galima važiuoti?",
+  "target": [
+   "P0116",
+   "P0117",
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "aušinimo skysčio temperatūros jutiklis ką daryti?",
+  "target": [
+   "P0116",
+   "P0117",
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e60 530i, temperatūros rodyklė šokinėja, ventiliatorius ūžia ką daryti?",
+  "target": [
+   "P0116",
+   "P0117",
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "tepmeraturos rodykle sokineja, ventiliatorius uzia, ar galima vaziuoti?",
+  "target": [
+   "P0116",
+   "P0117",
+   "P0118"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu e87 118d, variklis ilgai nešyla",
+  "target": [
+   "P0128",
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu E87 118d, variklis ilgai nešyla, ar galima važiuoti?",
+  "target": [
+   "P0128",
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "e60 530i: temperatūra nepakyla iki normos, salone šalta. kiek kainuos?",
+  "target": [
+   "P0128",
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, temperatūra nepakyla iki normos, salone šalta",
+  "target": [
+   "P0128",
+   "P0597"
+  ],
+  "system": "Aušinimas"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F10 520d, akumuliatorius silpnas, vos užsuka, kas čia galėtų būti?",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F30 320d, akumuliatorius silpnas, vos užsuka. Kiek kainuos?",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano x3 f25 20d - zema itampa, dega daug lempuciu ka daryti?",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, zema itampa, dega daug lempuciu, ar galiam vaziuoti?",
+  "target": [
+   "P0562"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "f10 520d: per auksat itampa, ar galima vaziuoti?",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "E46 318i: per auksta itampa",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu X5 E70 3.0d, generatorius krauna per daug ka daryti?",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, generatoirus krauna per daug",
+  "target": [
+   "P0563"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "variklio kompiuterio vidinė klaida",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano 335i 2008 m. - variklio kompiuterio vidine klaida ka daryti?",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "e46 318i: ecu rpocesoriaus gedimas. kiek kainuos?",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano e46 318i - ecu procesoriaus gedimas ka daryti?",
+  "target": [
+   "P0606"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, nera rysio su variklio bolku",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "F30 320d: nėra ryšio su variklio bloku",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "mano x5 e70 3.0d - dega visos lemputės, can ryšys su ecu dingo. kiek kainuos?",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu bmw e90 320i, dega visos lemputės, can ryšys su ecu dingo ką daryti?",
+  "target": [
+   "U0100"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, nera rysio su abs bloku. kiek kainuos?",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "nėra ryišo su ABS bloku",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "e60 530i: dega abs, rysio klaida su stabdziu moduliu",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "dega abs, ryšio klaiad su stabdžių moduliu. kiek kainuos?",
+  "target": [
+   "U0121"
+  ],
+  "system": "Elektra, valdymo blokai ir ryšys"
+ },
+ {
+  "type": "symptom",
+  "query": "x5 e70 3.0d: deze kietai perjungineja, avarinis rezimas",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "335i 2008 m.: dėžė kietai perjunginėja, avarinis režimas, ar galima važiuoti?",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "Turiu F30 320d, automatine pavaru deze meta klaida",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "autoamtinė pavarų dėžė meta klaidą",
+  "target": [
+   "P0700"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "spidometras nerood greičio, ar galima važiuoti?",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "F20 116i: spidometras nerodo greicio, kas cia glaetu buti?",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "greicio jutiklis neveikia",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "greičio jutiklis neveikia",
+  "target": [
+   "P0500"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "Mano F20 116i - rato greciio daviklis, dega ABS",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "Sveiki, rato greicio daviklis, dega ABS ka daryti?",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "sveiki, abs jutiklis prie rato",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "symptom",
+  "query": "turiu 335i 2008 m., abs jutiklis prie rato. kiek kainuos?",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "system": "Transmisija ir važiuoklė"
+ },
+ {
+  "type": "ood_code",
+  "query": "34ba4c",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "7b4a55",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "7cc31e",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "e60 530i meta 90ee",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida 9FEF14",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "e87 118d meta ac38",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "B14B7",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida b2b68",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "F30 320d meta B3071",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "bb1586",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida bd25",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida BDB0CE",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "f10 520d meta c9f9e0",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida d845",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "lkaida da52",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida e893",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida FE757C",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida p0283",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida P05EA",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida p08c3",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida P0C2C",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida P0C63",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "p1087",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "F20 116i meta P116F",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "P121A",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida P145C",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "F20 116i meta P1795",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida P1C24",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "e46 318i meta p1fc5",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida p20b7",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "P215E",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "f10 520d meta p235a",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "e46 318i meta p25f3",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "P268A",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "lkaida p2a47",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "X5 E70 3.0d meta P2E71",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida p3b35",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida u08bc",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "x5 e70 3.0d meta u179f",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_code",
+  "query": "klaida U22F2",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "Mano X5 E70 3.0d - kaip pakeisti valytuvų gumas, kas čia galtėų būti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "kaip pakeisti valytuvu gumas",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "F30 320d: nemoka groti radijas per bluetooth ką daryti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "mano e46 318i - nemoka groti radijas per bluetooth",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "turiu e60 530i, kur pilti langų plovimo skystį",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "kur pilti langu plovimo skysti ka daryti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "turiu f10 520d, kokisa padangas rinktis žiemai, kas čia galėtų būti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "mano e60 530i - kokias padangas rinktis ziemai, kas cia galteu buti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "mano e60 530i - kaip nustatyti laikrodį prietaisų skydelyje, ar galima važiuoti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "Mano X3 F25 20d - kaip nustatyti laikrodį prietaisų skydelyje, ar galima važiuoti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "Sveiki, sedyniu sildymas neveikia ka daryti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "turiu f20 116i, sedyniu sildymas neveikia. kiek kainuos?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "mano e60 530i - girgzda durys atidarant ka daryti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "turiu e87 118d, girgzda udrys atidarant ka daryti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "Mano E87 118d - kiek kainuoja tepalu keitimas, kas cia galetu buti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "Mano F10 520d - kiek kainuoja tepalų keitmias",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "Tuiru E87 118d, kaip atrakinti mašiną be rakto pultelio baterijos",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "kaip atrakinti masina be rakto pultelio baterijos, ar galima vaziuoti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "kodel rasoja langai is vidaus, ar galima vaziuoti?",
+  "target": [],
+  "system": null
+ },
+ {
+  "type": "ood_offtopic",
+  "query": "kodėl rasoja langai iš vidaus, ar galima važiuoti?",
+  "target": [],
+  "system": null
+ }
+]
