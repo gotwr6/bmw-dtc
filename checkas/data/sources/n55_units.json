@@ -1,0 +1,7992 @@
+[
+{
+"k": "L",
+"en": "Throttle valve, function",
+"id": "L0000"
+},
+{
+"k": "R",
+"en": "jammed permanently",
+"id": "R0001"
+},
+{
+"k": "R",
+"en": "jammed briefly",
+"id": "R0002"
+},
+{
+"k": "R",
+"en": "sluggish, too slow",
+"id": "R0003"
+},
+{
+"k": "L",
+"en": "Mass air flow sensor, plausibility",
+"id": "L0004"
+},
+{
+"k": "R",
+"en": "Air mass compared with model too high",
+"id": "R0005"
+},
+{
+"k": "R",
+"en": "Air mass compared with model too low",
+"id": "R0006"
+},
+{
+"k": "L",
+"en": "Air mass sensor, signal",
+"id": "L0007"
+},
+{
+"k": "R",
+"en": "Implausible period duration, loose contact with low frequency",
+"id": "R0008"
+},
+{
+"k": "R",
+"en": "Implausible period duration, loose contact with high frequency",
+"id": "R0009"
+},
+{
+"k": "R",
+"en": "Short-circuit or line break (open circuit)",
+"id": "R0010"
+},
+{
+"k": "L",
+"en": "Accelerator pedal module, pedal sensor 1, electrical",
+"id": "L0011"
+},
+{
+"k": "R",
+"en": "Short circuit to B+",
+"id": "R0012"
+},
+{
+"k": "R",
+"en": "Short circuit to earth or line disconnection",
+"id": "R0013"
+},
+{
+"k": "L",
+"en": "Pedal module, pedal sensor 2, electrical",
+"id": "L0014"
+},
+{
+"k": "T",
+"en": "Accelerator-pedal module, pedal-travel sensor Multiple fault",
+"id": "T0015"
+},
+{
+"k": "L",
+"en": "Accelerator pedal module, pedal position sensor, plausibility",
+"id": "L0016"
+},
+{
+"k": "R",
+"en": "synchronisation error between signal 1 and Signal 2",
+"id": "R0017"
+},
+{
+"k": "L",
+"en": "Absolute pressure sensor, intake manifold, plausibility",
+"id": "L0018"
+},
+{
+"k": "R",
+"en": "Intake-manifold pressure too high",
+"id": "R0019"
+},
+{
+"k": "R",
+"en": "Intake-manifold pressure too low",
+"id": "R0020"
+},
+{
+"k": "L",
+"en": "Absolute pressure sensor, intake pipe, electrical",
+"id": "L0021"
+},
+{
+"k": "R",
+"en": "Short circuit to earth",
+"id": "R0022"
+},
+{
+"k": "L",
+"en": "Ambient pressure sensor, electrical",
+"id": "L0023"
+},
+{
+"k": "R",
+"en": "Short to B+ or open circuit",
+"id": "R0024"
+},
+{
+"k": "L",
+"en": "Ambient pressure sensor, overrun",
+"id": "L0025"
+},
+{
+"k": "R",
+"en": "Pressure too high",
+"id": "R0026"
+},
+{
+"k": "R",
+"en": "Pressure too low",
+"id": "R0027"
+},
+{
+"k": "L",
+"en": "Ambient pressure sensor, plausibility",
+"id": "L0028"
+},
+{
+"k": "R",
+"en": "Pressure implausible",
+"id": "R0029"
+},
+{
+"k": "L",
+"en": "Throttle-valve angle - intake-manifold pressure, correlation",
+"id": "L0030"
+},
+{
+"k": "R",
+"en": "Limit value exceeded",
+"id": "R0031"
+},
+{
+"k": "R",
+"en": "Limit value not exceeded",
+"id": "R0032"
+},
+{
+"k": "L",
+"en": "Throttle valve, throttle valve potentiometer 1, electrical",
+"id": "L0033"
+},
+{
+"k": "L",
+"en": "Throttle valve, throttle potentiometer 2, electrical",
+"id": "L0034"
+},
+{
+"k": "L",
+"en": "Throttle valve",
+"id": "L0035"
+},
+{
+"k": "R",
+"en": "Limp-home operating mode active",
+"id": "R0036"
+},
+{
+"k": "L",
+"en": "Throttle valve, throttle potentiometer",
+"id": "L0037"
+},
+{
+"k": "R",
+"en": "plausibility Timing fault between potentiometer 1 and potentiometer 2",
+"id": "R0038"
+},
+{
+"k": "L",
+"en": "DME, internal fault, activation of throttle valve",
+"id": "L0039"
+},
+{
+"k": "R",
+"en": "Short circuit",
+"id": "R0040"
+},
+{
+"k": "R",
+"en": "Excess temperature or current too high",
+"id": "R0041"
+},
+{
+"k": "R",
+"en": "Internal communication fault",
+"id": "R0042"
+},
+{
+"k": "R",
+"en": "Line disconnection",
+"id": "R0043"
+},
+{
+"k": "L",
+"en": "Throttle valve actuator, closing spring test",
+"id": "L0044"
+},
+{
+"k": "R",
+"en": "Cancellation of check, spring does not close",
+"id": "R0045"
+},
+{
+"k": "R",
+"en": "Fault during spring check",
+"id": "R0046"
+},
+{
+"k": "L",
+"en": "Throttle valve actuator, opening spring test",
+"id": "L0047"
+},
+{
+"k": "R",
+"en": "Cancellation of check, spring does not open",
+"id": "R0048"
+},
+{
+"k": "L",
+"en": "Throttle valve, adaptation",
+"id": "L0049"
+},
+{
+"k": "R",
+"en": "emergency running position not adapted",
+"id": "R0050"
+},
+{
+"k": "R",
+"en": "Marginal conditions not met",
+"id": "R0051"
+},
+{
+"k": "R",
+"en": "Marginal conditions not met; battery voltage too low",
+"id": "R0052"
+},
+{
+"k": "R",
+"en": "Initial adaptation, lower limit position not taught in",
+"id": "R0053"
+},
+{
+"k": "R",
+"en": "Teach in again, lower limit position not taught in",
+"id": "R0054"
+},
+{
+"k": "L",
+"en": "Intake air system",
+"id": "L0055"
+},
+{
+"k": "R",
+"en": "Suspicion of leaks between turbocharger and intake valves",
+"id": "R0056"
+},
+{
+"k": "L",
+"en": "Coolant temperature sensor, electrical",
+"id": "L0057"
+},
+{
+"k": "L",
+"en": "Coolant temperature sensor, cold start",
+"id": "L0058"
+},
+{
+"k": "R",
+"en": "Coolant temperature too high",
+"id": "R0059"
+},
+{
+"k": "R",
+"en": "Coolant temperature too low",
+"id": "R0060"
+},
+{
+"k": "L",
+"en": "Coolant temperature sensor, plausibility",
+"id": "L0061"
+},
+{
+"k": "R",
+"en": "Signal change too fast",
+"id": "R0062"
+},
+{
+"k": "R",
+"en": "Engine temperature compared with model implausibly too low",
+"id": "R0063"
+},
+{
+"k": "R",
+"en": "Engine temperature implausible",
+"id": "R0064"
+},
+{
+"k": "L",
+"en": "Outside temperature sensor, signal",
+"id": "L0065"
+},
+{
+"k": "R",
+"en": "Upper threshold value exceeded",
+"id": "R0066"
+},
+{
+"k": "R",
+"en": "Lower threshold value undershot",
+"id": "R0067"
+},
+{
+"k": "R",
+"en": "CAN message faulty",
+"id": "R0068"
+},
+{
+"k": "L",
+"en": "Outside temperature sensor, plausibility",
+"id": "L0069"
+},
+{
+"k": "R",
+"en": "Ambient temperature higher than model temperature",
+"id": "R0070"
+},
+{
+"k": "R",
+"en": "Ambient temperature less than model temperature",
+"id": "R0071"
+},
+{
+"k": "L",
+"en": "Intake air temperature sensor, cold start",
+"id": "L0072"
+},
+{
+"k": "R",
+"en": "Intake-air temperature too high",
+"id": "R0073"
+},
+{
+"k": "R",
+"en": "Intake-air temperature too low",
+"id": "R0074"
+},
+{
+"k": "L",
+"en": "Intake air temperature sensor, electrical",
+"id": "L0075"
+},
+{
+"k": "R",
+"en": "Signal not plausible",
+"id": "R0076"
+},
+{
+"k": "L",
+"en": "Intake air temperature sensor, plausibility",
+"id": "L0077"
+},
+{
+"k": "L",
+"en": "Charge-air temperature sensor, cold start",
+"id": "L0078"
+},
+{
+"k": "R",
+"en": "Charge air temperature too high",
+"id": "R0079"
+},
+{
+"k": "R",
+"en": "Charge-air temperature too low",
+"id": "R0080"
+},
+{
+"k": "L",
+"en": "Charge-air temperature sensor, electrical",
+"id": "L0081"
+},
+{
+"k": "L",
+"en": "Charge-air temperature sensor, plausibility",
+"id": "L0082"
+},
+{
+"k": "R",
+"en": "Signal frozen",
+"id": "R0083"
+},
+{
+"k": "L",
+"en": "Charge-air temperature sensor, gradient",
+"id": "L0084"
+},
+{
+"k": "R",
+"en": "Rise too high",
+"id": "R0085"
+},
+{
+"k": "L",
+"en": "Injection system, cylinder {n}, activation",
+"id": "L0086"
+},
+{
+"k": "R",
+"en": "High voltage side; short to ground",
+"id": "R0087"
+},
+{
+"k": "R",
+"en": "Low voltage side; short to positive",
+"id": "R0088"
+},
+{
+"k": "R",
+"en": "High voltage side; short to positive",
+"id": "R0089"
+},
+{
+"k": "R",
+"en": "Low voltage side; short circuit to earth",
+"id": "R0090"
+},
+{
+"k": "L",
+"en": "Injection system, cylinder {n} high voltage side, activation",
+"id": "L0091"
+},
+{
+"k": "R",
+"en": "Interturn fault",
+"id": "R0092"
+},
+{
+"k": "L",
+"en": "Fuel injector, cylinder {n}, high voltage side, activation",
+"id": "L0093"
+},
+{
+"k": "L",
+"en": "Injection system, cylinder {n}, high-voltage side, activation",
+"id": "L0094"
+},
+{
+"k": "L",
+"en": "Fuel injector, cylinder {n} low voltage side, activation",
+"id": "L0095"
+},
+{
+"k": "R",
+"en": "Booster time window",
+"id": "R0096"
+},
+{
+"k": "L",
+"en": "Injection system, cylinder {n} low voltage side, activation",
+"id": "L0097"
+},
+{
+"k": "L",
+"en": "Injection systems, voltage supply",
+"id": "L0098"
+},
+{
+"k": "L",
+"en": "DME, internal fault, HDEV output stage module 1",
+"id": "L0099"
+},
+{
+"k": "R",
+"en": "SPI communication faulty",
+"id": "R0100"
+},
+{
+"k": "L",
+"en": "DME, internal fault, HDEV output stage module 2",
+"id": "L0101"
+},
+{
+"k": "R",
+"en": "SPI communication implausible",
+"id": "R0102"
+},
+{
+"k": "R",
+"en": "SPI communication, signal fault",
+"id": "R0103"
+},
+{
+"k": "L",
+"en": "Mixture adaptation, lower engine speed range",
+"id": "L0104"
+},
+{
+"k": "R",
+"en": "Mixture at partial load too lean",
+"id": "R0105"
+},
+{
+"k": "R",
+"en": "Mixture at partial load too rich",
+"id": "R0106"
+},
+{
+"k": "T",
+"en": "Oxygen sensor before catalytic converter Exhaust gas after cat. conv. too rich",
+"id": "T0107"
+},
+{
+"k": "T",
+"en": "Oxygen sensor before catalytic converter Exhaust gas after cat. conv. too lean",
+"id": "T0108"
+},
+{
+"k": "L",
+"en": "Rail pressure sensor, electrical",
+"id": "L0109"
+},
+{
+"k": "L",
+"en": "Fuel supply system",
+"id": "L0110"
+},
+{
+"k": "R",
+"en": "Pressure too high, emergency operation with low pressure",
+"id": "R0111"
+},
+{
+"k": "L",
+"en": "Low pressure fuel system",
+"id": "L0112"
+},
+{
+"k": "R",
+"en": "Power of FP is too high for actual pressure",
+"id": "R0113"
+},
+{
+"k": "L",
+"en": "Low pressure fuel system, signal",
+"id": "L0114"
+},
+{
+"k": "R",
+"en": "voltage of electrical fuel pump implausible",
+"id": "R0115"
+},
+{
+"k": "L",
+"en": "Low pressure fuel system, control",
+"id": "L0116"
+},
+{
+"k": "R",
+"en": "Actual pressure too low",
+"id": "R0117"
+},
+{
+"k": "R",
+"en": "Actual pressure too high",
+"id": "R0118"
+},
+{
+"k": "L",
+"en": "Fuel pressure",
+"id": "L0119"
+},
+{
+"k": "R",
+"en": "Pressure below minimum pressure; injection deactivation for catalytic converter protection",
+"id": "R0120"
+},
+{
+"k": "L",
+"en": "Fuel supply system, oxygen sensor emissions control",
+"id": "L0121"
+},
+{
+"k": "R",
+"en": "upper limit exceeded",
+"id": "R0122"
+},
+{
+"k": "R",
+"en": "lower limit undershot",
+"id": "R0123"
+},
+{
+"k": "L",
+"en": "High fuel pressure after engine shutdown",
+"id": "L0124"
+},
+{
+"k": "L",
+"en": "High-pressure fuel system, cold start",
+"id": "L0125"
+},
+{
+"k": "L",
+"en": "Rail pressure sensor, voltage check",
+"id": "L0126"
+},
+{
+"k": "R",
+"en": "upper threshold exceeded",
+"id": "R0127"
+},
+{
+"k": "R",
+"en": "lower threshold not reached",
+"id": "R0128"
+},
+{
+"k": "L",
+"en": "Rail pressure sensor, plausibility",
+"id": "L0129"
+},
+{
+"k": "R",
+"en": "Maximum pressure exceeded",
+"id": "R0130"
+},
+{
+"k": "R",
+"en": "Minimum pressure undershot",
+"id": "R0131"
+},
+{
+"k": "L",
+"en": "Fuel low-pressure sensor, electrical",
+"id": "L0132"
+},
+{
+"k": "L",
+"en": "High pressure fuel system, fuel pressure",
+"id": "L0133"
+},
+{
+"k": "L",
+"en": "Quantity control valve, activation",
+"id": "L0134"
+},
+{
+"k": "L",
+"en": "Boost pressure control, upper value",
+"id": "L0135"
+},
+{
+"k": "R",
+"en": "Boost pressure too high",
+"id": "R0136"
+},
+{
+"k": "L",
+"en": "Charge-air pressure control, lower value",
+"id": "L0137"
+},
+{
+"k": "R",
+"en": "Boost pressure too low",
+"id": "R0138"
+},
+{
+"k": "L",
+"en": "Boost pressure control, deactivation",
+"id": "L0139"
+},
+{
+"k": "R",
+"en": "Boost-pressure build-up blocked",
+"id": "R0140"
+},
+{
+"k": "L",
+"en": "Boost pressure sensor, electrical",
+"id": "L0141"
+},
+{
+"k": "T",
+"en": "Boost pressure sensor. Pressure too high",
+"id": "T0142"
+},
+{
+"k": "T",
+"en": "Boost pressure sensor. Pressure too low",
+"id": "T0143"
+},
+{
+"k": "L",
+"en": "Boost pressure sensor, plausibility",
+"id": "L0144"
+},
+{
+"k": "R",
+"en": "Pressure before throttle valve too high",
+"id": "R0145"
+},
+{
+"k": "R",
+"en": "Pressure before throttle valve too low",
+"id": "R0146"
+},
+{
+"k": "R",
+"en": "Pressure before throttle valve too high when engine not running",
+"id": "R0147"
+},
+{
+"k": "R",
+"en": "Pressure before throttle valve too low when engine not running",
+"id": "R0148"
+},
+{
+"k": "L",
+"en": "Diverter valve, actuation",
+"id": "L0149"
+},
+{
+"k": "L",
+"en": "Blow-off valve, mechanics",
+"id": "L0150"
+},
+{
+"k": "R",
+"en": "Jammed closed",
+"id": "R0151"
+},
+{
+"k": "L",
+"en": "Wastegate valve, activation",
+"id": "L0152"
+},
+{
+"k": "L",
+"en": "Oxygen sensor after catalytic converter, dynamics, from rich to lean",
+"id": "L0153"
+},
+{
+"k": "R",
+"en": "Slow response",
+"id": "R0154"
+},
+{
+"k": "L",
+"en": "Oxygen sensor heating before catalytic converter, function",
+"id": "L0155"
+},
+{
+"k": "R",
+"en": "Heater fault",
+"id": "R0156"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, dynamics",
+"id": "L0157"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, installation",
+"id": "L0158"
+},
+{
+"k": "R",
+"en": "Sensor not connected",
+"id": "R0159"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, line fault",
+"id": "L0160"
+},
+{
+"k": "R",
+"en": "Line disconnection, Nernst cable",
+"id": "R0161"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, signal lines",
+"id": "L0162"
+},
+{
+"k": "L",
+"en": "DME, internal fault, oxygen sensor before catalytic converter",
+"id": "L0163"
+},
+{
+"k": "R",
+"en": "Oxygen-sensor module, signal-circuit adaptation values too high",
+"id": "R0164"
+},
+{
+"k": "R",
+"en": "Oxygen-sensor module, undervoltage",
+"id": "R0165"
+},
+{
+"k": "R",
+"en": "Initialisation error",
+"id": "R0166"
+},
+{
+"k": "R",
+"en": "Communication fault",
+"id": "R0167"
+},
+{
+"k": "L",
+"en": "Oxygen sensor heating before catalytic converter, activation",
+"id": "L0168"
+},
+{
+"k": "L",
+"en": "Oxygen sensor heating after catalytic converter, activation",
+"id": "L0169"
+},
+{
+"k": "L",
+"en": "Oxygen sensor heating after catalytic converter, function",
+"id": "L0170"
+},
+{
+"k": "R",
+"en": "Internal resistance too high",
+"id": "R0171"
+},
+{
+"k": "L",
+"en": "Oxygen sensor after catalytic converter, system check",
+"id": "L0172"
+},
+{
+"k": "R",
+"en": "Signal fixed at lean",
+"id": "R0173"
+},
+{
+"k": "R",
+"en": "Signal fixed at grease",
+"id": "R0174"
+},
+{
+"k": "L",
+"en": "Oxygen sensor after catalytic converter, electrical",
+"id": "L0175"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, pump power cable",
+"id": "L0176"
+},
+{
+"k": "R",
+"en": "Oxygen sensor control value above threshold due to open pump current cable",
+"id": "R0177"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, in coasting/overrun mode",
+"id": "L0178"
+},
+{
+"k": "R",
+"en": "Signal outside limit value",
+"id": "R0179"
+},
+{
+"k": "R",
+"en": "Open circuit, pump current lead",
+"id": "R0180"
+},
+{
+"k": "R",
+"en": "Open circuit, virtual ground",
+"id": "R0181"
+},
+{
+"k": "T",
+"en": "Oxygen sensor before catalytic converter, electric Nernst cell resistance or ceramic temperature implausible, line or heating fault",
+"id": "T0182"
+},
+{
+"k": "L",
+"en": "Oxygen sensor before catalytic converter, system check",
+"id": "L0183"
+},
+{
+"k": "L",
+"en": "Valvetronic, adjustment range",
+"id": "L0184"
+},
+{
+"k": "R",
+"en": "Stop not learnt",
+"id": "R0185"
+},
+{
+"k": "R",
+"en": "Fault range check",
+"id": "R0186"
+},
+{
+"k": "R",
+"en": "Range check, deviation to master adaptation",
+"id": "R0187"
+},
+{
+"k": "L",
+"en": "Intake VANOS solenoid valve, actuation",
+"id": "L0188"
+},
+{
+"k": "T",
+"en": "Variable camshaft timing control (VANOS), exhaust, cold start not controllable",
+"id": "T0189"
+},
+{
+"k": "L",
+"en": "Variable camshaft timing control (VANOS), intake, cold start",
+"id": "L0190"
+},
+{
+"k": "R",
+"en": "not controllable",
+"id": "R0191"
+},
+{
+"k": "L",
+"en": "VANOS intake",
+"id": "L0192"
+},
+{
+"k": "R",
+"en": "control fault, camshaft stuck",
+"id": "R0193"
+},
+{
+"k": "R",
+"en": "Control fault, position not reached",
+"id": "R0194"
+},
+{
+"k": "L",
+"en": "VANOS, exhaust",
+"id": "L0195"
+},
+{
+"k": "L",
+"en": "Exhaust VANOS solenoid valve, actuation",
+"id": "L0196"
+},
+{
+"k": "L",
+"en": "Intake camshaft sensor",
+"id": "L0197"
+},
+{
+"k": "R",
+"en": "Signal implausible",
+"id": "R0198"
+},
+{
+"k": "L",
+"en": "Inlet camshaft",
+"id": "L0199"
+},
+{
+"k": "R",
+"en": "Angle offset with respect to crankshaft outside tolerance",
+"id": "R0200"
+},
+{
+"k": "L",
+"en": "Exhaust camshaft sensor",
+"id": "L0201"
+},
+{
+"k": "L",
+"en": "Exhaust camshaft",
+"id": "L0202"
+},
+{
+"k": "R",
+"en": "Intake camshaft not in locking position at start up",
+"id": "R0203"
+},
+{
+"k": "L",
+"en": "Valvetronic relay, activation",
+"id": "L0204"
+},
+{
+"k": "T",
+"en": "Valvetronic, component protection, output stage System switch-off",
+"id": "T0205"
+},
+{
+"k": "L",
+"en": "Valvetronic, component protection servomotor",
+"id": "L0206"
+},
+{
+"k": "R",
+"en": "System switch-off",
+"id": "R0207"
+},
+{
+"k": "L",
+"en": "Valvetronic, eccentric shaft adaptation",
+"id": "L0208"
+},
+{
+"k": "R",
+"en": "Lower stop reached",
+"id": "R0209"
+},
+{
+"k": "L",
+"en": "Valvetronic servomotor, activation",
+"id": "L0210"
+},
+{
+"k": "L",
+"en": "Valvetronic, overload protection",
+"id": "L0211"
+},
+{
+"k": "R",
+"en": "output stage overloaded",
+"id": "R0212"
+},
+{
+"k": "R",
+"en": "Actuator motor overloaded",
+"id": "R0213"
+},
+{
+"k": "L",
+"en": "Valvetronic system",
+"id": "L0214"
+},
+{
+"k": "R",
+"en": "Control deviation too great",
+"id": "R0215"
+},
+{
+"k": "R",
+"en": "no movement identified",
+"id": "R0216"
+},
+{
+"k": "L",
+"en": "Valvetronic servomotor, position sensors",
+"id": "L0217"
+},
+{
+"k": "R",
+"en": "Supply voltage faulty",
+"id": "R0218"
+},
+{
+"k": "L",
+"en": "Valvetronic servomotor, activation, voltage phase",
+"id": "L0219"
+},
+{
+"k": "L",
+"en": "Valvetronic servomotor, activation, volt phase",
+"id": "L0220"
+},
+{
+"k": "L",
+"en": "Valvetronic servomotor, activation, watt phase",
+"id": "L0221"
+},
+{
+"k": "R",
+"en": "Signals implausible",
+"id": "R0222"
+},
+{
+"k": "L",
+"en": "Exhaust gas flap, activation",
+"id": "L0223"
+},
+{
+"k": "L",
+"en": "Radiator shutter, top",
+"id": "L0224"
+},
+{
+"k": "R",
+"en": "Hardware fault",
+"id": "R0225"
+},
+{
+"k": "R",
+"en": "mechanical",
+"id": "R0226"
+},
+{
+"k": "R",
+"en": "no communication",
+"id": "R0227"
+},
+{
+"k": "L",
+"en": "Radiator shutter, activation",
+"id": "L0228"
+},
+{
+"k": "L",
+"en": "Radiator shutter, bottom, electrical",
+"id": "L0229"
+},
+{
+"k": "R",
+"en": "malfunction",
+"id": "R0230"
+},
+{
+"k": "L",
+"en": "Combustion misfiring, several cylinders",
+"id": "L0231"
+},
+{
+"k": "R",
+"en": "Fuel injection deactivation",
+"id": "R0232"
+},
+{
+"k": "R",
+"en": "damaging exhaust gas",
+"id": "R0233"
+},
+{
+"k": "R",
+"en": "damaging exhaust gas after start sequence",
+"id": "R0234"
+},
+{
+"k": "L",
+"en": "Combustion misfiring, cylinder {n}",
+"id": "L0235"
+},
+{
+"k": "L",
+"en": "Ignition circuit, supply voltage",
+"id": "L0236"
+},
+{
+"k": "R",
+"en": "Bank or engine failure",
+"id": "R0237"
+},
+{
+"k": "L",
+"en": "Irregular operation, single cylinder filling",
+"id": "L0238"
+},
+{
+"k": "R",
+"en": "Torque contribution too low",
+"id": "R0239"
+},
+{
+"k": "L",
+"en": "Super-knocking, cylinder {n}",
+"id": "L0240"
+},
+{
+"k": "R",
+"en": "Injection switch-off",
+"id": "R0241"
+},
+{
+"k": "L",
+"en": "Super knocking",
+"id": "L0242"
+},
+{
+"k": "T",
+"en": "Ignition timing adjustment in idle, cold start Ignition timing too early",
+"id": "T0243"
+},
+{
+"k": "L",
+"en": "Ignition timing adjustment at partial load, cold start",
+"id": "L0244"
+},
+{
+"k": "R",
+"en": "Ignition timing too early",
+"id": "R0245"
+},
+{
+"k": "L",
+"en": "Ignition, voltage supply",
+"id": "L0246"
+},
+{
+"k": "R",
+"en": "Line disconnection or short circuit to earth",
+"id": "R0247"
+},
+{
+"k": "L",
+"en": "Combustion miss, cylinder {n}",
+"id": "L0248"
+},
+{
+"k": "R",
+"en": "Spark duration too short",
+"id": "R0249"
+},
+{
+"k": "L",
+"en": "Crankshaft sensor, signal",
+"id": "L0250"
+},
+{
+"k": "R",
+"en": "missing",
+"id": "R0251"
+},
+{
+"k": "L",
+"en": "Crankshaft sensor",
+"id": "L0252"
+},
+{
+"k": "R",
+"en": "Disturbed crankshaft signal",
+"id": "R0253"
+},
+{
+"k": "L",
+"en": "Crankshaft sensor, parked position",
+"id": "L0254"
+},
+{
+"k": "R",
+"en": "Implausible",
+"id": "R0255"
+},
+{
+"k": "R",
+"en": "Signal high",
+"id": "R0256"
+},
+{
+"k": "R",
+"en": "Signal low",
+"id": "R0257"
+},
+{
+"k": "L",
+"en": "Intake camshaft, mechanics",
+"id": "L0258"
+},
+{
+"k": "R",
+"en": "Assembly faulty",
+"id": "R0259"
+},
+{
+"k": "L",
+"en": "Exhaust camshaft, mechanical",
+"id": "L0260"
+},
+{
+"k": "L",
+"en": "Knock control, fault check",
+"id": "L0261"
+},
+{
+"k": "R",
+"en": "Malfunction, system fault",
+"id": "R0262"
+},
+{
+"k": "L",
+"en": "Knock sensor, electrical",
+"id": "L0263"
+},
+{
+"k": "R",
+"en": "Signal, input A, short circuit to positive",
+"id": "R0264"
+},
+{
+"k": "R",
+"en": "Signal, input A, short circuit to ground",
+"id": "R0265"
+},
+{
+"k": "R",
+"en": "Signal, input B, short circuit to positive",
+"id": "R0266"
+},
+{
+"k": "R",
+"en": "Signal, input B, short circuit to ground",
+"id": "R0267"
+},
+{
+"k": "L",
+"en": "Knock sensor 2, electrical",
+"id": "L0268"
+},
+{
+"k": "L",
+"en": "Knock sensor, signal",
+"id": "L0269"
+},
+{
+"k": "R",
+"en": "Engine mechanically too loud or KS outside tolerance (sensitivity)",
+"id": "R0270"
+},
+{
+"k": "R",
+"en": "Electrical fault KS (loose contact) or KS loose",
+"id": "R0271"
+},
+{
+"k": "L",
+"en": "Knock sensor 2, signal",
+"id": "L0272"
+},
+{
+"k": "L",
+"en": "Catalytic converter",
+"id": "L0273"
+},
+{
+"k": "R",
+"en": "Efficiency below limit",
+"id": "R0274"
+},
+{
+"k": "L",
+"en": "Tank vent valve, activation",
+"id": "L0275"
+},
+{
+"k": "L",
+"en": "Fuel tank vent valve",
+"id": "L0276"
+},
+{
+"k": "R",
+"en": "jammed open",
+"id": "R0277"
+},
+{
+"k": "L",
+"en": "Tank safety valve shut-off valve, activation",
+"id": "L0278"
+},
+{
+"k": "L",
+"en": "Tank safety valve shut-off valve",
+"id": "L0279"
+},
+{
+"k": "L",
+"en": "Tank safety valve",
+"id": "L0280"
+},
+{
+"k": "L",
+"en": "Fuel level sensor, right, signal",
+"id": "L0281"
+},
+{
+"k": "R",
+"en": "CAN value implausible",
+"id": "R0282"
+},
+{
+"k": "L",
+"en": "Fuel level sensor, left, signal",
+"id": "L0283"
+},
+{
+"k": "L",
+"en": "Fuel level sensor",
+"id": "L0284"
+},
+{
+"k": "R",
+"en": "Deviation between consumption and fill-level change",
+"id": "R0285"
+},
+{
+"k": "L",
+"en": "Electric fan, actuation",
+"id": "L0286"
+},
+{
+"k": "L",
+"en": "Electric fan, self-diagnosis",
+"id": "L0287"
+},
+{
+"k": "R",
+"en": "Mechanical or hardware fault",
+"id": "R0288"
+},
+{
+"k": "T",
+"en": "EWS-DME message incorrect Frame error",
+"id": "T0289"
+},
+{
+"k": "L",
+"en": "Poor-road-surface detection",
+"id": "L0290"
+},
+{
+"k": "R",
+"en": "Wheel speed too high",
+"id": "R0291"
+},
+{
+"k": "R",
+"en": "No wheel-speed signal received",
+"id": "R0292"
+},
+{
+"k": "L",
+"en": "Vehicle speed, plausibility",
+"id": "L0293"
+},
+{
+"k": "R",
+"en": "Instrument cluster has sent signal of invalidity",
+"id": "R0294"
+},
+{
+"k": "R",
+"en": "DSC signal implausible in relation to instrument-cluster display",
+"id": "R0295"
+},
+{
+"k": "L",
+"en": "Vehicle speed",
+"id": "L0296"
+},
+{
+"k": "R",
+"en": "Signal too high",
+"id": "R0297"
+},
+{
+"k": "R",
+"en": "Minimum speed under load not reached",
+"id": "R0298"
+},
+{
+"k": "R",
+"en": "Minimum speed in coast mode not reached",
+"id": "R0299"
+},
+{
+"k": "R",
+"en": "Implausible roadspeed signal",
+"id": "R0300"
+},
+{
+"k": "L",
+"en": "Vehicle speed, rear left wheel sensor, plausibility",
+"id": "L0301"
+},
+{
+"k": "L",
+"en": "Vehicle speed, front left wheel sensor, plausibility",
+"id": "L0302"
+},
+{
+"k": "L",
+"en": "Vehicle speed, rear right wheel sensor, plausibility",
+"id": "L0303"
+},
+{
+"k": "L",
+"en": "Vehicle speed, front right wheel sensor, plausibility",
+"id": "L0304"
+},
+{
+"k": "L",
+"en": "EWS tampering protection",
+"id": "L0305"
+},
+{
+"k": "R",
+"en": "no start value programmed",
+"id": "R0306"
+},
+{
+"k": "R",
+"en": "expected response implausible",
+"id": "R0307"
+},
+{
+"k": "T",
+"en": "EWS-DME interface Hardware fault",
+"id": "T0308"
+},
+{
+"k": "T",
+"en": "EWS-DME interface Frame error",
+"id": "T0309"
+},
+{
+"k": "T",
+"en": "EWS-DME interface Timeout",
+"id": "T0310"
+},
+{
+"k": "T",
+"en": "EWS-DME interface Receive error, CAS interface",
+"id": "T0311"
+},
+{
+"k": "L",
+"en": "DME, internal fault",
+"id": "L0312"
+},
+{
+"k": "R",
+"en": "EWS data: no available memory possibility",
+"id": "R0313"
+},
+{
+"k": "R",
+"en": "EWS data: Fault, activation-code storage",
+"id": "R0314"
+},
+{
+"k": "R",
+"en": "EWS data: Checksum error",
+"id": "R0315"
+},
+{
+"k": "R",
+"en": "EWS data: Writing fault 'Secret Key'",
+"id": "R0316"
+},
+{
+"k": "T",
+"en": "EWS-DME message incorrect Timeout",
+"id": "T0317"
+},
+{
+"k": "L",
+"en": "Brake light switch, plausibility",
+"id": "L0318"
+},
+{
+"k": "L",
+"en": "Terminal 15_3, line from CAS, electrical",
+"id": "L0319"
+},
+{
+"k": "L",
+"en": "Terminal 87_1, power supply switched by main relay, electrical",
+"id": "L0320"
+},
+{
+"k": "L",
+"en": "Terminal 87_2, power supply switched by main relay, electrical",
+"id": "L0321"
+},
+{
+"k": "L",
+"en": "87_3Terminal , power supply switched by main relay, electrical",
+"id": "L0322"
+},
+{
+"k": "L",
+"en": "Engine switch-off time, plausibility",
+"id": "L0323"
+},
+{
+"k": "R",
+"en": "Time to short in correlation to engine-coolant cooling",
+"id": "R0324"
+},
+{
+"k": "R",
+"en": "Time to long in correlation to engine-coolant cooling",
+"id": "R0325"
+},
+{
+"k": "L",
+"en": "Engine switch-off time",
+"id": "L0326"
+},
+{
+"k": "R",
+"en": "Too fast during engine operation",
+"id": "R0327"
+},
+{
+"k": "R",
+"en": "Too slow during engine operation",
+"id": "R0328"
+},
+{
+"k": "L",
+"en": "Engine switch-off time, signal",
+"id": "L0329"
+},
+{
+"k": "R",
+"en": "Too fast during after-run",
+"id": "R0330"
+},
+{
+"k": "R",
+"en": "Too slow during after-run",
+"id": "R0331"
+},
+{
+"k": "T",
+"en": "Oil-pressure control, dynamic Pressure variations",
+"id": "T0332"
+},
+{
+"k": "L",
+"en": "Engine oil pressure control, static",
+"id": "L0333"
+},
+{
+"k": "R",
+"en": "Engine oil pressure too high, emergency operation",
+"id": "R0334"
+},
+{
+"k": "R",
+"en": "oil pressure too low, emergency operation",
+"id": "R0335"
+},
+{
+"k": "L",
+"en": "Oil pressure control valve, activation",
+"id": "L0336"
+},
+{
+"k": "T",
+"en": "Oil pump, mechanical Oil pressure too high",
+"id": "T0337"
+},
+{
+"k": "T",
+"en": "Oil pump, mechanical Oil pressure too low",
+"id": "T0338"
+},
+{
+"k": "L",
+"en": "Oil-pressure control valve, mechanical",
+"id": "L0339"
+},
+{
+"k": "R",
+"en": "hangs in fully energized position (minimum oil pressure)",
+"id": "R0340"
+},
+{
+"k": "R",
+"en": "stuck in de-energized position (maximum oil pressure)",
+"id": "R0341"
+},
+{
+"k": "L",
+"en": "Engine oil pressure sensor, electrical",
+"id": "L0342"
+},
+{
+"k": "L",
+"en": "Engine oil pressure sensor, plausibility",
+"id": "L0343"
+},
+{
+"k": "L",
+"en": "Oil condition sensor, electrical",
+"id": "L0344"
+},
+{
+"k": "R",
+"en": "Level malfunction",
+"id": "R0345"
+},
+{
+"k": "R",
+"en": "Temperature malfunction",
+"id": "R0346"
+},
+{
+"k": "L",
+"en": "BSD message from the oil condition sensor",
+"id": "L0347"
+},
+{
+"k": "L",
+"en": "Engine oil level",
+"id": "L0348"
+},
+{
+"k": "R",
+"en": "Too low",
+"id": "R0349"
+},
+{
+"k": "L",
+"en": "Engine oil temperature sensor, electrical",
+"id": "L0350"
+},
+{
+"k": "L",
+"en": "Characteristic map thermostat, mechanical",
+"id": "L0351"
+},
+{
+"k": "L",
+"en": "Map thermostat, activation",
+"id": "L0352"
+},
+{
+"k": "L",
+"en": "Idle speed control",
+"id": "L0353"
+},
+{
+"k": "R",
+"en": "Engine speed too high",
+"id": "R0354"
+},
+{
+"k": "R",
+"en": "Engine speed too low",
+"id": "R0355"
+},
+{
+"k": "L",
+"en": "Idle speed control, cold start",
+"id": "L0356"
+},
+{
+"k": "L",
+"en": "Monitoring engine torque limitation",
+"id": "L0357"
+},
+{
+"k": "R",
+"en": "Maximum permitted nominal torque is continuously exceeded",
+"id": "R0358"
+},
+{
+"k": "L",
+"en": "Engine-speed limitation with stationary vehicle",
+"id": "L0359"
+},
+{
+"k": "R",
+"en": "Idle speed too high for too long",
+"id": "R0360"
+},
+{
+"k": "L",
+"en": "DME, internal fault, interior-temperature sensor",
+"id": "L0361"
+},
+{
+"k": "R",
+"en": "value too high",
+"id": "R0362"
+},
+{
+"k": "R",
+"en": "value too low",
+"id": "R0363"
+},
+{
+"k": "L",
+"en": "DME temperature",
+"id": "L0364"
+},
+{
+"k": "R",
+"en": "excess temperature",
+"id": "R0365"
+},
+{
+"k": "L",
+"en": "DME, internal fault, activation Valvetronic",
+"id": "L0366"
+},
+{
+"k": "R",
+"en": "Delete EEPROM faulty",
+"id": "R0367"
+},
+{
+"k": "R",
+"en": "Monitoring-module fault",
+"id": "R0368"
+},
+{
+"k": "L",
+"en": "DME, internal fault, watchdog output",
+"id": "L0369"
+},
+{
+"k": "R",
+"en": "faulty question/answer communication",
+"id": "R0370"
+},
+{
+"k": "R",
+"en": "Overvoltage detection",
+"id": "R0371"
+},
+{
+"k": "L",
+"en": "Encoding",
+"id": "L0372"
+},
+{
+"k": "R",
+"en": "Version not found",
+"id": "R0373"
+},
+{
+"k": "L",
+"en": "DME, internal fault, electric accelerator pedal monitoring",
+"id": "L0374"
+},
+{
+"k": "R",
+"en": "A/D converter idling test pulse check",
+"id": "R0375"
+},
+{
+"k": "R",
+"en": "AD converter, test voltage check",
+"id": "R0376"
+},
+{
+"k": "R",
+"en": "Air quantity adjustment",
+"id": "R0377"
+},
+{
+"k": "R",
+"en": "monitoring of signal plausibility, accelerator pedal module or pedal sensor",
+"id": "R0378"
+},
+{
+"k": "R",
+"en": "Speed sensor",
+"id": "R0379"
+},
+{
+"k": "R",
+"en": "Monitoring plausibility of mixture correction factors",
+"id": "R0380"
+},
+{
+"k": "R",
+"en": "Monitoring fuel injection quantity limit level 1",
+"id": "R0381"
+},
+{
+"k": "R",
+"en": "Monitoring injection-rate limitation level 2",
+"id": "R0382"
+},
+{
+"k": "R",
+"en": "Monitoring of the nominal oxygen sensor value",
+"id": "R0383"
+},
+{
+"k": "R",
+"en": "Plausibility monitoring of the relative fuel mass",
+"id": "R0384"
+},
+{
+"k": "R",
+"en": "Torque comparison monitoring",
+"id": "R0385"
+},
+{
+"k": "R",
+"en": "Drive train transmission ratio implausible",
+"id": "R0386"
+},
+{
+"k": "R",
+"en": "Monitoring, variant coding",
+"id": "R0387"
+},
+{
+"k": "R",
+"en": "Ignition-timing monitoring",
+"id": "R0388"
+},
+{
+"k": "R",
+"en": "Switch-off path test by monitoring module",
+"id": "R0389"
+},
+{
+"k": "R",
+"en": "Plausibility monitoring, fuel mass",
+"id": "R0390"
+},
+{
+"k": "T",
+"en": "DME, internal fault, monitoring MSC communication Malfunction in module R2S2/1",
+"id": "T0391"
+},
+{
+"k": "T",
+"en": "DME, internal fault, monitoring MSC communication Malfunction in module R2S2/2",
+"id": "T0392"
+},
+{
+"k": "L",
+"en": "DME, internal fault, monitoring 5V sensor supply",
+"id": "L0393"
+},
+{
+"k": "R",
+"en": "Voltage outside valid range",
+"id": "R0394"
+},
+{
+"k": "L",
+"en": "DME, internal fault, monitoring 5V sensor supply 2",
+"id": "L0395"
+},
+{
+"k": "L",
+"en": "DME, internal fault, monitoring 5V sensor supply 3",
+"id": "L0396"
+},
+{
+"k": "L",
+"en": "Starter motor, activation",
+"id": "L0397"
+},
+{
+"k": "L",
+"en": "DME main relay",
+"id": "L0398"
+},
+{
+"k": "R",
+"en": "implausibly open",
+"id": "R0399"
+},
+{
+"k": "T",
+"en": "DME main relay, activation Short circuit to earth",
+"id": "T0400"
+},
+{
+"k": "R",
+"en": "implausibly closed",
+"id": "R0401"
+},
+{
+"k": "L",
+"en": "Vehicle voltage, DME main relay",
+"id": "L0402"
+},
+{
+"k": "R",
+"en": "Voltage too high",
+"id": "R0403"
+},
+{
+"k": "L",
+"en": "Valvetronic relay, supply voltage",
+"id": "L0404"
+},
+{
+"k": "L",
+"en": "Relay, ignition and injection systems, activation",
+"id": "L0405"
+},
+{
+"k": "L",
+"en": "CBS client",
+"id": "L0406"
+},
+{
+"k": "R",
+"en": "Output of substitute value",
+"id": "R0407"
+},
+{
+"k": "R",
+"en": "Jump in availability",
+"id": "R0408"
+},
+{
+"k": "L",
+"en": "DME, protection against tampering",
+"id": "L0409"
+},
+{
+"k": "R",
+"en": "Program or data manipulation detected",
+"id": "R0410"
+},
+{
+"k": "L",
+"en": "Incorrect data record",
+"id": "L0411"
+},
+{
+"k": "R",
+"en": "CAN timeout",
+"id": "R0412"
+},
+{
+"k": "R",
+"en": "Variant monitoring",
+"id": "R0413"
+},
+{
+"k": "L",
+"en": "Coolant pump, shutdown",
+"id": "L0414"
+},
+{
+"k": "R",
+"en": "internal temperature too high",
+"id": "R0415"
+},
+{
+"k": "R",
+"en": "Overvoltage detected",
+"id": "R0416"
+},
+{
+"k": "R",
+"en": "Pump blocked",
+"id": "R0417"
+},
+{
+"k": "L",
+"en": "Coolant pump, operation with reduced output",
+"id": "L0418"
+},
+{
+"k": "R",
+"en": "Dry-running detected",
+"id": "R0419"
+},
+{
+"k": "R",
+"en": "Undervoltage detected",
+"id": "R0420"
+},
+{
+"k": "R",
+"en": "Temperature limit 1 exceeded",
+"id": "R0421"
+},
+{
+"k": "R",
+"en": "Temperature limit 2 exceeded",
+"id": "R0422"
+},
+{
+"k": "L",
+"en": "BSD message from electric coolant pump",
+"id": "L0423"
+},
+{
+"k": "L",
+"en": "Coolant pump, emergency operation input",
+"id": "L0424"
+},
+{
+"k": "R",
+"en": "No voltage",
+"id": "R0425"
+},
+{
+"k": "L",
+"en": "Coolant pump, speed deviation",
+"id": "L0426"
+},
+{
+"k": "R",
+"en": "outside tolerance",
+"id": "R0427"
+},
+{
+"k": "L",
+"en": "Clutch switch, signal",
+"id": "L0428"
+},
+{
+"k": "R",
+"en": "No signal",
+"id": "R0429"
+},
+{
+"k": "L",
+"en": "Alternator, electrical",
+"id": "L0430"
+},
+{
+"k": "L",
+"en": "Alternator, plausibility, electrical",
+"id": "L0431"
+},
+{
+"k": "R",
+"en": "Calculated",
+"id": "R0432"
+},
+{
+"k": "L",
+"en": "Alternator, temperature",
+"id": "L0433"
+},
+{
+"k": "L",
+"en": "Alternator, plausibility, temperature",
+"id": "L0434"
+},
+{
+"k": "R",
+"en": "Excess temperature calculated",
+"id": "R0435"
+},
+{
+"k": "L",
+"en": "Alternator, mechanical",
+"id": "L0436"
+},
+{
+"k": "L",
+"en": "Alternator, controller",
+"id": "L0437"
+},
+{
+"k": "R",
+"en": "Incorrect type",
+"id": "R0438"
+},
+{
+"k": "L",
+"en": "Generator",
+"id": "L0439"
+},
+{
+"k": "L",
+"en": "Alternator, communication",
+"id": "L0440"
+},
+{
+"k": "T",
+"en": "BSD busCommunication fault",
+"id": "T0441"
+},
+{
+"k": "T",
+"en": "BSD busCommunication fault between DME and IBS",
+"id": "T0442"
+},
+{
+"k": "L",
+"en": "Power management, vehicle electrical system",
+"id": "L0443"
+},
+{
+"k": "R",
+"en": "Overvoltage",
+"id": "R0444"
+},
+{
+"k": "R",
+"en": "Undervoltage",
+"id": "R0445"
+},
+{
+"k": "R",
+"en": "Battery-free operation",
+"id": "R0446"
+},
+{
+"k": "L",
+"en": "Power management, battery",
+"id": "L0447"
+},
+{
+"k": "R",
+"en": "Exhaustive battery charge",
+"id": "R0448"
+},
+{
+"k": "R",
+"en": "Power management faulty",
+"id": "R0449"
+},
+{
+"k": "T",
+"en": "Power management, closed-circuit current violation",
+"id": "T0450"
+},
+{
+"k": "L",
+"en": "System voltage",
+"id": "L0451"
+},
+{
+"k": "R",
+"en": "Voltage too low",
+"id": "R0452"
+},
+{
+"k": "R",
+"en": "Analogue-digital converter faulty",
+"id": "R0453"
+},
+{
+"k": "L",
+"en": "Intelligent battery sensor (IBS)",
+"id": "L0454"
+},
+{
+"k": "R",
+"en": "Version not plausible",
+"id": "R0455"
+},
+{
+"k": "R",
+"en": "Internal fault",
+"id": "R0456"
+},
+{
+"k": "R",
+"en": "Temperature measurement faulty",
+"id": "R0457"
+},
+{
+"k": "R",
+"en": "Voltage measurement erroneous",
+"id": "R0458"
+},
+{
+"k": "R",
+"en": "Current measurement erroneous",
+"id": "R0459"
+},
+{
+"k": "R",
+"en": "Wake-up line, short to ground",
+"id": "R0460"
+},
+{
+"k": "R",
+"en": "Wake-up line, level implausible",
+"id": "R0461"
+},
+{
+"k": "L",
+"en": "BSD",
+"id": "L0462"
+},
+{
+"k": "R",
+"en": "No message from intelligent battery sensor (IBS)",
+"id": "R0463"
+},
+{
+"k": "L",
+"en": "Active engine mount, electrical",
+"id": "L0464"
+},
+{
+"k": "T",
+"en": "Enable line, MSA, activation Short circuit to B+",
+"id": "T0465"
+},
+{
+"k": "T",
+"en": "Enable line, MSA, activation Short circuit to earth",
+"id": "T0466"
+},
+{
+"k": "T",
+"en": "Enable line, MSA, activation Line disconnection",
+"id": "T0467"
+},
+{
+"k": "L",
+"en": "Coolant pump, LIN communication",
+"id": "L0468"
+},
+{
+"k": "R",
+"en": "Invalid message",
+"id": "R0469"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (ARS control unit)",
+"id": "L0470"
+},
+{
+"k": "R",
+"en": "Alive check",
+"id": "R0471"
+},
+{
+"k": "R",
+"en": "Checksum incorrect",
+"id": "R0472"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (CAS control unit)",
+"id": "L0473"
+},
+{
+"k": "R",
+"en": "Checksum wrong/ alive check",
+"id": "R0474"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (IHKA control unit)",
+"id": "L0475"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (instrument panel control unit)",
+"id": "L0476"
+},
+{
+"k": "R",
+"en": "MIL activation implausible",
+"id": "R0477"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (request torque DSC, 0B6)",
+"id": "L0478"
+},
+{
+"k": "R",
+"en": "checksum wrong/ alive check",
+"id": "R0479"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (request torque DSC, 0B6)",
+"id": "L0480"
+},
+{
+"k": "R",
+"en": "",
+"id": "R0481"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (wheel speed, 0CE)",
+"id": "L0482"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (transmission data 4, 10A)",
+"id": "L0483"
+},
+{
+"k": "T",
+"en": "PT-CAN, message (status DSC, 19E) missing",
+"id": "T0484"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (vehicle speed, 1A0)",
+"id": "L0485"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (vehicle speed, 1A0)",
+"id": "L0486"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (transmission data 2, 1A2)",
+"id": "L0487"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (DKG status, 37D)",
+"id": "L0488"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (transmission data 3, 3B1)",
+"id": "L0489"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (transmission data 3, 3B1)",
+"id": "L0490"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (electronic transmission control torque request, B5)",
+"id": "L0491"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (electronic transmission control torque request, B5)",
+"id": "L0492"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (twin-clutch gearbox torque request, B8)",
+"id": "L0493"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (twin-clutch gearbox torque request, B8)",
+"id": "L0494"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (gearbox data, BA)",
+"id": "L0495"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (twin-clutch gearbox speed control, B8)",
+"id": "L0496"
+},
+{
+"k": "R",
+"en": "monitoring intervention",
+"id": "R0497"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (cruise control operation, 194)",
+"id": "L0498"
+},
+{
+"k": "L",
+"en": "Energy-saving mode",
+"id": "L0499"
+},
+{
+"k": "R",
+"en": "Active",
+"id": "R0500"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (terminal status, 130)",
+"id": "L0501"
+},
+{
+"k": "L",
+"en": "PT-CAN communication fault",
+"id": "L0502"
+},
+{
+"k": "R",
+"en": "CAN bus Off or CAN bus faulty",
+"id": "R0503"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (status, crash deactivation, electric fuel pump, 135)",
+"id": "L0504"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (parking brake position request, 1A7)",
+"id": "L0505"
+},
+{
+"k": "R",
+"en": "checksum wrong",
+"id": "R0506"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (parking brake position request, 1A7)",
+"id": "L0507"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (gearbox data display, 1D2)",
+"id": "L0508"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (parking brake status, 201)",
+"id": "L0509"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (light status, 21A)",
+"id": "L0510"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (trailer status, 2E4)",
+"id": "L0511"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (time/date, 2F8)",
+"id": "L0512"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (vehicle mode, 315)",
+"id": "L0513"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (power management, charging voltage, 334)",
+"id": "L0514"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (soft top, convertible status, 0x27E)",
+"id": "L0515"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (reverse gear status, 3B0)",
+"id": "L0516"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (torque request, steering, B1)",
+"id": "L0517"
+},
+{
+"k": "R",
+"en": "AFS/STE disabled or steering torque invalid",
+"id": "R0518"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (torque request, steering, B1)",
+"id": "L0519"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (torque request, AFS, B9)",
+"id": "L0520"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (torque request, AFS, B9)",
+"id": "L0521"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (wheel torque request, drive train, front passenger side)",
+"id": "L0522"
+},
+{
+"k": "L",
+"en": "PT-CAN, no message (steering wheel angle, C4)",
+"id": "L0523"
+},
+{
+"k": "R",
+"en": "DPRAM CAN module faulty",
+"id": "R0524"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (torque request AFS, B9)",
+"id": "L0525"
+},
+{
+"k": "R",
+"en": "torque loss too great",
+"id": "R0526"
+},
+{
+"k": "L",
+"en": "Service (0x5E0, OBD sensor, diagnostic status)",
+"id": "L0527"
+},
+{
+"k": "L",
+"en": "PT-CAN, message (fuel pump status, 335)",
+"id": "L0528"
+},
+{
+"k": "d",
+"en": "The diagnostic function checks the throttle valve's control signal for excessively high figures that would indicate that the throttle valve is seizing.",
+"id": "d0529"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the throttle valve control signal for excessively high figures that would indicate that the throttle valve is sticking or seizing.",
+"id": "d0530"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the difference between specified and actual throttle-valve values. If this figure remains too high for a specified period, a fault is recognized and the throttle valve is deactivated.",
+"id": "d0531"
+},
+{
+"k": "d",
+"en": "The diagnostic function compares the calculated air mass with the measured air mass.",
+"id": "d0532"
+},
+{
+"k": "d",
+"en": "The diagnostic function compares the air mass calculated from the model with the measured air mass.",
+"id": "d0533"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the upper limit of the digital HFM signal's period duration.",
+"id": "d0534"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the lower limit of the digital HFM signal's period duration.",
+"id": "d0535"
+},
+{
+"k": "d",
+"en": "The diagnostic function determines whether a digital signal from the HFM is present.",
+"id": "d0536"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of sensor 1.",
+"id": "d0537"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of sensor 2.",
+"id": "d0538"
+},
+{
+"k": "d",
+"en": "Collective fault: Accelerator pedal module's pedal-travel sensor.",
+"id": "d0539"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the mutual deviation between the two sensor voltages.",
+"id": "d0540"
+},
+{
+"k": "d",
+"en": "During the shutdown phase the diagnosis function monitors the DME to determine whether the ambient-air, intake-manifold and boost-pressure sensors are measuring the same pressure.",
+"id": "d0541"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the DME's barometric pressure sensor.",
+"id": "d0542"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake-manifold pressure sensor's upper voltage limit.",
+"id": "d0543"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake-manifold pressure sensor's lower voltage limit.",
+"id": "d0544"
+},
+{
+"k": "d",
+"en": "During the control module's shutdown phase the diagnostic function monitors the barometric-pressure sensor, intake-manifold pressure sensor and boost-pressure sensor to determine whether they are all measuring the same pressure.",
+"id": "d0545"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage at the boost pressure sensor.",
+"id": "d0546"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the barometric-pressure sensor.",
+"id": "d0547"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the plausibility of the barometric pressure relative to that measured in the previous driving cycle.",
+"id": "d0548"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors variations in the barometric pressure reading for plausibility.",
+"id": "d0549"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the throttle valve aperture and the current intake manifold pressure reading to determine whether they are mutually plausible.",
+"id": "d0550"
+},
+{
+"k": "d",
+"en": "The diagnostic function checks the signal from throttle valve actuator 1 for electrical faults.",
+"id": "d0551"
+},
+{
+"k": "d",
+"en": "The diagnostic function checks the voltage of throttle valve sensor 2 for electrical faults.",
+"id": "d0552"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the driver circuit controlling operation of the throttle valve.",
+"id": "d0553"
+},
+{
+"k": "d",
+"en": "During the spring test the diagnostic function monitors the throttle valve to determine whether it returns to the emergency air position within the specified period when no voltage is being applied.",
+"id": "d0554"
+},
+{
+"k": "d",
+"en": "During the spring test the diagnostic function monitors the throttle valve to determine whether it reaches the specified position within the specified period.",
+"id": "d0555"
+},
+{
+"k": "d",
+"en": "During the spring test the diagnostic function monitors the throttle valve to determine whether it returns to the emergency-air position within the specified period when no voltage is being applied.",
+"id": "d0556"
+},
+{
+"k": "d",
+"en": "During the spring test the diagnostic function monitors the throttle valve to determine whether it reaches the specified position below the emergency-air point within the specified time.",
+"id": "d0557"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the throttle valve to determine whether it is at the emergency air position (open at angle of roughly 7.6°) when no voltage is applied.",
+"id": "d0558"
+},
+{
+"k": "d",
+"en": "During the throttle valve adaptation the diagnostic function monitors compliance with the prescribed process conditions.",
+"id": "d0559"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the throttle valve to determine whether it reaches the lower mechanical travel stop (UMA) during the initial adaptation.",
+"id": "d0560"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the throttle valve to determine whether it reaches the lower mechanical travel stop (UMA) during a repeat throttle-valve adaptation routine (after roughly 30 sec. Terminal 15 without engine start).",
+"id": "d0561"
+},
+{
+"k": "d",
+"en": "During the throttle valve adaptation routine the diagnostic function monitors the offset and amplification of throttle valve potentiometer 1 in the amplified range.",
+"id": "d0562"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the compressed intake air.",
+"id": "d0563"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the coolant temperature sensor's wires.",
+"id": "d0564"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the coolant temperature to detect excessively high values during cold starts.",
+"id": "d0565"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the coolant temperature to detect excessively low values during cold starts.",
+"id": "d0566"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the coolant temperature sensor's voltage signal for plausibility.",
+"id": "d0567"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the coolant temperature sensor.",
+"id": "d0568"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the outside temperature sensor for excessively high temperature figures.",
+"id": "d0569"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the outside temperature sensor for excessively low temperature figures.",
+"id": "d0570"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the outside temperature sensor's CAN data.",
+"id": "d0571"
+},
+{
+"k": "d",
+"en": "The diagnostic function checks the plausibility of the outside temperature.",
+"id": "d0572"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake-air temperature to detect excessively high values during cold starts.",
+"id": "d0573"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake-air temperature to detect excessively low values during cold starts.",
+"id": "d0574"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the upper voltage limit of the intake-air temperature sensor on the engine-side of the air filter.",
+"id": "d0575"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the lower voltage limit of the intake-air temperature sensor on the engine-side of the air filter.",
+"id": "d0576"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of the intake-air temperature sensor on the engine-side of the air filter to detect jumps that violate the specified level.",
+"id": "d0577"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake-air temperature to detect implausibly high figures.",
+"id": "d0578"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake-air temperature to detect implausibly low figures.",
+"id": "d0579"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the charge-air temperature to detect excessively high values during cold starts.",
+"id": "d0580"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the charge-air temperature to detect excessively low values during cold starts.",
+"id": "d0581"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the charge-air temperature to detect implausibly high figures.",
+"id": "d0582"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the charge-air temperature sensor for an invariable signal.",
+"id": "d0583"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the charge-air temperature for excessively rapid rises.",
+"id": "d0584"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors control-activation of the injector's high-voltage side.",
+"id": "d0585"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors control-activation of the injector's low-voltage side.",
+"id": "d0586"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire for the injector voltage supply from the overload-protection relay for ignition and injection for short circuits to positive.",
+"id": "d0587"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire for the injector voltage supply from the overload-protection relay for ignition and injection for short circuits to ground.",
+"id": "d0588"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire for the injector voltage supply from the overload-protection relay for ignition and injection for an open circuit.",
+"id": "d0589"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the driver circuit responsible for activating the injector.",
+"id": "d0590"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the mixture adaptation.",
+"id": "d0591"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the oxygen sensor behind the catalytic converter to determine whether it displays a consistent deviation.",
+"id": "d0592"
+},
+{
+"k": "d",
+"en": "The diagnosis function monitors the upper voltage limit of the rail-pressure sensor.",
+"id": "d0593"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the rail-pressure sensor's lower voltage limit.",
+"id": "d0594"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors fuel high-pressure system to detect whether it rises above a defined maximum value.",
+"id": "d0595"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the current draw from the electric fuel pump.",
+"id": "d0596"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage at the electric fuel pump.",
+"id": "d0597"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the fuel low-pressure level's deviation from the specified value.",
+"id": "d0598"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the high-pressure system for pressure deviations.",
+"id": "d0599"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the lambda closed-loop mixture control. The mixture is too lean and the lambda control enriches it.",
+"id": "d0600"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the lambda closed-loop mixture control. The mixture is too rich and the lambda control dials in a leaner mixture.",
+"id": "d0601"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the flow-control valve on the high-pressure pump during the engine's shutdown phase.",
+"id": "d0602"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the high-pressure fuel system to determine whether the pressure levels remain as specified during the catalyst preheating phase.",
+"id": "d0603"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors pressure levels in the high-pressure fuel system to determine whether they conform to specified levels during the catalyst preheating phase.",
+"id": "d0604"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of the rail-pressure sensor.",
+"id": "d0605"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the fuel rail for excessive pressure levels prior to the engine start.",
+"id": "d0606"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the rail pressure to determine whether it drops too low during engine operation.",
+"id": "d0607"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the upper voltage limit of the low-pressure sensor.",
+"id": "d0608"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the lower voltage limit of the low-pressure sensor.",
+"id": "d0609"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the variations in the signal from the rail-pressure sensor.",
+"id": "d0610"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the high-pressure fuel system to determine whether the pressure levels remain at the specified levels.",
+"id": "d0611"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the flow-control valve's control-activation wire for shorts to positive.",
+"id": "d0612"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the flow-control valve's control-activation wire for shorts to ground.",
+"id": "d0613"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the flow-control valve's control-activation wire for an open circuit.",
+"id": "d0614"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the pressure measured by the boost-pressure sensor.",
+"id": "d0615"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the DME's deactivation of active boost.",
+"id": "d0616"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire to the boost-pressure sensor.",
+"id": "d0617"
+},
+{
+"k": "d",
+"en": "During the control module's shutdown phase the diagnostic function monitors the barometric pressure sensor, intake-manifold sensor and the pressure sensor on the air-intake side of the throttle valve to determine whether they are all measuring the same pressure.",
+"id": "d0618"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the boost pressure.",
+"id": "d0619"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the boost-pressure sensor.",
+"id": "d0620"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire to the compressor bypass valve.",
+"id": "d0621"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the compressor bypass valve to determine if it is seizing in its closed position.",
+"id": "d0622"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electrical wire from the DME to the electropneumatic pressure converter.",
+"id": "d0623"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the dynamic response of the oxygen sensor behind the catalytic converter on overrun.",
+"id": "d0624"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the dynamic response of the oxygen sensor before the catalytic converter.",
+"id": "d0625"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors correct installation of the oxygen sensor before the catalytic converter.",
+"id": "d0626"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the internal resistance and the output voltage of the oxygen sensor before the catalytic converter.",
+"id": "d0627"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the controller in the DME.",
+"id": "d0628"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors activation of the heater for the oxygen sensor before the catalytic converter.",
+"id": "d0629"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors activation of the heater for the oxygen sensor behind the catalytic converter.",
+"id": "d0630"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the difference between the expected and the actual internal resistance in the heater for the oxygen sensor behind the catalytic converter.",
+"id": "d0631"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether the voltage of the oxygen sensor behind catalytic converter remains stuck at a low value.",
+"id": "d0632"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether the voltage of the oxygen sensor behind catalytic converter remains stuck at a high value.",
+"id": "d0633"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors electrical status of the oxygen sensor behind catalytic converter.",
+"id": "d0634"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the oxygen sensor behind catalytic converter.",
+"id": "d0635"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of the oxygen sensor before the catalytic converter.",
+"id": "d0636"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the temperature of the oxygen sensor before the catalytic converter.",
+"id": "d0637"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of the pre-catalyst oxygen sensor and compares it with the voltage of the oxygen sensor behind the catalytic converter (at lambda = 1).",
+"id": "d0638"
+},
+{
+"k": "d",
+"en": "The diagnostic function determines whether a valid travel limit is reached during initialization of the Valvetronic system.",
+"id": "d0639"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether the adjustment range has varied from the base learning data during the course of the vehicle's service life.",
+"id": "d0640"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the adjustment range during the check of the Valvetronic's range.",
+"id": "d0641"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire to the VANOS solenoid valve.",
+"id": "d0642"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors adjustment of the exhaust camshaft during the catalytic converter's warm-up phase.",
+"id": "d0643"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors adjustment of the intake-side camshaft during the catalytic converter's warm-up phase.",
+"id": "d0644"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the camshaft timing adjustment.",
+"id": "d0645"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the intake camshaft position sensor.",
+"id": "d0646"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the offset angle between crankshaft and camshaft.",
+"id": "d0647"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the exhaust camshaft position sensor.",
+"id": "d0648"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors camshaft position locking.",
+"id": "d0649"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors electrical control-activation of the Valvetronic relay for a short circuit to positive.",
+"id": "d0650"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors electrical activation of the Valvetronic relay for short circuits to ground.",
+"id": "d0651"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors electrical activation of the Valvetronic relay for open circuits.",
+"id": "d0652"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the temperature of the driver circuit.",
+"id": "d0653"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the temperature of the Valvetronic actuator motor.",
+"id": "d0654"
+},
+{
+"k": "d",
+"en": "Open",
+"id": "d0655"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the Valvetronic actuator motor's three phases for a short circuit to positive.",
+"id": "d0656"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the Valvetronic actuator motor's three phases for a short circuit to ground.",
+"id": "d0657"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the Valvetronic actuator motor's three phases for an open circuit in one of the wires.",
+"id": "d0658"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the Valvetronic system's control precision.",
+"id": "d0659"
+},
+{
+"k": "d",
+"en": "The diagnostic function determines whether the Valvetronic system moves freely and without resistance during the initialization routine.",
+"id": "d0660"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wires to the five position sensors.",
+"id": "d0661"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the power-supply wires to the position sensors.",
+"id": "d0662"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the switching sequence of the position sensors.",
+"id": "d0663"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors activation of Phase U in the Valvetronic actuator motor for open circuits.",
+"id": "d0664"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors activation of Phase V in the Valvetronic actuator motor for open circuits.",
+"id": "d0665"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors activation of Phase W in the Valvetronic actuator motor for indication of an open circuit.",
+"id": "d0666"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the Valvetronic actuator motor's position sensors for plausibility.",
+"id": "d0667"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the activation wire to the exhaust-gas flap.",
+"id": "d0668"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the actor for the radiator vent slats.",
+"id": "d0669"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the radiator vent slats to confirm freedom of motion.",
+"id": "d0670"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wiring harness to the radiator vent slats.",
+"id": "d0671"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the activation wire leading to the lower radiator vent slat assembly.",
+"id": "d0672"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether multiple \"combustion miss\" malfunctions are logged in the course of a single driving cycle.",
+"id": "d0673"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the duration of the combustion strokes and compares them with the remaining cylinders by assessing the rpm signals (segment periods).",
+"id": "d0674"
+},
+{
+"k": "d",
+"en": "The diagnostic function simultaneously monitors the spark duration in all cylinders.",
+"id": "d0675"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the ?",
+"id": "d0676"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection at the 1st cylinder.",
+"id": "d0677"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection at the 2nd cylinder.",
+"id": "d0678"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection at the 3rd cylinder.",
+"id": "d0679"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection at the 4th cylinder.",
+"id": "d0680"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection at the 5th cylinder.",
+"id": "d0681"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection at the 6th cylinder.",
+"id": "d0682"
+},
+{
+"k": "d",
+"en": "The diagnostic function responds to extreme combustion knock by deactivating the injection.",
+"id": "d0683"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the ignition angle while the catalytic converter is being heated.",
+"id": "d0684"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the power-supply wire providing voltage to the individual ignition coils from the overload-protection relay for ignition and injection, checking for open wires and shorts to ground.",
+"id": "d0685"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the spark duration.",
+"id": "d0686"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the crankshaft sensor.",
+"id": "d0687"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the installation position of the intake camshaft.",
+"id": "d0688"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the installation position of the exhaust camshaft.",
+"id": "d0689"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the quality of the signals from the knock sensors.",
+"id": "d0690"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the sensor wire for short circuits.",
+"id": "d0691"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the engine's noise level.",
+"id": "d0692"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the knock sensor's electrical signal.",
+"id": "d0693"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the ability of the catalytic converter to store oxygen.",
+"id": "d0694"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the control wire to the EVAP valve for short circuits to positive.",
+"id": "d0695"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the control wire to the EVAP valve for short circuits to ground.",
+"id": "d0696"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the control wire to the EVAP valve for an open circuit.",
+"id": "d0697"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the flow through the fuel tank's EVAP vent line.",
+"id": "d0698"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors electrical activation of the tank cutoff valve.",
+"id": "d0699"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the tank fuel-level sensor for a valid output signal within specified limits. The fault is first stored in the junction box electronics and then relayed to the DME.",
+"id": "d0700"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the message on the CAN bus to assess the plausibility of the fuel level indicated by the right-side fuel-level sensor.",
+"id": "d0701"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the message on the CAN bus to assess the plausibility of the fuel level indicated by the left-side fuel-level sensor.",
+"id": "d0702"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the drop in the tank's fuel level and compares it to the quantity of fuel injected into the engine during the same period.",
+"id": "d0703"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire between the electric fan and the DME.",
+"id": "d0704"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors operation of the electric fan.",
+"id": "d0705"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors communications on the CAN bus to assess electronic immobilizer messages.",
+"id": "d0706"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the signals from the wheelspeed sensors to determine if they are valid.",
+"id": "d0707"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors reception of the message.",
+"id": "d0708"
+},
+{
+"k": "d",
+"en": "The diagnostic function determines whether the vehicle speed from the instrument cluster is plausible.",
+"id": "d0709"
+},
+{
+"k": "d",
+"en": "The diagnostic function determines whether the speed signal is within a plausible range.",
+"id": "d0710"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the plausibility of the speed signal.",
+"id": "d0711"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the plausibility of the speed signal while the overrun cutoff is active.",
+"id": "d0712"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the difference in signals from the left and right wheelspeed sensors.",
+"id": "d0713"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the signals from the wheelspeed sensors for plausibility.",
+"id": "d0714"
+},
+{
+"k": "d",
+"en": "The diagnostic function determines whether a start value is programmed.",
+"id": "d0715"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electronic immobilizer messages.",
+"id": "d0716"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the plausibility of the brake light switch",
+"id": "d0717"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the redundant \"Terminal 15 off\" wire from the CAS to the DME for short circuits to ground and opens.",
+"id": "d0718"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the redundant \"Terminal 15 off\" wire from the CAS to the DME for short circuits to positive.",
+"id": "d0719"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage-supply wire to Terminals 15N_1 and KL87_1 for an open wire or short circuit to ground.",
+"id": "d0720"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage-supply wire to Terminals 15N_2 and KL87_2 for an open wire or short circuit to ground.",
+"id": "d0721"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage-supply wire to Terminals 15N_3 and KL87_3 for an open wire or short circuit to ground.",
+"id": "d0722"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the engine's calculated downtime by comparing it with the drop in coolant temperature while the engine is stationary.",
+"id": "d0723"
+},
+{
+"k": "d",
+"en": "The diagnostic function compares the internal timers of the DME and the instrument cluster while the engine is running.",
+"id": "d0724"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors transmission of the CAN time signal from the instrument cluster. Diagnosis is interlocked by CAN fault.",
+"id": "d0725"
+},
+{
+"k": "d",
+"en": "The diagnostic function compares the internal timers of the DME and the instrument cluster when the ignition is switched on again while the control module is in its shutdown phase.",
+"id": "d0726"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the oscillation characteristics of the oil pressure.",
+"id": "d0727"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the oil pressure.",
+"id": "d0728"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the DME to the oil-pressure control valve for shorts to positive.",
+"id": "d0729"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the DME to the oil-pressure control valve for shorts to ground.",
+"id": "d0730"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the DME to the oil-pressure control valve for open circuits.",
+"id": "d0731"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the upper voltage limit of the engine oil-pressure sensor.",
+"id": "d0732"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the engine oil-pressure sensor's lower voltage limit.",
+"id": "d0733"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the oil condition sensor.",
+"id": "d0734"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the oil temperature signal to detect electrical faults.",
+"id": "d0735"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the BSD message from the oil level sensor (QLT).",
+"id": "d0736"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the engine oil level.",
+"id": "d0737"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the signal from the oil condition sensor for electrical faults.",
+"id": "d0738"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the signal from the engine oil temperature sensor for electrical malfunctions.",
+"id": "d0739"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the rise in coolant temperature at the engine's discharge connection.",
+"id": "d0740"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors activation of the program map thermostat.",
+"id": "d0741"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the idle speed when the engine is warmed to normal operating temperature.",
+"id": "d0742"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the idle speed during the catalytic converter's warmup phase.",
+"id": "d0743"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the maximum approved specified torque.",
+"id": "d0744"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the engine for overheating while the vehicle is stationary.",
+"id": "d0745"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors control module temperature for violation of an upper limit.",
+"id": "d0746"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors control module temperature for violation of a lower limit.",
+"id": "d0747"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the interior temperature of the DME.",
+"id": "d0748"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the current flow through the Valvetronic actuator motor when the driver circuit is switched off.",
+"id": "d0749"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the EEPROM emulation's \"delete sector.\"",
+"id": "d0750"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the DME's internal monitor modules.",
+"id": "d0751"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the internal ABE and WDA wire in the DME.",
+"id": "d0752"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the internal WDA wire in the DME.",
+"id": "d0753"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the internal ABE wire in the DME.",
+"id": "d0754"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the encoding.",
+"id": "d0755"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the DME's internal status.",
+"id": "d0756"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors communications within the DME.",
+"id": "d0757"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors communications of DME hardware components.",
+"id": "d0758"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the sensor voltage supply G1.",
+"id": "d0759"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the internal sensor supply voltage G2.",
+"id": "d0760"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the starter control-activation wire (Terminal 50) from the DME to the CAS.",
+"id": "d0761"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the switch status of the main DME relay.",
+"id": "d0762"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the battery voltage relative to an upper limit.",
+"id": "d0763"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the Valvetronic relay to the DME for short circuits to ground.",
+"id": "d0764"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the Valvetronic relay to the DME for open wires, and monitors the control wire to the Valvetronic relay for open wires and shorts to ground.",
+"id": "d0765"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire to the overload-protection relay for ignition and injection.",
+"id": "d0766"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors calculation of milage remaining in the engine oil service interval.",
+"id": "d0767"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether a jump in the availability has taken place.",
+"id": "d0768"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the program status for signs of manipulation.",
+"id": "d0769"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the CAN bus between the CAS and DME.",
+"id": "d0770"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the software versions in the CAS and DME.",
+"id": "d0771"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the temperature of the electric water pump's electronics.",
+"id": "d0772"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the power-supply voltage to the electric water pump.",
+"id": "d0773"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electric water pump for mechanical seizure.",
+"id": "d0774"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electric water pump for cavitation.",
+"id": "d0775"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the temperature of the water pump's electronics.",
+"id": "d0776"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors BSD bus communications with the electric water pump.",
+"id": "d0777"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage level at the electric water pump's emergency backup input terminal.",
+"id": "d0778"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the rotation speed of the electric water pump.",
+"id": "d0779"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the clutch switch.",
+"id": "d0780"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether the alternator is supplying power.",
+"id": "d0781"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of the onboard electrical system and compares it with the specified alternator voltage.",
+"id": "d0782"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the alternator temperature.",
+"id": "d0783"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the alternator's rotation speed.",
+"id": "d0784"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the regulator code and compares it with the specified value stored in the DME.",
+"id": "d0785"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors alternator's code and compares it with the specified value.",
+"id": "d0786"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors communications between DME and alternator.",
+"id": "d0787"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the BSD bus.",
+"id": "d0788"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors communications between the BSD bus and the DME/DDE.",
+"id": "d0789"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors aging of the vehicle battery.",
+"id": "d0790"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors deep-discharge events in the vehicle battery.",
+"id": "d0791"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the onboard electrical system's voltage at the DME while the engine is running.",
+"id": "d0792"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electrical system voltage at the DME/DDE with the engine running.",
+"id": "d0793"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electrical system voltage at the DME/DDE.",
+"id": "d0794"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the battery's charge status in the transport mode.",
+"id": "d0795"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the standby current draw.",
+"id": "d0796"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electrical system voltage relative to an upper limit value.",
+"id": "d0797"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the battery voltage relative to a lower limit.",
+"id": "d0798"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the voltage of the analog-digital converter.",
+"id": "d0799"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors expanded communications between the IBS and DME on the LIN bus.",
+"id": "d0800"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors compatibility of the IBS version with the power management in the DME/DDE.",
+"id": "d0801"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors internal system functions in the IBS.",
+"id": "d0802"
+},
+{
+"k": "d",
+"en": "The diagnostic system plausibilizes the IBS temperature measurement.",
+"id": "d0803"
+},
+{
+"k": "d",
+"en": "The diagnostic system plausibilizes the IBS voltage measurement.",
+"id": "d0804"
+},
+{
+"k": "d",
+"en": "The diagnostic system plausibilizes the IBS current measurement.",
+"id": "d0805"
+},
+{
+"k": "d",
+"en": "L4: The diagnostic function monitors the wake-up wire L6: The diagnostic function monitors the wake-up wire to the junction box electronics.",
+"id": "d0806"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors BSD bus communications with the DME.",
+"id": "d0807"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the DME to the engine mount for shorts to positive.",
+"id": "d0808"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire from the DME to the engine mount for shorts to ground.",
+"id": "d0809"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the electrical wire from the DME to the engine mount for opens.",
+"id": "d0810"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the enable wire for the MSA start request.",
+"id": "d0811"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the 'auxiliary battery charging unit.'",
+"id": "d0812"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire and its shielding between the 'auxiliary battery charging unit' and the auxiliary battery.",
+"id": "d0813"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the auxiliary battery for the electric power steering.",
+"id": "d0814"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the battery separator, the wires between vehicle battery and auxiliary battery, and the charge status of the auxiliary battery.",
+"id": "d0815"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the currency of the message.",
+"id": "d0816"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the checksum of the message.",
+"id": "d0817"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the currency and the checksum of the message.",
+"id": "d0818"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the status of the emissions warning lamp.",
+"id": "d0819"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the wire for voltage supply of Terminal 15N_3 and Terminal KL87_3.",
+"id": "d0820"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the requested intervention force of the throttle valve sensor",
+"id": "d0821"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors whether the transport mode is active.",
+"id": "d0822"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the PT CAN.",
+"id": "d0823"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the requested torque.",
+"id": "d0824"
+},
+{
+"k": "d",
+"en": "The diagnostic function monitors the CAN controller in the DME.",
+"id": "d0825"
+},
+{
+"k": "c",
+"en": "Throttle valve moves stiffly, sticking, contaminated",
+"id": "c0826"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between throttle-valve actuator motor and DME",
+"id": "c0827"
+},
+{
+"k": "c",
+"en": "Defective throttle-valve actuator motor",
+"id": "c0828"
+},
+{
+"k": "c",
+"en": "Stiction in throttle valve",
+"id": "c0829"
+},
+{
+"k": "c",
+"en": "Collateral fault caused by other components in the intake system, Valvetronic, turbocharger",
+"id": "c0830"
+},
+{
+"k": "c",
+"en": "Intake system leaking",
+"id": "c0831"
+},
+{
+"k": "c",
+"en": "HFM defective",
+"id": "c0832"
+},
+{
+"k": "c",
+"en": "Defective HFM, problem with airflow to HFM, clean air tube fallen off intake air noise attenuator",
+"id": "c0833"
+},
+{
+"k": "c",
+"en": "Leak within induction tract on engine side of throttle valve (leaks in vicinity of intake air plenum chamber, open oil filler cap)",
+"id": "c0834"
+},
+{
+"k": "c",
+"en": "Malfunction in components affecting airflow (valve lift monitoring, position of VANOS, throttle valve, pressure sensors....)",
+"id": "c0835"
+},
+{
+"k": "c",
+"en": "Compressor bypass valve stuck in open position (accompanied by low boost pressure malfunction)",
+"id": "c0836"
+},
+{
+"k": "c",
+"en": "Severely contaminated air filter",
+"id": "c0837"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between HFM and DME",
+"id": "c0838"
+},
+{
+"k": "c",
+"en": "Mass-airflow sensor defective",
+"id": "c0839"
+},
+{
+"k": "c",
+"en": "Defective DME",
+"id": "c0840"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and accelerator pedal module sensor 1",
+"id": "c0841"
+},
+{
+"k": "c",
+"en": "Accelerator pedal module defective",
+"id": "c0842"
+},
+{
+"k": "c",
+"en": "Voltage supply for accelerator pedal module in the DME is defective",
+"id": "c0843"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and accelerator pedal module sensor 2",
+"id": "c0844"
+},
+{
+"k": "c",
+"en": "None",
+"id": "c0845"
+},
+{
+"k": "c",
+"en": "Defective wiring harness",
+"id": "c0846"
+},
+{
+"k": "c",
+"en": "Sensor has been tampered with",
+"id": "c0847"
+},
+{
+"k": "c",
+"en": "Sensor defective",
+"id": "c0848"
+},
+{
+"k": "c",
+"en": "Internal DME fault, because barometric-pressure sensor is located in the DME ECU; sensor voltage above threshold;",
+"id": "c0849"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and Intake-manifold pressure sensor",
+"id": "c0850"
+},
+{
+"k": "c",
+"en": "Intake-manifold pressure sensor defective",
+"id": "c0851"
+},
+{
+"k": "c",
+"en": "DME defective",
+"id": "c0852"
+},
+{
+"k": "c",
+"en": "Error in sensor measurement",
+"id": "c0853"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and boost-pressure sensor",
+"id": "c0854"
+},
+{
+"k": "c",
+"en": "Boost-pressure sensor defective",
+"id": "c0855"
+},
+{
+"k": "c",
+"en": "Barometric pressure sensor installed in DME ECU; sensor voltage above threshold",
+"id": "c0856"
+},
+{
+"k": "c",
+"en": "DME defective owing to internal fault",
+"id": "c0857"
+},
+{
+"k": "c",
+"en": "Cutoff relay for electric fan defective",
+"id": "c0858"
+},
+{
+"k": "c",
+"en": "Measured value for intake manifold pressure (absolute) too high",
+"id": "c0859"
+},
+{
+"k": "c",
+"en": "Vacuum leak within induction tract/crankcase",
+"id": "c0860"
+},
+{
+"k": "c",
+"en": "Incorrect throttle-valve angle",
+"id": "c0861"
+},
+{
+"k": "c",
+"en": "Pressure sensor defective",
+"id": "c0862"
+},
+{
+"k": "c",
+"en": "Measured value for intake manifold pressure (absolute) is too low",
+"id": "c0863"
+},
+{
+"k": "c",
+"en": "Defective plug(s) or wiring harness",
+"id": "c0864"
+},
+{
+"k": "c",
+"en": "Throttle-valve sensor defective",
+"id": "c0865"
+},
+{
+"k": "c",
+"en": "AD converter input in DME defective",
+"id": "c0866"
+},
+{
+"k": "c",
+"en": "00",
+"id": "c0867"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between throttle valve potentiometer and DME",
+"id": "c0868"
+},
+{
+"k": "c",
+"en": "Throttle valve potentiometer defective",
+"id": "c0869"
+},
+{
+"k": "c",
+"en": "Defective wiring harness between DME and throttle valve",
+"id": "c0870"
+},
+{
+"k": "c",
+"en": "Defective throttle valve",
+"id": "c0871"
+},
+{
+"k": "c",
+"en": "Stiction in valve",
+"id": "c0872"
+},
+{
+"k": "c",
+"en": "Return spring defective",
+"id": "c0873"
+},
+{
+"k": "c",
+"en": "Dirt/contamination on throttle valve",
+"id": "c0874"
+},
+{
+"k": "c",
+"en": "Throttle valve seized in open or fully-closed position",
+"id": "c0875"
+},
+{
+"k": "c",
+"en": "Fault code entry is for information only",
+"id": "c0876"
+},
+{
+"k": "c",
+"en": "Throttle-valve adaptation aborted in response to low onboard electrical system voltage",
+"id": "c0877"
+},
+{
+"k": "c",
+"en": "Fault during initial initialization attempt; lower mechanical travel stop range violation:",
+"id": "c0878"
+},
+{
+"k": "c",
+"en": "Dirt/contamination on travel stop",
+"id": "c0879"
+},
+{
+"k": "c",
+"en": "Foreign matter/object(s)",
+"id": "c0880"
+},
+{
+"k": "c",
+"en": "Sporadic contact resistance",
+"id": "c0881"
+},
+{
+"k": "c",
+"en": "Fault during repeat initialization attempt; lower mechanical travel limit range violation: 1.a. Travel stop dirty, 1.b. Foreign object/matter 1.c. Sporadic contact resistance 1.d. Defective throttle valve",
+"id": "c0882"
+},
+{
+"k": "c",
+"en": "Extreme dirt/contamination in air filter",
+"id": "c0883"
+},
+{
+"k": "c",
+"en": "Leaks in boost-air tubes between compressor and intake manifold",
+"id": "c0884"
+},
+{
+"k": "c",
+"en": "Positive crankcase ventilation valve defective",
+"id": "c0885"
+},
+{
+"k": "c",
+"en": "Coolant temperature sensor wiring harness has short circuit to ground",
+"id": "c0886"
+},
+{
+"k": "c",
+"en": "Temperature is outside measurement range",
+"id": "c0887"
+},
+{
+"k": "c",
+"en": "Coolant temperature sensor defective",
+"id": "c0888"
+},
+{
+"k": "c",
+"en": "The coolant temperature sensor's wiring harness is shorted to positive or has an open wire",
+"id": "c0889"
+},
+{
+"k": "c",
+"en": "Engine block heater or auxiliary heater may be installed",
+"id": "c0890"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and sensor",
+"id": "c0891"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness to coolant temperature sensor",
+"id": "c0892"
+},
+{
+"k": "c",
+"en": "Coolant temperature sensor installed incorrectly",
+"id": "c0893"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and coolant temperature sensor",
+"id": "c0894"
+},
+{
+"k": "c",
+"en": "Wiring harness to outside temperature sensor defective",
+"id": "c0895"
+},
+{
+"k": "c",
+"en": "Outside temperature sensor defective",
+"id": "c0896"
+},
+{
+"k": "c",
+"en": "Instrument cluster faulty",
+"id": "c0897"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness",
+"id": "c0898"
+},
+{
+"k": "c",
+"en": "Defective wiring harness between DME and intake-air temperature sensor",
+"id": "c0899"
+},
+{
+"k": "c",
+"en": "Intake-air temperature sensor defective",
+"id": "c0900"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and charge-air temperature sensor",
+"id": "c0901"
+},
+{
+"k": "c",
+"en": "Charge-air temperature sensor defective",
+"id": "c0902"
+},
+{
+"k": "c",
+"en": "Charge-air temperature sensor has been tampered with",
+"id": "c0903"
+},
+{
+"k": "c",
+"en": "Defective injector",
+"id": "c0904"
+},
+{
+"k": "c",
+"en": "Defective plug or wiring harness",
+"id": "c0905"
+},
+{
+"k": "c",
+"en": "Defect at plug or in wiring harness between relay and DME",
+"id": "c0906"
+},
+{
+"k": "c",
+"en": "Relay defective",
+"id": "c0907"
+},
+{
+"k": "c",
+"en": "Fuse defective",
+"id": "c0908"
+},
+{
+"k": "c",
+"en": "Oxygen sensor before catalytic converter defective",
+"id": "c0909"
+},
+{
+"k": "c",
+"en": "Defective injectors",
+"id": "c0910"
+},
+{
+"k": "c",
+"en": "Camshaft position sensor defective",
+"id": "c0911"
+},
+{
+"k": "c",
+"en": "Defect in high-pressure fuel system",
+"id": "c0912"
+},
+{
+"k": "c",
+"en": "Defect in low-pressure fuel system",
+"id": "c0913"
+},
+{
+"k": "c",
+"en": "Oil cap not sealing",
+"id": "c0914"
+},
+{
+"k": "c",
+"en": "Leak in exhaust system before oxygen sensor behind catalytic converter",
+"id": "c0915"
+},
+{
+"k": "c",
+"en": "Poor-quality gasoline",
+"id": "c0916"
+},
+{
+"k": "c",
+"en": "Leak in exhaust system on engine-side of catalytic converter",
+"id": "c0917"
+},
+{
+"k": "c",
+"en": "Oxygen sensor behind catalytic converter defective",
+"id": "c0918"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and rail-pressure sensor",
+"id": "c0919"
+},
+{
+"k": "c",
+"en": "Defective rail-pressure sensor",
+"id": "c0920"
+},
+{
+"k": "c",
+"en": "Defect in low-pressure system",
+"id": "c0921"
+},
+{
+"k": "c",
+"en": "High-pressure pump defective",
+"id": "c0922"
+},
+{
+"k": "c",
+"en": "Defect in low-pressure sensor",
+"id": "c0923"
+},
+{
+"k": "c",
+"en": "Fuel pump defective",
+"id": "c0924"
+},
+{
+"k": "c",
+"en": "Errors in CAN messages",
+"id": "c0925"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness to fuel pump",
+"id": "c0926"
+},
+{
+"k": "c",
+"en": "Electric fuel pump defective",
+"id": "c0927"
+},
+{
+"k": "c",
+"en": "Fuel tank empty",
+"id": "c0928"
+},
+{
+"k": "c",
+"en": "Leak in fuel system",
+"id": "c0929"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness to low-pressure sensor",
+"id": "c0930"
+},
+{
+"k": "c",
+"en": "Defective pressure limiter valve in the fuel pump",
+"id": "c0931"
+},
+{
+"k": "c",
+"en": "Pressure limiter valve in EKP electric fuel pump",
+"id": "c0932"
+},
+{
+"k": "c",
+"en": "Tank fuel level too low",
+"id": "c0933"
+},
+{
+"k": "c",
+"en": "Collateral malfunction stemming from defective fuel system",
+"id": "c0934"
+},
+{
+"k": "c",
+"en": "Tank empty",
+"id": "c0935"
+},
+{
+"k": "c",
+"en": "Defect in high-pressure system",
+"id": "c0936"
+},
+{
+"k": "c",
+"en": "Wiring harness between DME and low-pressure sensor",
+"id": "c0937"
+},
+{
+"k": "c",
+"en": "Obstruction in fuel filter",
+"id": "c0938"
+},
+{
+"k": "c",
+"en": "Defect in plug or wiring harness between DME and flow-control valve",
+"id": "c0939"
+},
+{
+"k": "c",
+"en": "Defective flow-control valve",
+"id": "c0940"
+},
+{
+"k": "c",
+"en": "Boost-pressure sensor is defective or has been tampered with",
+"id": "c0941"
+},
+{
+"k": "c",
+"en": "Electropneumatic pressure converter in wastegate valve is defective",
+"id": "c0942"
+},
+{
+"k": "c",
+"en": "Wastegate valve is defective (seized in closed position)",
+"id": "c0943"
+},
+{
+"k": "c",
+"en": "Vacuum line defective",
+"id": "c0944"
+},
+{
+"k": "c",
+"en": "Defective electropneumatic pressure converter in wastegate valve",
+"id": "c0945"
+},
+{
+"k": "c",
+"en": "Wastegate valve is defective (seized in open position)",
+"id": "c0946"
+},
+{
+"k": "c",
+"en": "Air-induction tract between turbocharger and intake-air plenum has leak",
+"id": "c0947"
+},
+{
+"k": "c",
+"en": "Vacuum line for controlling wastegate valve is defective",
+"id": "c0948"
+},
+{
+"k": "c",
+"en": "Wiring harness defective",
+"id": "c0949"
+},
+{
+"k": "c",
+"en": "Defect in boost-pressure system",
+"id": "c0950"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between boost-pressure sensor and DME",
+"id": "c0951"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between compressor bypass valve and DME",
+"id": "c0952"
+},
+{
+"k": "c",
+"en": "Compressor bypass valve defective",
+"id": "c0953"
+},
+{
+"k": "c",
+"en": "Seized compressor bypass valve",
+"id": "c0954"
+},
+{
+"k": "c",
+"en": "Electropneumatic pressure converter is defective",
+"id": "c0955"
+},
+{
+"k": "c",
+"en": "0",
+"id": "c0956"
+},
+{
+"k": "c",
+"en": "Pre-catalyst oxygen sensor not screwed in tightly or hanging in the air",
+"id": "c0957"
+},
+{
+"k": "c",
+"en": "Mixture too lean",
+"id": "c0958"
+},
+{
+"k": "c",
+"en": "Mixture too rich",
+"id": "c0959"
+},
+{
+"k": "c",
+"en": "Increased resistance in sensor heater or corroded contacts in plug connections or a oxygen sensor before cat. wiring fault or heater fault has already been detected",
+"id": "c0960"
+},
+{
+"k": "c",
+"en": "Defective oxygen sensors",
+"id": "c0961"
+},
+{
+"k": "c",
+"en": "Leak in exhaust system before oxygen sensors",
+"id": "c0962"
+},
+{
+"k": "c",
+"en": "Valvetronic system travel stops damaged",
+"id": "c0963"
+},
+{
+"k": "c",
+"en": "Stiction in the Valvetronic system",
+"id": "c0964"
+},
+{
+"k": "c",
+"en": "Wear at the travel stops",
+"id": "c0965"
+},
+{
+"k": "c",
+"en": "Wear in the Valvetronic mechanism",
+"id": "c0966"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and VANOS solenoid valve",
+"id": "c0967"
+},
+{
+"k": "c",
+"en": "VANOS solenoid valve defective",
+"id": "c0968"
+},
+{
+"k": "c",
+"en": "Contaminated oil passage at VANOS solenoid valve",
+"id": "c0969"
+},
+{
+"k": "c",
+"en": "Oil pressure too low",
+"id": "c0970"
+},
+{
+"k": "c",
+"en": "Defective wires or plug terminals on VANOS solenoid valve",
+"id": "c0971"
+},
+{
+"k": "c",
+"en": "VANOS solenoid valve seized",
+"id": "c0972"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness to VANOS solenoid valve",
+"id": "c0973"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and camshaft position sensor",
+"id": "c0974"
+},
+{
+"k": "c",
+"en": "Incorrect gap between camshaft position sensor and camshaft sensor reluctor ring",
+"id": "c0975"
+},
+{
+"k": "c",
+"en": "Sensor contaminated or defective",
+"id": "c0976"
+},
+{
+"k": "c",
+"en": "Loose center bolt",
+"id": "c0977"
+},
+{
+"k": "c",
+"en": "Camshaft position sensor reluctor ring out of adjustment",
+"id": "c0978"
+},
+{
+"k": "c",
+"en": "Timing chain has jumped time",
+"id": "c0979"
+},
+{
+"k": "c",
+"en": "Defective timing chain (stretched)",
+"id": "c0980"
+},
+{
+"k": "c",
+"en": "Engine oil dirty, old or not to specification",
+"id": "c0981"
+},
+{
+"k": "c",
+"en": "VANOS adjustment unit dirty",
+"id": "c0982"
+},
+{
+"k": "c",
+"en": "VANOS adjustment unit defective",
+"id": "c0983"
+},
+{
+"k": "c",
+"en": "Valvetronic relay defective",
+"id": "c0984"
+},
+{
+"k": "c",
+"en": "Valvetronic system consumes excessive energy owing to:",
+"id": "c0985"
+},
+{
+"k": "c",
+"en": "Stiction and high resistance in the Valvetronic system",
+"id": "c0986"
+},
+{
+"k": "c",
+"en": "Abuse (\"blipping\" the accelerator pedal, etc.)",
+"id": "c0987"
+},
+{
+"k": "c",
+"en": "Frequent open-loop operation (limp-home mode/learning routines)",
+"id": "c0988"
+},
+{
+"k": "c",
+"en": "?",
+"id": "c0989"
+},
+{
+"k": "c",
+"en": "Valvetronic actuator defective",
+"id": "c0990"
+},
+{
+"k": "c",
+"en": "Valvetronic system sticking",
+"id": "c0991"
+},
+{
+"k": "c",
+"en": "No power-supply voltage to sensors",
+"id": "c0992"
+},
+{
+"k": "c",
+"en": "One or several wires to the position sensors is/are shorted to positive or ground",
+"id": "c0993"
+},
+{
+"k": "c",
+"en": "One or several position-sensor wires is open",
+"id": "c0994"
+},
+{
+"k": "c",
+"en": "One or more position sensors in the Valvetronic actuator motor is defective",
+"id": "c0995"
+},
+{
+"k": "c",
+"en": "Defect in wire between DME and exhaust flap",
+"id": "c0996"
+},
+{
+"k": "c",
+"en": "Exhaust-gas flap's valve defective",
+"id": "c0997"
+},
+{
+"k": "c",
+"en": "Internal fault in actor",
+"id": "c0998"
+},
+{
+"k": "c",
+"en": "Slats are blocked by foreign objects",
+"id": "c0999"
+},
+{
+"k": "c",
+"en": "Ice accumulation",
+"id": "c1000"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between radiator vent slats and DME",
+"id": "c1001"
+},
+{
+"k": "c",
+"en": "Radiator vent slat assembly is defective",
+"id": "c1002"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between radiator vent slats (upper radiator slat assembly) and passive cold-air flap system (lower radiator vent slat assembly)",
+"id": "c1003"
+},
+{
+"k": "c",
+"en": "Defect in lower radiator vent slat assembly",
+"id": "c1004"
+},
+{
+"k": "c",
+"en": "see Individual fault",
+"id": "c1005"
+},
+{
+"k": "c",
+"en": "Defect in mixture formation",
+"id": "c1006"
+},
+{
+"k": "c",
+"en": "Defect in ignition system",
+"id": "c1007"
+},
+{
+"k": "c",
+"en": "Mechanical defect",
+"id": "c1008"
+},
+{
+"k": "c",
+"en": "Collateral fault logged, from problem with mixture formation, ignition system or mechanism.",
+"id": "c1009"
+},
+{
+"k": "c",
+"en": "Collateral fault logged, from problem with mixture formation, ignition system or mechanical components",
+"id": "c1010"
+},
+{
+"k": "c",
+"en": "Defect in central voltage supply",
+"id": "c1011"
+},
+{
+"k": "c",
+"en": "Misuse, terminal status switch during vehicle operation",
+"id": "c1012"
+},
+{
+"k": "c",
+"en": "Temporary contamination in combustion chamber or intake passages",
+"id": "c1013"
+},
+{
+"k": "c",
+"en": "Poor fuel quality",
+"id": "c1014"
+},
+{
+"k": "c",
+"en": "Wiring harness between DME and overload-protection relay for ignition and injection is defective",
+"id": "c1015"
+},
+{
+"k": "c",
+"en": "Defect in overload-protection relay for ignition and injection",
+"id": "c1016"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between overload-protection relay for ignition and injection, and DME",
+"id": "c1017"
+},
+{
+"k": "c",
+"en": "Defective spark plug",
+"id": "c1018"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between ignition coil and DME",
+"id": "c1019"
+},
+{
+"k": "c",
+"en": "Defective ignition coil",
+"id": "c1020"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and crankshaft sensor",
+"id": "c1021"
+},
+{
+"k": "c",
+"en": "Crankshaft sensor defective",
+"id": "c1022"
+},
+{
+"k": "c",
+"en": "Oscillation in reluctor ring (for instance, when starter engages)",
+"id": "c1023"
+},
+{
+"k": "c",
+"en": "Reluctor ring contaminated or defective",
+"id": "c1024"
+},
+{
+"k": "c",
+"en": "Defective reluctor ring",
+"id": "c1025"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and camshaft position sensor or crankshaft sensor.",
+"id": "c1026"
+},
+{
+"k": "c",
+"en": "Incorrect installation of intake camshaft",
+"id": "c1027"
+},
+{
+"k": "c",
+"en": "Incorrect installation of exhaust camshaft",
+"id": "c1028"
+},
+{
+"k": "c",
+"en": "Signal-processing error, incorrect measurement range",
+"id": "c1029"
+},
+{
+"k": "c",
+"en": "Knock sensor defective",
+"id": "c1030"
+},
+{
+"k": "c",
+"en": "Knock sensor is defective or installed incorrectly",
+"id": "c1031"
+},
+{
+"k": "c",
+"en": "Engine too loud owing to mechanical defect",
+"id": "c1032"
+},
+{
+"k": "c",
+"en": "Low-quality fuel < RON 91",
+"id": "c1033"
+},
+{
+"k": "c",
+"en": "Collateral fault stemming from defective oxygen sensor or mixture adaptation fault",
+"id": "c1034"
+},
+{
+"k": "c",
+"en": "Leak in exhaust system",
+"id": "c1035"
+},
+{
+"k": "c",
+"en": "Catalytic converter defective",
+"id": "c1036"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and EVAP evaporative emissions valve",
+"id": "c1037"
+},
+{
+"k": "c",
+"en": "Defect in evaporative emissions valve",
+"id": "c1038"
+},
+{
+"k": "c",
+"en": "EVAP evaporative emissions valve seizes in closed position",
+"id": "c1039"
+},
+{
+"k": "c",
+"en": "Obstruction in path between intake manifold and tank",
+"id": "c1040"
+},
+{
+"k": "c",
+"en": "Global LIN bus fault 'LIN bus communications: signal missing' (InmLINBusBlk; 0x3B97)",
+"id": "c1041"
+},
+{
+"k": "c",
+"en": "Defective fuse",
+"id": "c1042"
+},
+{
+"k": "c",
+"en": "Defect in the LIN bus wire, ground wire or Terminal 30 wire (open wire, short to ground, short to UBatt)",
+"id": "c1043"
+},
+{
+"k": "c",
+"en": "Corrosion on plug",
+"id": "c1044"
+},
+{
+"k": "c",
+"en": "Electric water pump component fault",
+"id": "c1045"
+},
+{
+"k": "c",
+"en": "Tank cutoff valve defective",
+"id": "c1046"
+},
+{
+"k": "c",
+"en": "Tank evaporative emissions valve seizes in closed position",
+"id": "c1047"
+},
+{
+"k": "c",
+"en": "Obstruction in line between tank and intake manifold",
+"id": "c1048"
+},
+{
+"k": "c",
+"en": "Open electrical circuit to fuel-level sensor on right (looking toward front)",
+"id": "c1049"
+},
+{
+"k": "c",
+"en": "Problem with CAN communications between instrument cluster, junction box and DME",
+"id": "c1050"
+},
+{
+"k": "c",
+"en": "Tank fuel-level sensor on left (looking toward front) is defective",
+"id": "c1051"
+},
+{
+"k": "c",
+"en": "Fuel level sensor sticking",
+"id": "c1052"
+},
+{
+"k": "c",
+"en": "Fuel level sensor mechanically damaged",
+"id": "c1053"
+},
+{
+"k": "c",
+"en": "Float on fuel level sensor is damaged",
+"id": "c1054"
+},
+{
+"k": "c",
+"en": "Frequent refueling with quantities of less than 5 liters (as with rental vehicles)",
+"id": "c1055"
+},
+{
+"k": "c",
+"en": "Electric fan defective",
+"id": "c1056"
+},
+{
+"k": "c",
+"en": "Fan shows resistance to rotation",
+"id": "c1057"
+},
+{
+"k": "c",
+"en": "Electric fan is defective (electronics)",
+"id": "c1058"
+},
+{
+"k": "c",
+"en": "Defective CAS",
+"id": "c1059"
+},
+{
+"k": "c",
+"en": "Vehicle speed signal implausible",
+"id": "c1060"
+},
+{
+"k": "c",
+"en": "Signal error from at least one wheelspeed sensor",
+"id": "c1061"
+},
+{
+"k": "c",
+"en": "I-cluster transmits \"invalid\" signal",
+"id": "c1062"
+},
+{
+"k": "c",
+"en": "Speed signal transmitted by instrument cluster displays excessive deviation from DSC speed signal",
+"id": "c1063"
+},
+{
+"k": "c",
+"en": "Speed signal too high (possible tampering)",
+"id": "c1064"
+},
+{
+"k": "c",
+"en": "No start value programmed",
+"id": "c1065"
+},
+{
+"k": "c",
+"en": "Gateway defect",
+"id": "c1066"
+},
+{
+"k": "c",
+"en": "Brake light switch defective",
+"id": "c1067"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between CAS and DME",
+"id": "c1068"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between main relay and DME",
+"id": "c1069"
+},
+{
+"k": "c",
+"en": "Main relay defective",
+"id": "c1070"
+},
+{
+"k": "c",
+"en": "Instrument cluster disconnected from Terminal 30 during stationary phase (battery change)",
+"id": "c1071"
+},
+{
+"k": "c",
+"en": "Collateral fault stemming from a defective engine temperature sensor",
+"id": "c1072"
+},
+{
+"k": "c",
+"en": "Collateral fault from incorrect time signal from the instrument cluster",
+"id": "c1073"
+},
+{
+"k": "c",
+"en": "Collateral fault stemming from incorrect time signal from instrument cluster",
+"id": "c1074"
+},
+{
+"k": "c",
+"en": "Collateral fault resulting from fault memory entries in the DME and/or instrument cluster",
+"id": "c1075"
+},
+{
+"k": "c",
+"en": "Oil pressure control valve defective",
+"id": "c1076"
+},
+{
+"k": "c",
+"en": "Oil pump defective",
+"id": "c1077"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between oil-pressure sensor and DME",
+"id": "c1078"
+},
+{
+"k": "c",
+"en": "Defective oil-pressure sensor",
+"id": "c1079"
+},
+{
+"k": "c",
+"en": "Oil pressure control valve/oil pump defective",
+"id": "c1080"
+},
+{
+"k": "c",
+"en": "Mechanical defect in oil pump",
+"id": "c1081"
+},
+{
+"k": "c",
+"en": "Fault in wiring harness between sensor and DME",
+"id": "c1082"
+},
+{
+"k": "c",
+"en": "Fault in wiring harness between engine oil-pressure sensor and DME",
+"id": "c1083"
+},
+{
+"k": "c",
+"en": "Engine oil-pressure sensor defective",
+"id": "c1084"
+},
+{
+"k": "c",
+"en": "Defect in plugs or wiring harness between oil condition sensor and DME",
+"id": "c1085"
+},
+{
+"k": "c",
+"en": "Oil condition sensor defective",
+"id": "c1086"
+},
+{
+"k": "c",
+"en": "Water in oil",
+"id": "c1087"
+},
+{
+"k": "c",
+"en": "Problem with BSD wire between DME and oil quality sensor (QLT)",
+"id": "c1088"
+},
+{
+"k": "c",
+"en": "Engine operated with oil level too low",
+"id": "c1089"
+},
+{
+"k": "c",
+"en": "Defect in plugs or wiring harness between engine oil temperature sensor and DME",
+"id": "c1090"
+},
+{
+"k": "c",
+"en": "Defective engine oil temperature sensor",
+"id": "c1091"
+},
+{
+"k": "c",
+"en": "Characteristic map thermostat defective",
+"id": "c1092"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between DME and program map thermostat",
+"id": "c1093"
+},
+{
+"k": "c",
+"en": "Collateral fault from defective throttle valve",
+"id": "c1094"
+},
+{
+"k": "c",
+"en": "Leak in air-induction tract between throttle valve and engine",
+"id": "c1095"
+},
+{
+"k": "c",
+"en": "Abuse (driver revs engine while vehicle is stationary)",
+"id": "c1096"
+},
+{
+"k": "c",
+"en": "DME overheated",
+"id": "c1097"
+},
+{
+"k": "c",
+"en": "DME not encoded",
+"id": "c1098"
+},
+{
+"k": "c",
+"en": "Oxygen sensor defective",
+"id": "c1099"
+},
+{
+"k": "c",
+"en": "Rail-pressure sensor defective",
+"id": "c1100"
+},
+{
+"k": "c",
+"en": "Secondary fault from mixture formation",
+"id": "c1101"
+},
+{
+"k": "c",
+"en": "CAS defective",
+"id": "c1102"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness to DME main relay",
+"id": "c1103"
+},
+{
+"k": "c",
+"en": "Defective DME main relay",
+"id": "c1104"
+},
+{
+"k": "c",
+"en": "Systematic fault, for instance, jump start with 24 V",
+"id": "c1105"
+},
+{
+"k": "c",
+"en": "Defect in power supply to DME",
+"id": "c1106"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between Valvetronic relay and DME",
+"id": "c1107"
+},
+{
+"k": "c",
+"en": "Valvetronic fuse defective",
+"id": "c1108"
+},
+{
+"k": "c",
+"en": "Defect at ignition relay",
+"id": "c1109"
+},
+{
+"k": "c",
+"en": "Defective oil level sensor",
+"id": "c1110"
+},
+{
+"k": "c",
+"en": "Error in calculating CBS data",
+"id": "c1111"
+},
+{
+"k": "c",
+"en": "Tampering with system",
+"id": "c1112"
+},
+{
+"k": "c",
+"en": "Software tampered with",
+"id": "c1113"
+},
+{
+"k": "c",
+"en": "Time limit violation transmitting FAHRZEUGTYP (VEHICLE VERSION) message from CAS",
+"id": "c1114"
+},
+{
+"k": "c",
+"en": "DME programming error",
+"id": "c1115"
+},
+{
+"k": "c",
+"en": "DME encoded incorrectly",
+"id": "c1116"
+},
+{
+"k": "c",
+"en": "Coolant thermostat defective",
+"id": "c1117"
+},
+{
+"k": "c",
+"en": "Insufficient coolant",
+"id": "c1118"
+},
+{
+"k": "c",
+"en": "Defective water pump",
+"id": "c1119"
+},
+{
+"k": "c",
+"en": "Jump-start with 24 V battery",
+"id": "c1120"
+},
+{
+"k": "c",
+"en": "Problem with electrical system voltage",
+"id": "c1121"
+},
+{
+"k": "c",
+"en": "Foreign matter/contamination in coolant",
+"id": "c1122"
+},
+{
+"k": "c",
+"en": "Incorrect coolant mixture ratio",
+"id": "c1123"
+},
+{
+"k": "c",
+"en": "Coolant loss, leak in cooling system",
+"id": "c1124"
+},
+{
+"k": "c",
+"en": "Air in the cooling system",
+"id": "c1125"
+},
+{
+"k": "c",
+"en": "Battery charge status or electrical system voltage is not OK",
+"id": "c1126"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between water pump and DME",
+"id": "c1127"
+},
+{
+"k": "c",
+"en": "Communications problem on BSD bus",
+"id": "c1128"
+},
+{
+"k": "c",
+"en": "Electric water pump defective",
+"id": "c1129"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness to water pump",
+"id": "c1130"
+},
+{
+"k": "c",
+"en": "Clutch switch defective",
+"id": "c1131"
+},
+{
+"k": "c",
+"en": "Positive wire not correctly connected to battery",
+"id": "c1132"
+},
+{
+"k": "c",
+"en": "Ground not correctly connected",
+"id": "c1133"
+},
+{
+"k": "c",
+"en": "Defective regulator",
+"id": "c1134"
+},
+{
+"k": "c",
+"en": "Alternator defect",
+"id": "c1135"
+},
+{
+"k": "c",
+"en": "Defective battery",
+"id": "c1136"
+},
+{
+"k": "c",
+"en": "Alternator dirty",
+"id": "c1137"
+},
+{
+"k": "c",
+"en": "Airflow to alternator obstructed",
+"id": "c1138"
+},
+{
+"k": "c",
+"en": "Thermal overload from unfavorable driving profile possible",
+"id": "c1139"
+},
+{
+"k": "c",
+"en": "Alternator drive defective",
+"id": "c1140"
+},
+{
+"k": "c",
+"en": "Alternator defect (bearing damage)",
+"id": "c1141"
+},
+{
+"k": "c",
+"en": "Incorrect regulator installed",
+"id": "c1142"
+},
+{
+"k": "c",
+"en": "Incorrect alternator installed",
+"id": "c1143"
+},
+{
+"k": "c",
+"en": "Defect in BSD bus line between DME and alternator",
+"id": "c1144"
+},
+{
+"k": "c",
+"en": "One component on BSD bus is defective",
+"id": "c1145"
+},
+{
+"k": "c",
+"en": "Defective BSD",
+"id": "c1146"
+},
+{
+"k": "c",
+"en": "Defect in power-supply voltage to IBS",
+"id": "c1147"
+},
+{
+"k": "c",
+"en": "Defect in BSD bus between IBS and DME/DDE",
+"id": "c1148"
+},
+{
+"k": "c",
+"en": "Other defective components on BSD bus",
+"id": "c1149"
+},
+{
+"k": "c",
+"en": "BSD bus of other components defective",
+"id": "c1150"
+},
+{
+"k": "c",
+"en": "IBS defective",
+"id": "c1151"
+},
+{
+"k": "c",
+"en": "Defective vehicle battery.",
+"id": "c1152"
+},
+{
+"k": "c",
+"en": "With engine running, excessive voltage from:",
+"id": "c1153"
+},
+{
+"k": "c",
+"en": "External charger/battery (jump-start from truck, 24 V)",
+"id": "c1154"
+},
+{
+"k": "c",
+"en": "Defective voltage regulator",
+"id": "c1155"
+},
+{
+"k": "c",
+"en": "PCU Power Control Unit defective, if present",
+"id": "c1156"
+},
+{
+"k": "c",
+"en": "DME/DDE voltage measurement defective",
+"id": "c1157"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness (power supply wiring to DME/DDE)",
+"id": "c1158"
+},
+{
+"k": "c",
+"en": "Battery not connected correctly (loose contact).",
+"id": "c1159"
+},
+{
+"k": "c",
+"en": "Increased power consumption while stationary leading to battery damage,",
+"id": "c1160"
+},
+{
+"k": "c",
+"en": "Vehicle parked too long",
+"id": "c1161"
+},
+{
+"k": "c",
+"en": "Excessive battery discharge in transport mode",
+"id": "c1162"
+},
+{
+"k": "c",
+"en": "Closed-circuit current too high",
+"id": "c1163"
+},
+{
+"k": "c",
+"en": "Alternator voltage regulator is defective",
+"id": "c1164"
+},
+{
+"k": "c",
+"en": "Plug or wiring harness on alternator defective",
+"id": "c1165"
+},
+{
+"k": "c",
+"en": "Plug or wiring harness on DME defective",
+"id": "c1166"
+},
+{
+"k": "c",
+"en": "Defective DME (analog-digital converter)",
+"id": "c1167"
+},
+{
+"k": "c",
+"en": "Intermittent open on LIN bus wire",
+"id": "c1168"
+},
+{
+"k": "c",
+"en": "Other defective components on LIN bus",
+"id": "c1169"
+},
+{
+"k": "c",
+"en": "DME/DDE and IBS are not compatible",
+"id": "c1170"
+},
+{
+"k": "c",
+"en": "L4: Defect in wake-up wire",
+"id": "c1171"
+},
+{
+"k": "c",
+"en": "L6: Defect in wake-up wire from IBS to junction box electronics",
+"id": "c1172"
+},
+{
+"k": "c",
+"en": "L4: Defect in wake-up wire or IBS",
+"id": "c1173"
+},
+{
+"k": "c",
+"en": "Open BSD wire/interference in wire between engine-management control module and battery sensor",
+"id": "c1174"
+},
+{
+"k": "c",
+"en": "Defective battery sensor.",
+"id": "c1175"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between engine mount and DME",
+"id": "c1176"
+},
+{
+"k": "c",
+"en": "Defective engine mount",
+"id": "c1177"
+},
+{
+"k": "c",
+"en": "'Auxiliary battery charging unit' defective",
+"id": "c1178"
+},
+{
+"k": "c",
+"en": "Auxiliary battery is defective",
+"id": "c1179"
+},
+{
+"k": "c",
+"en": "Defect in wiring harness between secondary battery and vehicle battery",
+"id": "c1180"
+},
+{
+"k": "c",
+"en": "Defect in plug or wiring harness at battery separator",
+"id": "c1181"
+},
+{
+"k": "c",
+"en": "Defective battery separator",
+"id": "c1182"
+},
+{
+"k": "c",
+"en": "Auxiliary battery deep-discharged, defective",
+"id": "c1183"
+},
+{
+"k": "c",
+"en": "Fault with transmitting control module",
+"id": "c1184"
+},
+{
+"k": "c",
+"en": "The transport mode has not been reset",
+"id": "c1185"
+},
+{
+"k": "c",
+"en": "Plug or wiring harness on PT CAN bus defective",
+"id": "c1186"
+},
+{
+"k": "c",
+"en": "Defective radiator vent slat assembly (internal electrical fault H-bridge)",
+"id": "c1187"
+},
+{
+"k": "r",
+"en": "Use tester to activate throttle valve and observe repositioning speed",
+"id": "r1188"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and throttle valve",
+"id": "r1189"
+},
+{
+"k": "r",
+"en": "Visual inspection of throttle valve and air-induction system for contamination",
+"id": "r1190"
+},
+{
+"k": "r",
+"en": "Move the throttle valve manually to determine whether it progresses throughout its entire travel range freely without excess resistance",
+"id": "r1191"
+},
+{
+"k": "r",
+"en": "Replace throttle-valve actuator motor",
+"id": "r1192"
+},
+{
+"k": "r",
+"en": "Replace throttle valve",
+"id": "r1193"
+},
+{
+"k": "r",
+"en": "Use tester to activate throttle valve and observe its reaction",
+"id": "r1194"
+},
+{
+"k": "r",
+"en": "Check throttle valve for contamination and foreign objects",
+"id": "r1195"
+},
+{
+"k": "r",
+"en": "Move throttle valve by hand, checking for resistance to motion and noting how quickly it closes when released",
+"id": "r1196"
+},
+{
+"k": "r",
+"en": "If other diagnostic fault codes related to components in the induction tract, Valvetronic or turbocharger have been logged, then process these first (collateral faults)",
+"id": "r1197"
+},
+{
+"k": "r",
+"en": "Check intake system for leaks",
+"id": "r1198"
+},
+{
+"k": "r",
+"en": "Replace HFM",
+"id": "r1199"
+},
+{
+"k": "r",
+"en": "Check wiring harness on HFM",
+"id": "r1200"
+},
+{
+"k": "r",
+"en": "Check intake system for leaks on engine side of throttle valve",
+"id": "r1201"
+},
+{
+"k": "r",
+"en": "Seal on oil filler cap is defective",
+"id": "r1202"
+},
+{
+"k": "r",
+"en": "Problem with airflow to HFM (air filter insert is defective or installed incorrectly)",
+"id": "r1203"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and mass-airflow sensor",
+"id": "r1204"
+},
+{
+"k": "r",
+"en": "Replace mass-airflow sensor",
+"id": "r1205"
+},
+{
+"k": "r",
+"en": "Replace DME",
+"id": "r1206"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and accelerator pedal",
+"id": "r1207"
+},
+{
+"k": "r",
+"en": "Replace accelerator pedal",
+"id": "r1208"
+},
+{
+"k": "r",
+"en": "Check voltage supply at accelerator pedal module sensor 1 for 5 V",
+"id": "r1209"
+},
+{
+"k": "r",
+"en": "Check voltage supply at accelerator pedal module sensor 2 for 5 V",
+"id": "r1210"
+},
+{
+"k": "r",
+"en": "None",
+"id": "r1211"
+},
+{
+"k": "r",
+"en": "Check wiring and plug connections",
+"id": "r1212"
+},
+{
+"k": "r",
+"en": "Check voltage supply to accelerator pedal for 5 V",
+"id": "r1213"
+},
+{
+"k": "r",
+"en": "Replace accelerator pedal module",
+"id": "r1214"
+},
+{
+"k": "r",
+"en": "Check wiring harness at sensor",
+"id": "r1215"
+},
+{
+"k": "r",
+"en": "Replace sensor",
+"id": "r1216"
+},
+{
+"k": "r",
+"en": "Check air-induction system (wastegate, etc.)",
+"id": "r1217"
+},
+{
+"k": "r",
+"en": "Check air-induction tract between turbocharger and intake-air plenum",
+"id": "r1218"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and boost-pressure sensor",
+"id": "r1219"
+},
+{
+"k": "r",
+"en": "Boost-pressure sensor",
+"id": "r1220"
+},
+{
+"k": "r",
+"en": "Check wiring harness between intake-manifold pressure sensor and DME",
+"id": "r1221"
+},
+{
+"k": "r",
+"en": "Replace intake-manifold pressure sensor",
+"id": "r1222"
+},
+{
+"k": "r",
+"en": "Clear the ECU fault memory, if the diagnostic fault code is logged again, replace the DME.",
+"id": "r1223"
+},
+{
+"k": "r",
+"en": "If the diagnostic fault code has been logged more than 3 times replace the DME.",
+"id": "r1224"
+},
+{
+"k": "r",
+"en": "Replace the DME if the fault code is currently present or has been logged more than three times",
+"id": "r1225"
+},
+{
+"k": "r",
+"en": "Check wiring harness between electric fan cutoff relay and DME",
+"id": "r1226"
+},
+{
+"k": "r",
+"en": "Check cutoff relay (when Terminal 15 is off then 0 V should be present at both screw connections (M6). When activated the relay should click loudly, while virtually no resistance (0 ohms) should be measured between the screw connections",
+"id": "r1227"
+},
+{
+"k": "r",
+"en": "Replace cutoff relay",
+"id": "r1228"
+},
+{
+"k": "r",
+"en": "Check intake system and crankcase for leakage",
+"id": "r1229"
+},
+{
+"k": "r",
+"en": "Check throttle valve (contamination, carbon deposits, icing)",
+"id": "r1230"
+},
+{
+"k": "r",
+"en": "Check plug and wiring harness between intake-manifold pressure sensor and DME",
+"id": "r1231"
+},
+{
+"k": "r",
+"en": "Check plug, wiring harness at electric throttle-valve actuator",
+"id": "r1232"
+},
+{
+"k": "r",
+"en": "Replace pressure sensor",
+"id": "r1233"
+},
+{
+"k": "r",
+"en": "Check wiring harness between throttle valve potentiometer and DME",
+"id": "r1234"
+},
+{
+"k": "r",
+"en": "Replace throttle valve potentiometer",
+"id": "r1235"
+},
+{
+"k": "r",
+"en": "Only replace the DME if the fault remains present continuously or if the fault frequency is greater than 3",
+"id": "r1236"
+},
+{
+"k": "r",
+"en": "Determine whether throttle valve is open to an aperture of roughly 8° (almost closed) when no voltage is applied, check measured data in tester (sensor 1 and 2 voltage, throttle-valve angle)",
+"id": "r1237"
+},
+{
+"k": "r",
+"en": "Check battery voltage (> 10 V), Terminal 15 off -> Terminal 15 on -> Wait 1 min",
+"id": "r1238"
+},
+{
+"k": "r",
+"en": "Provided that the voltage condition has been met the fault should not occur again",
+"id": "r1239"
+},
+{
+"k": "r",
+"en": "Component replacement based on this fault is not necessary!",
+"id": "r1240"
+},
+{
+"k": "r",
+"en": "Clear ECU fault memory ? Ignition off? Ignition on for at least 1 minute",
+"id": "r1241"
+},
+{
+"k": "r",
+"en": "If fault is still present:",
+"id": "r1242"
+},
+{
+"k": "r",
+"en": "a. Check wiring harness DME",
+"id": "r1243"
+},
+{
+"k": "r",
+"en": "throttle valve (sum of throttle valve voltages must equal 5 V)",
+"id": "r1244"
+},
+{
+"k": "r",
+"en": "b. Inspect to determine whether any objects are present in the intake manifold or within the throttle valve's travel range",
+"id": "r1245"
+},
+{
+"k": "r",
+"en": "c. Completely close the throttle valve by hand and measures the voltages on the two sensors (S1: 0.5 V +/- tolerance, S2: 4.5 V +/- tolerance)",
+"id": "r1246"
+},
+{
+"k": "r",
+"en": "1. Clear ECU fault memory? Ignition off? Ignition on for at least 1 minute 2. If fault remains: 2.a. Check wiring harness DME",
+"id": "r1247"
+},
+{
+"k": "r",
+"en": "throttle valve (sum of throttle-valve voltages must equal 5 V) 2.b. Check to determine whether foreign objects/matter in the intake manifold or at the throttle valve are preventing the throttle valve from closing 2.c. Completely close the throttle valve by hand and measures the voltages on the two sensors (S1: 0.5 V +/- tolerance, S2: 4.5 V +/- tolerance) 3. Replace throttle valve",
+"id": "r1248"
+},
+{
+"k": "r",
+"en": "Replace DME(",
+"id": "r1249"
+},
+{
+"k": "r",
+"en": "miss in one or several cylinders, or combustion miss when fuel level is low), repair these issues first. No fault diagnosis required on turbocharging system!",
+"id": "r1250"
+},
+{
+"k": "r",
+"en": "Visual inspection of boost-air tubes between compressor and intake manifold",
+"id": "r1251"
+},
+{
+"k": "r",
+"en": "Check air filter",
+"id": "r1252"
+},
+{
+"k": "r",
+"en": "Apply positive pressure of 200 ± 20 mbar to check for leaks in the pressurized tract between the compressor and the intake-air plenum and intake manifold. Replace any leaking components.",
+"id": "r1253"
+},
+{
+"k": "r",
+"en": "If no problems are detected, although the induction tract fails to retain pressure, proceed",
+"id": "r1254"
+},
+{
+"k": "r",
+"en": "Check coolant temperature sensor wiring harness",
+"id": "r1255"
+},
+{
+"k": "r",
+"en": "Replace coolant temperature sensor",
+"id": "r1256"
+},
+{
+"k": "r",
+"en": "Determine whether an engine block heater or auxiliary heater is installed",
+"id": "r1257"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and sensor",
+"id": "r1258"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and coolant temperature sensor",
+"id": "r1259"
+},
+{
+"k": "r",
+"en": "Continue fault diagnosis at the instrument cluster",
+"id": "r1260"
+},
+{
+"k": "r",
+"en": "Check outside temperature",
+"id": "r1261"
+},
+{
+"k": "r",
+"en": "Check outside temperature sensor",
+"id": "r1262"
+},
+{
+"k": "r",
+"en": "Check wiring harness between the instrument cluster and the outside temperature sensor",
+"id": "r1263"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and intake-air temperature sensor",
+"id": "r1264"
+},
+{
+"k": "r",
+"en": "Replace intake-air temperature sensor",
+"id": "r1265"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and charge-air temperature sensor",
+"id": "r1266"
+},
+{
+"k": "r",
+"en": "Replace charge-air temperature sensor",
+"id": "r1267"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 2, replace injector 1, if fault remains switch the new injector to cylinder {n}.",
+"id": "r1268"
+},
+{
+"k": "r",
+"en": "Replace the DME control module only if the fault is still present continuously.",
+"id": "r1269"
+},
+{
+"k": "r",
+"en": "Read out outside temperature with tester and assess plausibility",
+"id": "r1270"
+},
+{
+"k": "r",
+"en": "Visual inspection of outside temperature sensor",
+"id": "r1271"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 2, replace injector 1, if fault remains switch the new injector to cylinder {n}",
+"id": "r1272"
+},
+{
+"k": "r",
+"en": "Replace DME only if the fault remains present continuously",
+"id": "r1273"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 2",
+"id": "r1274"
+},
+{
+"k": "r",
+"en": "Replace injector 1, if the defect remains present respond by switching the new injector to cylinder {n}.",
+"id": "r1275"
+},
+{
+"k": "r",
+"en": "Inspect plugs/wiring harness between DME and injector 2, replace injector 2.",
+"id": "r1276"
+},
+{
+"k": "r",
+"en": "Replace DME only if the fault remains continuously",
+"id": "r1277"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between DME and injector 2, replace injector 2.",
+"id": "r1278"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 3 and 4",
+"id": "r1279"
+},
+{
+"k": "r",
+"en": "Replace injector 4, if the defect remains present respond by switching the new injector to cylinder {n}.",
+"id": "r1280"
+},
+{
+"k": "r",
+"en": "Read out and work through diagnostic fault codes in instrument cluster and in junction box",
+"id": "r1281"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 4 and 3, replace injector 4, if fault remains switch the new injector to cylinder {n}",
+"id": "r1282"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 3 and 4, replace injector 3, if fault remains switch the new injector to cylinder {n}",
+"id": "r1283"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between DME and injector 5, replace injector 5.",
+"id": "r1284"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 2, replace injector 2, if fault remains switch the new injector to cylinder {n}",
+"id": "r1285"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 2, replace injector 2, if fault remains switch the new injector to cylinder {n}.",
+"id": "r1286"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 6",
+"id": "r1287"
+},
+{
+"k": "r",
+"en": "Replace injector 6, if the defect remains present respond by switching the new injector to cylinder {n}",
+"id": "r1288"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 6, replace injector 6, if fault remains switch the new injector to cylinder {n}",
+"id": "r1289"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and injectors 1 and 6, replace injector 6, if fault remains switch the new injector to cylinder {n}.",
+"id": "r1290"
+},
+{
+"k": "r",
+"en": "Check plug and wiring harness between relay and DME",
+"id": "r1291"
+},
+{
+"k": "r",
+"en": "Replace relay",
+"id": "r1292"
+},
+{
+"k": "r",
+"en": "Check fuse",
+"id": "r1293"
+},
+{
+"k": "r",
+"en": "If additional faults related to the following components are present, process these first: Pre-catalyst oxygen sensor, mass-airflow sensor, intake-manifold pressure sensor, intake-air temperature sensor, camshaft position sensor, high-pressure fuel system, low-pressure fuel system Check air-induction system for leaks (also checking the following components: Positive crankcase ventilation, oil cap, tank evaporative emissions system)",
+"id": "r1294"
+},
+{
+"k": "r",
+"en": "Check exhaust system for leaks",
+"id": "r1295"
+},
+{
+"k": "r",
+"en": "Replace injectors",
+"id": "r1296"
+},
+{
+"k": "r",
+"en": "If additional faults related to the following components are present, process these first: Pre-catalyst oxygen sensor, mass-airflow sensor, intake-manifold pressure sensor, intake-air temperature sensor, camshaft position sensor, high-pressure fuel system, low-pressure fuel system Check exhaust system for leaks",
+"id": "r1297"
+},
+{
+"k": "r",
+"en": "If faults related to mixture control are present repair these first",
+"id": "r1298"
+},
+{
+"k": "r",
+"en": "Conduct system test for oxygen sensors in wrong mutual positions",
+"id": "r1299"
+},
+{
+"k": "r",
+"en": "Check muffler unit before oxygen sensor behind catalytic converter for leaks",
+"id": "r1300"
+},
+{
+"k": "r",
+"en": "Check wiring harness between oxygen sensor and DME",
+"id": "r1301"
+},
+{
+"k": "r",
+"en": "Replace pre-catalyst oxygen sensor",
+"id": "r1302"
+},
+{
+"k": "r",
+"en": "Replace oxygen sensor behind catalytic converter",
+"id": "r1303"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and rail-pressure sensor",
+"id": "r1304"
+},
+{
+"k": "r",
+"en": "Replace rail-pressure sensor",
+"id": "r1305"
+},
+{
+"k": "r",
+"en": "Check wiring harness between rail-pressure sensor and DME",
+"id": "r1306"
+},
+{
+"k": "r",
+"en": "Check low-pressure sensor",
+"id": "r1307"
+},
+{
+"k": "r",
+"en": "Check operation of fuel pump",
+"id": "r1308"
+},
+{
+"k": "r",
+"en": "Replace high-pressure pump",
+"id": "r1309"
+},
+{
+"k": "r",
+"en": "Collateral fault caused by defect in CAN",
+"id": "r1310"
+},
+{
+"k": "r",
+"en": "Check fuel pump wiring harness",
+"id": "r1311"
+},
+{
+"k": "r",
+"en": "Check fuel level",
+"id": "r1312"
+},
+{
+"k": "r",
+"en": "Check low-pressure system for leaks",
+"id": "r1313"
+},
+{
+"k": "r",
+"en": "Conduct pressure leakdown test in low-pressure fuel system",
+"id": "r1314"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness to low-pressure sensor",
+"id": "r1315"
+},
+{
+"k": "r",
+"en": "Repair the source of the problem (if present) in the fuel system",
+"id": "r1316"
+},
+{
+"k": "r",
+"en": "Check rail-pressure sensor",
+"id": "r1317"
+},
+{
+"k": "r",
+"en": "Repair problem in high-pressure fuel system",
+"id": "r1318"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and low-pressure sensor",
+"id": "r1319"
+},
+{
+"k": "r",
+"en": "Replace low-pressure sensor",
+"id": "r1320"
+},
+{
+"k": "r",
+"en": "Check low-pressure system (filter, pump pressure and flow rate, sensor, plugs/wiring harness), replace as indicated",
+"id": "r1321"
+},
+{
+"k": "r",
+"en": "Low-pressure ECU (EKP electric fuel pump), read out diagnostic fault codes",
+"id": "r1322"
+},
+{
+"k": "r",
+"en": "Delete adaptation data for fuel low-pressure control",
+"id": "r1323"
+},
+{
+"k": "r",
+"en": "Check rail pressure sensor incl. plugs/wiring harness, replace as indicated",
+"id": "r1324"
+},
+{
+"k": "r",
+"en": "Repla-cCeh heicgkh -fuperel slesvuerel pump",
+"id": "r1325"
+},
+{
+"k": "r",
+"en": "Check plug and wiring harness between flow-control valve and DME",
+"id": "r1326"
+},
+{
+"k": "r",
+"en": "Replace flow-control valve",
+"id": "r1327"
+},
+{
+"k": "r",
+"en": "Check wiring harness",
+"id": "r1328"
+},
+{
+"k": "r",
+"en": "Check electropneumatic pressure converter",
+"id": "r1329"
+},
+{
+"k": "r",
+"en": "Check vacuum line and vacuum",
+"id": "r1330"
+},
+{
+"k": "r",
+"en": "Check air-induction tract between turbocharger and intake-air plenum for vacuum leaks",
+"id": "r1331"
+},
+{
+"k": "r",
+"en": "Check air-induction system operation (wastegate, etc.,...)",
+"id": "r1332"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between DME and boost-pressure sensor",
+"id": "r1333"
+},
+{
+"k": "r",
+"en": "Check operation of air system (wastegate, etc.)",
+"id": "r1334"
+},
+{
+"k": "r",
+"en": "Check wiring harness between compressor bypass valve and DME",
+"id": "r1335"
+},
+{
+"k": "r",
+"en": "Replace compressor bypass valve",
+"id": "r1336"
+},
+{
+"k": "r",
+"en": "Read out faults logged in control module: If the temperature was less than 0°C when the fault was logged, ice may have been present: Delete stored fault codes, no additional action required Replace compressor bypass valve",
+"id": "r1337"
+},
+{
+"k": "r",
+"en": "Replace turbocharger.",
+"id": "r1338"
+},
+{
+"k": "r",
+"en": "Replace electropneumatic pressure converter",
+"id": "r1339"
+},
+{
+"k": "r",
+"en": "If faults related to mixture control are present, repair these first",
+"id": "r1340"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between oxygen sensor behind catalytic converter and DME",
+"id": "r1341"
+},
+{
+"k": "r",
+"en": "0",
+"id": "r1342"
+},
+{
+"k": "r",
+"en": "Replace oxygen sensor before catalytic converter if fault frequency is greater than 3",
+"id": "r1343"
+},
+{
+"k": "r",
+"en": "Determine whether the pre-catalyst oxygen sensor is installed at the correct position",
+"id": "r1344"
+},
+{
+"k": "r",
+"en": "Determine whether the pre-catalyst oxygen sensor is screwed in tightly",
+"id": "r1345"
+},
+{
+"k": "r",
+"en": "Inspect the pre-catalyst oxygen sensor for damage",
+"id": "r1346"
+},
+{
+"k": "r",
+"en": "Check wiring harness between pre-catalyst oxygen sensor and DME",
+"id": "r1347"
+},
+{
+"k": "r",
+"en": "Check wiring harness between oxygen sensor behind catalytic converter and DME (contact resistance)",
+"id": "r1348"
+},
+{
+"k": "r",
+"en": "Check the connection between the DME and the oxygen sensor behind catalytic converter",
+"id": "r1349"
+},
+{
+"k": "r",
+"en": "Determine whether the oxygen sensors are in the wrong mutual locations",
+"id": "r1350"
+},
+{
+"k": "r",
+"en": "Check the exhaust system upstream from the oxygen sensor for leaks",
+"id": "r1351"
+},
+{
+"k": "r",
+"en": "Check heating of oxygen sensor behind catalytic converter",
+"id": "r1352"
+},
+{
+"k": "r",
+"en": "1. Fault is entered without any additional ECU fault memory entries: Check oxygen sensor heater: Contact resistance in plugs and in wire too high (DME",
+"id": "r1353"
+},
+{
+"k": "r",
+"en": "wiring harness",
+"id": "r1354"
+},
+{
+"k": "r",
+"en": "sensor), replace pre-catalyst oxygen sensor if indicated 2. Diagnostic fault code logged together with wiring fault: Repair wiring fault",
+"id": "r1355"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between oxygen sensors before/behind catalytic converter and DME",
+"id": "r1356"
+},
+{
+"k": "r",
+"en": "Replace oxygen sensors before and behind catalytic converter",
+"id": "r1357"
+},
+{
+"k": "r",
+"en": "Conduct catalytic converter diagnosis",
+"id": "r1358"
+},
+{
+"k": "r",
+"en": "Check travel stops in cylinder head and on the eccentric shaft",
+"id": "r1359"
+},
+{
+"k": "r",
+"en": "Inspect Valvetronic system to verify correct installation and freedom of movement",
+"id": "r1360"
+},
+{
+"k": "r",
+"en": "Repeat Valvetronic travel stop learning routine, refer to service functions",
+"id": "r1361"
+},
+{
+"k": "r",
+"en": "Inspect Valvetronic for mechanical wear and resistance to motion",
+"id": "r1362"
+},
+{
+"k": "r",
+"en": "Replace components with mechanical wear",
+"id": "r1363"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and VANOS solenoid valve",
+"id": "r1364"
+},
+{
+"k": "r",
+"en": "Replace VANOS solenoid valve",
+"id": "r1365"
+},
+{
+"k": "r",
+"en": "Check oil level, change engine oil and filter as indicated",
+"id": "r1366"
+},
+{
+"k": "r",
+"en": "If faults related to the camshaft position sensor have been logged, repair these first",
+"id": "r1367"
+},
+{
+"k": "r",
+"en": "Check wiring harness between VANOS solenoid valve and DME",
+"id": "r1368"
+},
+{
+"k": "r",
+"en": "Perform system test",
+"id": "r1369"
+},
+{
+"k": "r",
+"en": "Check camshaft and VANOS unit for freedom of movement and mechanical damage",
+"id": "r1370"
+},
+{
+"k": "r",
+"en": "Clean VANOS solenoid valve, replace as required",
+"id": "r1371"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and camshaft position sensor",
+"id": "r1372"
+},
+{
+"k": "r",
+"en": "Check installation of camshaft position sensor and camshaft position sensor reluctor ring",
+"id": "r1373"
+},
+{
+"k": "r",
+"en": "When intake and exhaust camshafts display simultaneous angular offset errors relative to crankshaft: Check center bolt",
+"id": "r1374"
+},
+{
+"k": "r",
+"en": "Check camshaft position sensor reluctor ring",
+"id": "r1375"
+},
+{
+"k": "r",
+"en": "Check timing chain",
+"id": "r1376"
+},
+{
+"k": "r",
+"en": "Check valve timing",
+"id": "r1377"
+},
+{
+"k": "r",
+"en": "Check engine oil, replace engine oil and filter as required",
+"id": "r1378"
+},
+{
+"k": "r",
+"en": "Perform system test on VANOS solenoid valves",
+"id": "r1379"
+},
+{
+"k": "r",
+"en": "Replace VANOS adjustment unit",
+"id": "r1380"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between DME and Valvetronic relay",
+"id": "r1381"
+},
+{
+"k": "r",
+"en": "Replace Valvetronic relay",
+"id": "r1382"
+},
+{
+"k": "r",
+"en": "Check electrical system voltage",
+"id": "r1383"
+},
+{
+"k": "r",
+"en": "If other diagnostic fault codes related to Valvetronic are logged, work through these first",
+"id": "r1384"
+},
+{
+"k": "r",
+"en": "Check Valvetronic mechanism for freedom of movement, wear and stiction (with external voltage source connected as required)",
+"id": "r1385"
+},
+{
+"k": "r",
+"en": "?",
+"id": "r1386"
+},
+{
+"k": "r",
+"en": "Check wiring harness between Valvetronic actuator motor and DME",
+"id": "r1387"
+},
+{
+"k": "r",
+"en": "Replace Valvetronic actuator motor",
+"id": "r1388"
+},
+{
+"k": "r",
+"en": "Check wiring harness and plug connectors for electrical faults",
+"id": "r1389"
+},
+{
+"k": "r",
+"en": "Check Valvetronic actuator motor Check Valvetronic actuator motor with multimeter, specified results: Pin 11 to Pin 10: roughly 1 mOhm Pin 11 to cylinder head: Infinite resistance Pin 10 to cylinder head: Infinite resistance",
+"id": "r1390"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and exhaust-gas flap",
+"id": "r1391"
+},
+{
+"k": "r",
+"en": "Replace valve",
+"id": "r1392"
+},
+{
+"k": "r",
+"en": "Replace radiator vent slat assembly",
+"id": "r1393"
+},
+{
+"k": "r",
+"en": "Check wiring harness between radiator vent slats and DME",
+"id": "r1394"
+},
+{
+"k": "r",
+"en": "Check wiring harness between radiator vent slats (upper radiator vent slat assembly) and passive cold-air flap system (lower radiator vent slat assembly)",
+"id": "r1395"
+},
+{
+"k": "r",
+"en": "Replace lower radiator vent slat assembly",
+"id": "r1396"
+},
+{
+"k": "r",
+"en": "see Individual fault",
+"id": "r1397"
+},
+{
+"k": "r",
+"en": "Because this is a secondary fault, start by repairing the primary faults",
+"id": "r1398"
+},
+{
+"k": "r",
+"en": "Check power supply of ignition coils",
+"id": "r1399"
+},
+{
+"k": "r",
+"en": "If the diagnostic fault code has been logged once, clear the ECU fault memory",
+"id": "r1400"
+},
+{
+"k": "r",
+"en": "If the fault has been logged multiple times, check the spark plug, injector and ignition coil on the cylinder",
+"id": "r1401"
+},
+{
+"k": "r",
+"en": "If the diagnostic fault code has been logged multiple times, check the injector and ignition coil at cylinder {n}",
+"id": "r1402"
+},
+{
+"k": "r",
+"en": "Replace fuel",
+"id": "r1403"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between overload-protection relay for ignition and injection, and DME",
+"id": "r1404"
+},
+{
+"k": "r",
+"en": "Replace overload-protection relay for ignition and injection",
+"id": "r1405"
+},
+{
+"k": "r",
+"en": "Replace spark plug",
+"id": "r1406"
+},
+{
+"k": "r",
+"en": "Check wiring harness between ignition coil and DME",
+"id": "r1407"
+},
+{
+"k": "r",
+"en": "Check ignition coil",
+"id": "r1408"
+},
+{
+"k": "r",
+"en": "Replace DME if the fault code remains logged continuously",
+"id": "r1409"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and crankshaft sensor",
+"id": "r1410"
+},
+{
+"k": "r",
+"en": "Replace crankshaft sensor",
+"id": "r1411"
+},
+{
+"k": "r",
+"en": "Inspect installation of crankshaft sensor",
+"id": "r1412"
+},
+{
+"k": "r",
+"en": "Clean or replace reluctor ring",
+"id": "r1413"
+},
+{
+"k": "r",
+"en": "Camshaft sensor defective",
+"id": "r1414"
+},
+{
+"k": "r",
+"en": "Install intake camshaft correctly",
+"id": "r1415"
+},
+{
+"k": "r",
+"en": "Adjust valve timing",
+"id": "r1416"
+},
+{
+"k": "r",
+"en": "Install exhaust camshaft correctly",
+"id": "r1417"
+},
+{
+"k": "r",
+"en": "If faults related to the knock sensors have been logged, repair these first",
+"id": "r1418"
+},
+{
+"k": "r",
+"en": "Check wiring harness between knock sensor and DME",
+"id": "r1419"
+},
+{
+"k": "r",
+"en": "Replace knock sensor",
+"id": "r1420"
+},
+{
+"k": "r",
+"en": "Check installation torque and installation position of sensor",
+"id": "r1421"
+},
+{
+"k": "r",
+"en": "Check engine for mechanical defects (chain, crankshaft assembly)",
+"id": "r1422"
+},
+{
+"k": "r",
+"en": "Refuel with RON 95 or higher",
+"id": "r1423"
+},
+{
+"k": "r",
+"en": "If faults related to the oxygen sensor or mixture adaptation have been logged, repair these first (collateral fault)",
+"id": "r1424"
+},
+{
+"k": "r",
+"en": "If the fault is continuously present or has multiple log entries respond by replacing the catalytic converter",
+"id": "r1425"
+},
+{
+"k": "r",
+"en": "Check wiring harness between evaporative emissions valve and DME",
+"id": "r1426"
+},
+{
+"k": "r",
+"en": "Replace EVAP evaporative emissions valve",
+"id": "r1427"
+},
+{
+"k": "r",
+"en": "Check flow in lines between intake manifold and tank",
+"id": "r1428"
+},
+{
+"k": "r",
+"en": "If diagnostic fault code 'LIN bus communications: signal missing' (InmLINBusBlk; 0x3B97) is logged, start by repairing this problem, then clear the ECU fault memory, switch on the ignition, then wait at least 1 minute before checking to determine whether the fault has been logged again",
+"id": "r1429"
+},
+{
+"k": "r",
+"en": "Check pump plug (also for corrosion)",
+"id": "r1430"
+},
+{
+"k": "r",
+"en": "Check power-supply voltage to Terminal 30 / Terminal 31",
+"id": "r1431"
+},
+{
+"k": "r",
+"en": "If no voltage is present, check the fuse",
+"id": "r1432"
+},
+{
+"k": "r",
+"en": "If the fuse is defective, replace it and check power supply for short and open circuits",
+"id": "r1433"
+},
+{
+"k": "r",
+"en": "Check the LIN wire for opens and shorts to UBatt and ground",
+"id": "r1434"
+},
+{
+"k": "r",
+"en": "Perform tester job, if not successful: Replace EWP electric water pump",
+"id": "r1435"
+},
+{
+"k": "r",
+"en": "Check wiring harness at TFE1 ECU and tank cutoff valve",
+"id": "r1436"
+},
+{
+"k": "r",
+"en": "Replace tank cutoff valve",
+"id": "r1437"
+},
+{
+"k": "r",
+"en": "Check flow in line between intake manifold and tank and replace as indicated",
+"id": "r1438"
+},
+{
+"k": "r",
+"en": "Read out instrument cluster ECU fault memory and work through logged faults",
+"id": "r1439"
+},
+{
+"k": "r",
+"en": "Check electric fan (specified resistance between PWM pin and Terminal 30 pin with electric fan plug disconnected: greater than 10 ohms)",
+"id": "r1440"
+},
+{
+"k": "r",
+"en": "Replace electric fan",
+"id": "r1441"
+},
+{
+"k": "r",
+"en": "Check electric fan cutoff relay",
+"id": "r1442"
+},
+{
+"k": "r",
+"en": "Check electric fan (specified resistance between PWM pin and Terminal 30 pin with electric fan plug disconnected: less than 1 mOhm)",
+"id": "r1443"
+},
+{
+"k": "r",
+"en": "hazard). Check freedom of movement of fan. Remove any foreign objects/matter as required.",
+"id": "r1444"
+},
+{
+"k": "r",
+"en": "Fan is physically seized: Replace fan",
+"id": "r1445"
+},
+{
+"k": "r",
+"en": "Fan turns freely: Connect plug and use tester to transmit activation signal of at least 30 %; if fan fails to start rotating: Replace fan",
+"id": "r1446"
+},
+{
+"k": "r",
+"en": "Allow engine to run roughly 6 minutes, until it warms to normal temperature (above 80 °C), read out diagnostic fault codes from ECU; if fan fault has returned: Replace fan",
+"id": "r1447"
+},
+{
+"k": "r",
+"en": "Allow engine to run an additional 10 minutes, read out diagnostic fault codes from ECU; if fan fault is again present: Replace fan",
+"id": "r1448"
+},
+{
+"k": "r",
+"en": "If no new diagnostic fault code has been entered: Test OK",
+"id": "r1449"
+},
+{
+"k": "r",
+"en": "Replace CAS",
+"id": "r1450"
+},
+{
+"k": "r",
+"en": "Continue fault diagnosis with DSC",
+"id": "r1451"
+},
+{
+"k": "r",
+"en": "Continue fault diagnosis in the instrument cluster and in the DSC",
+"id": "r1452"
+},
+{
+"k": "r",
+"en": "DME defective",
+"id": "r1453"
+},
+{
+"k": "r",
+"en": "Check wiring harness between CAS and DME",
+"id": "r1454"
+},
+{
+"k": "r",
+"en": "Check wiring harness on CAS, gateway and at the DME",
+"id": "r1455"
+},
+{
+"k": "r",
+"en": "Replace gateway",
+"id": "r1456"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and brake light switch",
+"id": "r1457"
+},
+{
+"k": "r",
+"en": "Replace brake light switch",
+"id": "r1458"
+},
+{
+"k": "r",
+"en": "Check wiring harness between main relay and DME",
+"id": "r1459"
+},
+{
+"k": "r",
+"en": "Replace main relay",
+"id": "r1460"
+},
+{
+"k": "r",
+"en": "If Terminal 30 was disconnected, no further action required",
+"id": "r1461"
+},
+{
+"k": "r",
+"en": "Note any logged faults related to the coolant temperature sensor",
+"id": "r1462"
+},
+{
+"k": "r",
+"en": "Check whether the instrument cluster time is correct",
+"id": "r1463"
+},
+{
+"k": "r",
+"en": "Watch for diagnostic fault code entries related to the coolant temperature sensor, replace the coolant temperature sensor as indicated",
+"id": "r1464"
+},
+{
+"k": "r",
+"en": "Because this is a collateral fault, start by resolving issues related to other faults logged in the DME or instrument cluster; no additional action will be needed with these kinds of faults",
+"id": "r1465"
+},
+{
+"k": "r",
+"en": "Replace oil pressure control valve",
+"id": "r1466"
+},
+{
+"k": "r",
+"en": "Replace oil pump",
+"id": "r1467"
+},
+{
+"k": "r",
+"en": "Check wiring harness between oil-pressure sensor and DME",
+"id": "r1468"
+},
+{
+"k": "r",
+"en": "Replace oil-pressure sensor",
+"id": "r1469"
+},
+{
+"k": "r",
+"en": "Check wiring harness between oil pump and DME",
+"id": "r1470"
+},
+{
+"k": "r",
+"en": "Replace oil pressure control valve/oil pump",
+"id": "r1471"
+},
+{
+"k": "r",
+"en": "Inspect wiring harness between engine oil-pressure sensor and DME",
+"id": "r1472"
+},
+{
+"k": "r",
+"en": "Replace engine oil-pressure sensor",
+"id": "r1473"
+},
+{
+"k": "r",
+"en": "Check plugs and wiring harness between oil condition sensor and DME",
+"id": "r1474"
+},
+{
+"k": "r",
+"en": "Replace oil condition sensor",
+"id": "r1475"
+},
+{
+"k": "r",
+"en": "Replace engine oil",
+"id": "r1476"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and oil quality sensor (QLT),",
+"id": "r1477"
+},
+{
+"k": "r",
+"en": "replace oil quality sensor (QLT),",
+"id": "r1478"
+},
+{
+"k": "r",
+"en": "replace DME",
+"id": "r1479"
+},
+{
+"k": "r",
+"en": "Top up engine oil",
+"id": "r1480"
+},
+{
+"k": "r",
+"en": "Check oil level",
+"id": "r1481"
+},
+{
+"k": "r",
+"en": "Check plugs and wiring harness between engine oil temperature sensor and DME",
+"id": "r1482"
+},
+{
+"k": "r",
+"en": "Replace engine oil temperature sensor",
+"id": "r1483"
+},
+{
+"k": "r",
+"en": "Replace map-controlled thermostat",
+"id": "r1484"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and map-controlled thermostat",
+"id": "r1485"
+},
+{
+"k": "r",
+"en": "If faults related to the throttle valve have been logged, repair these first",
+"id": "r1486"
+},
+{
+"k": "r",
+"en": "Check for leaks in air-induction tract between throttle valve and engine",
+"id": "r1487"
+},
+{
+"k": "r",
+"en": "Reprogram DME",
+"id": "r1488"
+},
+{
+"k": "r",
+"en": "Clear ECU fault memory. No further measures necessary.",
+"id": "r1489"
+},
+{
+"k": "r",
+"en": "Check E-box fan as indicated",
+"id": "r1490"
+},
+{
+"k": "r",
+"en": "Encode DME",
+"id": "r1491"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and accelerator pedal module",
+"id": "r1492"
+},
+{
+"k": "r",
+"en": "Replace oxygen sensor",
+"id": "r1493"
+},
+{
+"k": "r",
+"en": "Start by repairing faults related to logged ECU fault memory entries for mixture formation",
+"id": "r1494"
+},
+{
+"k": "r",
+"en": "Continue fault diagnosis with CAS",
+"id": "r1495"
+},
+{
+"k": "r",
+"en": "Check wiring harness to DME main relay",
+"id": "r1496"
+},
+{
+"k": "r",
+"en": "Replace DME main relay",
+"id": "r1497"
+},
+{
+"k": "r",
+"en": "If an overvoltage fault is logged in the fault memories of multiple control modules then the source is a systematic malfunction in the vehicle (for instance, jump start with 24 V).",
+"id": "r1498"
+},
+{
+"k": "r",
+"en": "If the overvoltage fault is logged in the fault memory of only one control module, then the problem lies with the power supply to this specific control module.",
+"id": "r1499"
+},
+{
+"k": "r",
+"en": "Check wiring harness between Valvetronic relay and DME (U_VVTR)",
+"id": "r1500"
+},
+{
+"k": "r",
+"en": "Inspect Valvetronic fuse",
+"id": "r1501"
+},
+{
+"k": "r",
+"en": "Check wiring harness between Valvetronic relay and DME (S_VVTR)",
+"id": "r1502"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and overload-protection relay for ignition and injection",
+"id": "r1503"
+},
+{
+"k": "r",
+"en": "Check operation of oil level sensor",
+"id": "r1504"
+},
+{
+"k": "r",
+"en": "Replace oil level sensor",
+"id": "r1505"
+},
+{
+"k": "r",
+"en": "Conduct CBS system test",
+"id": "r1506"
+},
+{
+"k": "r",
+"en": "Continue fault diagnosis at the following ECU: CAS Replace CAS",
+"id": "r1507"
+},
+{
+"k": "r",
+"en": "Continue fault diagnosis at the following ECU: CAS Reprogram and encode DME",
+"id": "r1508"
+},
+{
+"k": "r",
+"en": "Continue testing with test modules focusing on problems with the electric fan and the thermostat",
+"id": "r1509"
+},
+{
+"k": "r",
+"en": "Start engine, set heat to maximum output, allow to run for 5 minutes and the check to determine whether the diagnostic fault code has been logged again",
+"id": "r1510"
+},
+{
+"k": "r",
+"en": "If the diagnostic fault code continues to appear despite correct engine temperature replace the water pump",
+"id": "r1511"
+},
+{
+"k": "r",
+"en": "Continue test routine with test modules that deal with problems related to voltage in onboard electrical system",
+"id": "r1512"
+},
+{
+"k": "r",
+"en": "Start engine, set heat to maximum output, allow to run for one minute and the check to determine whether the diagnostic fault code has been logged again",
+"id": "r1513"
+},
+{
+"k": "r",
+"en": "If the diagnostic fault code continues to appear despite correct electrical system voltage replace the water pump",
+"id": "r1514"
+},
+{
+"k": "r",
+"en": "Execute operational check",
+"id": "r1515"
+},
+{
+"k": "r",
+"en": "Check coolant mixture ratio",
+"id": "r1516"
+},
+{
+"k": "r",
+"en": "Check water pump and coolant for foreign matter/objects",
+"id": "r1517"
+},
+{
+"k": "r",
+"en": "Replace water pump",
+"id": "r1518"
+},
+{
+"k": "r",
+"en": "Check cooling system for leaks",
+"id": "r1519"
+},
+{
+"k": "r",
+"en": "Refill and then bleed cooling system as indicated",
+"id": "r1520"
+},
+{
+"k": "r",
+"en": "If the fault continues to appear although the cooling system is bled and no leaks are present, replace the water pump.",
+"id": "r1521"
+},
+{
+"k": "r",
+"en": "If the fault continues to appear despite correct electrical system voltage replace the water pump",
+"id": "r1522"
+},
+{
+"k": "r",
+"en": "Check fault memories of other components on BSD bus",
+"id": "r1523"
+},
+{
+"k": "r",
+"en": "Check wiring harness between water pump and DME",
+"id": "r1524"
+},
+{
+"k": "r",
+"en": "Conduct system test",
+"id": "r1525"
+},
+{
+"k": "r",
+"en": "Check mixture ratio of coolant and inspect for contamination",
+"id": "r1526"
+},
+{
+"k": "r",
+"en": "Bleed air from cooling system",
+"id": "r1527"
+},
+{
+"k": "r",
+"en": "Transmit activation voltage to water pump and evaluate operation with visual inspection at the expansion tank",
+"id": "r1528"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and clutch switch",
+"id": "r1529"
+},
+{
+"k": "r",
+"en": "Replace clutch switch",
+"id": "r1530"
+},
+{
+"k": "r",
+"en": "Check positive wire for correct installation",
+"id": "r1531"
+},
+{
+"k": "r",
+"en": "Check ground wire for correct installation",
+"id": "r1532"
+},
+{
+"k": "r",
+"en": "Check alternator",
+"id": "r1533"
+},
+{
+"k": "r",
+"en": "Fault frequency = 1: If the IMIB is available, perform an alternator test / If no IMIB is available, delete stored fault codes from control module fault memory and do not perform any other actions Fault frequency > 1: Replace alternator",
+"id": "r1534"
+},
+{
+"k": "r",
+"en": "Check battery",
+"id": "r1535"
+},
+{
+"k": "r",
+"en": "If the IMIB is available, perform an alternator test",
+"id": "r1536"
+},
+{
+"k": "r",
+"en": "If no IMIB is available, replace alternator",
+"id": "r1537"
+},
+{
+"k": "r",
+"en": "Inspect alternator for unobstructed air current",
+"id": "r1538"
+},
+{
+"k": "r",
+"en": "If no IMIB is available, delete stored fault codes from control module fault memory and take no further action",
+"id": "r1539"
+},
+{
+"k": "r",
+"en": "Check alternator drive (belt)",
+"id": "r1540"
+},
+{
+"k": "r",
+"en": "Replace alternator",
+"id": "r1541"
+},
+{
+"k": "r",
+"en": "If the fault frequency is less than or equal to 3, clear the control module fault memory and do not take any further action",
+"id": "r1542"
+},
+{
+"k": "r",
+"en": "If the fault frequency is > 3, then replace the alternator",
+"id": "r1543"
+},
+{
+"k": "r",
+"en": "Check plug connection (detent) on alternator.",
+"id": "r1544"
+},
+{
+"k": "r",
+"en": "Check connection wire (BSD bus) between alternator and DME.",
+"id": "r1545"
+},
+{
+"k": "r",
+"en": "Alternator replacement required only if the DME detects a BSD fault with the alternator (not in response to global BSD fault)",
+"id": "r1546"
+},
+{
+"k": "r",
+"en": "Unplug all components on BSD bus except the",
+"id": "r1547"
+},
+{
+"k": "r",
+"en": "oil condition sensor. Clear diagnostic fault codes from the ECU fault memory and then Terminal 15 off/on. If the diagnostic fault code is logged again this means that the oil condition sensor is defective.",
+"id": "r1548"
+},
+{
+"k": "r",
+"en": "Reconnect all of the remaining devices on the BSD one after the other, clear the ECU fault memory, and then switch the ignition off/on, continuing until the defective component is found.",
+"id": "r1549"
+},
+{
+"k": "r",
+"en": "If the fault is not found, check the BSD.",
+"id": "r1550"
+},
+{
+"k": "r",
+"en": "Check power-supply voltage to IBS",
+"id": "r1551"
+},
+{
+"k": "r",
+"en": "Check BSD bus between IBS and DME/DDE",
+"id": "r1552"
+},
+{
+"k": "r",
+"en": "Check BSD bus of other components",
+"id": "r1553"
+},
+{
+"k": "r",
+"en": "Replace IBS",
+"id": "r1554"
+},
+{
+"k": "r",
+"en": "Replace battery",
+"id": "r1555"
+},
+{
+"k": "r",
+"en": "Ask customer if charge from external source/jump start has been performed",
+"id": "r1556"
+},
+{
+"k": "r",
+"en": "Check voltage regulator",
+"id": "r1557"
+},
+{
+"k": "r",
+"en": "Determine whether diagnostic fault codes are logged in the PCU.",
+"id": "r1558"
+},
+{
+"k": "r",
+"en": "Determine whether internal control module faults have been logged in the DME/DDE.",
+"id": "r1559"
+},
+{
+"k": "r",
+"en": "Use battery tester to check battery condition",
+"id": "r1560"
+},
+{
+"k": "r",
+"en": "Check battery for damage (electrolyte loss, deformation, ?), replace as indicated",
+"id": "r1561"
+},
+{
+"k": "r",
+"en": "Check alternator, replace as indicated",
+"id": "r1562"
+},
+{
+"k": "r",
+"en": "Check power-supply voltage to DME/DDE,",
+"id": "r1563"
+},
+{
+"k": "r",
+"en": "Determine whether internal ECU errors are logged in the DME/DDE.",
+"id": "r1564"
+},
+{
+"k": "r",
+"en": "Check screws on battery terminals",
+"id": "r1565"
+},
+{
+"k": "r",
+"en": "Check DME/DDE power-supply voltage",
+"id": "r1566"
+},
+{
+"k": "r",
+"en": "Conduct (ABL) energy diagnosis test module",
+"id": "r1567"
+},
+{
+"k": "r",
+"en": "Ask customer if vehicle has remained parked for an extended period",
+"id": "r1568"
+},
+{
+"k": "r",
+"en": "Note in dealer's delivery acceptance record",
+"id": "r1569"
+},
+{
+"k": "r",
+"en": "Replace battery before delivery to customer and register battery change with service function",
+"id": "r1570"
+},
+{
+"k": "r",
+"en": "Conduct external standby current measurement",
+"id": "r1571"
+},
+{
+"k": "r",
+"en": "Check alternator and power manager",
+"id": "r1572"
+},
+{
+"k": "r",
+"en": "Check plug and wiring harness at alternator",
+"id": "r1573"
+},
+{
+"k": "r",
+"en": "Check plug and wiring harness at DME",
+"id": "r1574"
+},
+{
+"k": "r",
+"en": "Clear diagnostic fault codes from ECU fault memory,",
+"id": "r1575"
+},
+{
+"k": "r",
+"en": "if fault appears again replace the DME",
+"id": "r1576"
+},
+{
+"k": "r",
+"en": "Check LIN bus and plug connector between IBS and DME/DDE",
+"id": "r1577"
+},
+{
+"k": "r",
+"en": "Note faults at other devices on the bus",
+"id": "r1578"
+},
+{
+"k": "r",
+"en": "If the diagnostic fault code has been entered with a frequency > 3 or is present continuously then replace the IBS",
+"id": "r1579"
+},
+{
+"k": "r",
+"en": "L4: Check wake-up wire",
+"id": "r1580"
+},
+{
+"k": "r",
+"en": "L6: Check wake-up wire between IBS and junction box electronics",
+"id": "r1581"
+},
+{
+"k": "r",
+"en": "L4: Check wake-up wire, replace IBS",
+"id": "r1582"
+},
+{
+"k": "r",
+"en": "Check BSD bus between IBS and DME",
+"id": "r1583"
+},
+{
+"k": "r",
+"en": "Check wiring harness between DME and engine mount",
+"id": "r1584"
+},
+{
+"k": "r",
+"en": "Replace engine mount",
+"id": "r1585"
+},
+{
+"k": "r",
+"en": "Check auxiliary battery",
+"id": "r1586"
+},
+{
+"k": "r",
+"en": "Replace 'auxiliary battery charging unit'",
+"id": "r1587"
+},
+{
+"k": "r",
+"en": "Check wires and wiring shield between secondary battery and vehicle battery",
+"id": "r1588"
+},
+{
+"k": "r",
+"en": "Check plug and wiring harness at battery separator",
+"id": "r1589"
+},
+{
+"k": "r",
+"en": "Replace battery separator",
+"id": "r1590"
+},
+{
+"k": "r",
+"en": "Check charge status of auxiliary battery",
+"id": "r1591"
+},
+{
+"k": "r",
+"en": "Conduct tester job",
+"id": "r1592"
+},
+{
+"k": "r",
+"en": "Carry out system analysis.",
+"id": "r1593"
+},
+{
+"k": "r",
+"en": "Replace PDM (power supply module)",
+"id": "r1594"
+},
+{
+"k": "r",
+"en": "Reset transport mode",
+"id": "r1595"
+},
+{
+"k": "r",
+"en": "Measure PT CAN bus resistance (between CAN High and CAN Low -> 60 ohms with battery disconnected)",
+"id": "r1596"
+},
+{
+"k": "r",
+"en": "Check plugs and wiring harness for PT CAN",
+"id": "r1597"
+}
+]

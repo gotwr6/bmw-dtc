@@ -1,0 +1,37 @@
+baseline dev {'w': None, 'tau': 0.1, 'acc': 0.7419354838709677} 
+proposed dev {'w': 0.0, 'tau': 0.17, 'acc': 0.9708351745470615}
+baseline {"code_exact": {"n": 659, "accuracy": 0.9347496206373292, "top1": 0.9347496206373292, "recall3": 0.9893778452200304, "mrr": 0.9636823469903893, "false_abstain": 0.0}, "code_noisy": {"n": 659, "accuracy": 0.6949924127465857, "top1": 0.6949924127465857, "recall3": 0.7359635811836115, "mrr": 0.7187960715184396, "false_abstain": 0.26100151745068284}, "code_context": {"n": 659, "accuracy": 0.6783004552352049, "top1": 0.6783004552352049, "recall3": 0.7177541729893778, "mrr": 0.7053299449959882, "false_abstain": 0.13505311077389984}, "symptom": {"n": 226, "accuracy": 0.3141592920353982, "top1": 0.3230088495575221, "recall3": 0.4469026548672566, "mrr": 0.4198943503269209, "false_abstain": 0.2345132743362832}, "ood_code": {"n": 40, "abstain_rate": 1.0}, "ood_offtopic": {"n": 20, "abstain_rate": 0.35}, "ALL_IN_KB": {"n": 2203, "accuracy": 0.722650930549251, "top1": 0.7235587834770767, "recall3": 0.7766681797548797, "mrr": 0.7573589808096045, "false_abstain": 0.1425329096686337}, "ALL": {"n": 2263, "accuracy": 0.724259832081308, "top1": 0.7235587834770767, "recall3": 0.7766681797548797, "mrr": 0.7573589808096045, "false_abstain": 0.1425329096686337}, "symptom_macro_f1_system": 0.6059632433214379}
+proposed {"code_exact": {"n": 659, "accuracy": 1.0, "top1": 1.0, "recall3": 1.0, "mrr": 1.0, "false_abstain": 0.0}, "code_noisy": {"n": 659, "accuracy": 1.0, "top1": 1.0, "recall3": 1.0, "mrr": 1.0, "false_abstain": 0.0}, "code_context": {"n": 659, "accuracy": 1.0, "top1": 1.0, "recall3": 1.0, "mrr": 1.0, "false_abstain": 0.0}, "symptom": {"n": 226, "accuracy": 0.5398230088495575, "top1": 0.5619469026548672, "recall3": 0.668141592920354, "mrr": 0.6499895711679033, "false_abstain": 0.1415929203539823}, "ood_code": {"n": 40, "abstain_rate": 1.0}, "ood_offtopic": {"n": 20, "abstain_rate": 0.7}, "ALL_IN_KB": {"n": 2203, "accuracy": 0.952791647753064, "top1": 0.9550612800726282, "recall3": 0.9659555152065366, "mrr": 0.9640933468379238, "false_abstain": 0.014525646845211076}, "ALL": {"n": 2263, "accuracy": 0.9513919575784358, "top1": 0.9550612800726282, "recall3": 0.9659555152065366, "mrr": 0.9640933468379238, "false_abstain": 0.014525646845211076}, "symptom_macro_f1_system": 0.7477746744903607}
+{
+ "Proposed (visi komponentai)": {
+  "accuracy": 0.9513919575784358,
+  "symptom_top1": 0.5619469026548672,
+  "code_noisy_top1": 1.0,
+  "ood_abstain": 0.9
+ },
+ "be kodo išskyrimo": {
+  "accuracy": 0.4220061864781264,
+  "symptom_top1": 0.5619469026548672,
+  "code_noisy_top1": 0.7708649468892261,
+  "ood_abstain": 0.85
+ },
+ "BM25 vietoj simbolių n-gramų": {
+  "accuracy": 0.9425541316836058,
+  "symptom_top1": 0.48672566371681414,
+  "code_noisy_top1": 1.0,
+  "ood_abstain": 0.9833333333333333
+ },
+ "+ BM25 per RRF (w = 0,5)": {
+  "accuracy": 0.9500662836942112,
+  "symptom_top1": 0.5398230088495575,
+  "code_noisy_top1": 1.0,
+  "ood_abstain": 0.9666666666666667
+ },
+ "be atsisakymo (tau = 0)": {
+  "accuracy": 0.9474149359257623,
+  "symptom_top1": 0.5619469026548672,
+  "code_noisy_top1": 1.0,
+  "ood_abstain": 0.6666666666666666
+ }
+}
+nesėkmių: 110

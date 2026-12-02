@@ -1,0 +1,1040 @@
+[
+ {
+  "query": "variklis trukcioja ir dreba, mirksi check engine ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC",
+   "29CC",
+   "2EE0"
+  ],
+  "top": [
+   "P0302",
+   "P0306",
+   "P0301"
+  ],
+  "abstain": false,
+  "conf": 0.267
+ },
+ {
+  "query": "X3 F25 20d: nelygiai dirba ant laisvu, kratosi vairas, lempute mirksi",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC",
+   "29CC",
+   "2EE0"
+  ],
+  "top": [
+   "P0302",
+   "P0306",
+   "P0301"
+  ],
+  "abstain": false,
+  "conf": 0.203
+ },
+ {
+  "query": "turiu e46 318i, nelygiai dirba ant laisvų, kratosi vairas, lemputė mirksi",
+  "type": "symptom",
+  "target": [
+   "P0300",
+   "29CC",
+   "29CC",
+   "2EE0"
+  ],
+  "top": [
+   "P0302",
+   "P0306",
+   "P0301"
+  ],
+  "abstain": false,
+  "conf": 0.193
+ },
+ {
+  "query": "sveiki, 1 cilindras nedirba, trukcioja variklis",
+  "type": "symptom",
+  "target": [
+   "P0301",
+   "29CD",
+   "29CD",
+   "2EE4"
+  ],
+  "top": [
+   "P0203",
+   "P0201",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.322
+ },
+ {
+  "query": "X5 E70 3.0d: 1 cilindras nedirba, trūkčioja variklis. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0301",
+   "29CD",
+   "29CD",
+   "2EE4"
+  ],
+  "top": [
+   "P0203",
+   "P0201",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.275
+ },
+ {
+  "query": "Sveiki, 2 iclindras nedirba, trukcioja variklis, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE",
+   "2EE7",
+   "2EE8"
+  ],
+  "top": [
+   "P0203",
+   "P0202",
+   "29CE"
+  ],
+  "abstain": false,
+  "conf": 0.241
+ },
+ {
+  "query": "sveiki, 2 cilindras nedirba, trukcioja variklis",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE",
+   "2EE7",
+   "2EE8"
+  ],
+  "top": [
+   "P0203",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": false,
+  "conf": 0.322
+ },
+ {
+  "query": "antras cilindras praleidinėja, dreba ant liasvų",
+  "type": "symptom",
+  "target": [
+   "P0302",
+   "29CE",
+   "2EE7",
+   "2EE8"
+  ],
+  "top": [
+   "P0202",
+   "29CE",
+   "P0302"
+  ],
+  "abstain": false,
+  "conf": 0.24
+ },
+ {
+  "query": "3 cilindras nedirba, trukicoja variklis",
+  "type": "symptom",
+  "target": [
+   "P0303",
+   "29CF",
+   "2EEA",
+   "2EEB"
+  ],
+  "top": [
+   "P0203",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": false,
+  "conf": 0.373
+ },
+ {
+  "query": "Turiu X3 F25 20d, 3 ciilndras nedirba, trukcioja variklis ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0303",
+   "29CF",
+   "2EEA",
+   "2EEB"
+  ],
+  "top": [
+   "P0203",
+   "P0202",
+   "P0201"
+  ],
+  "abstain": false,
+  "conf": 0.243
+ },
+ {
+  "query": "4 cilindras nedirba, trukcioja variklis",
+  "type": "symptom",
+  "target": [
+   "P0304",
+   "29D0",
+   "2EED",
+   "2EEF"
+  ],
+  "top": [
+   "P0203",
+   "P0204",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.34
+ },
+ {
+  "query": "E46 318i: 4 cilindras nedirba, trukcioja variklis ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0304",
+   "29D0",
+   "2EED",
+   "2EEF"
+  ],
+  "top": [
+   "P0203",
+   "P0204",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.31
+ },
+ {
+  "query": "E46 318i: 5 cilindras nedirba, trūkčioja variklis ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0305",
+   "29D1",
+   "29D1",
+   "2EF1"
+  ],
+  "top": [
+   "P0203",
+   "P0205",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.31
+ },
+ {
+  "query": "5 cliindras nedirba, trūkčioja variklis. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0305",
+   "29D1",
+   "29D1",
+   "2EF1"
+  ],
+  "top": [
+   "P0203",
+   "P0205",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.223
+ },
+ {
+  "query": "sveiki, 6 cilindras nedirba, trūkčioja variklis. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0306",
+   "29D2",
+   "29D2",
+   "2EF4"
+  ],
+  "top": [
+   "P0203",
+   "P0206",
+   "P0202"
+  ],
+  "abstain": false,
+  "conf": 0.271
+ },
+ {
+  "query": "BMW E90 320i: 6 cilindras nedirba, trukcioja variklis ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0306",
+   "29D2",
+   "29D2",
+   "2EF4"
+  ],
+  "top": [
+   "P0203",
+   "P0206",
+   "29D2"
+  ],
+  "abstain": false,
+  "conf": 0.301
+ },
+ {
+  "query": "Mano F10 520d - detonacijos jutiklis, vraiklis silpnesnis",
+  "type": "symptom",
+  "target": [
+   "P0325"
+  ],
+  "top": [
+   "3040",
+   "3042",
+   "303F"
+  ],
+  "abstain": false,
+  "conf": 0.416
+ },
+ {
+  "query": "barska aklimas isibegejant ir maziau galios. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0325"
+  ],
+  "top": [
+   "P0171",
+   "318D",
+   "30FF"
+  ],
+  "abstain": false,
+  "conf": 0.177
+ },
+ {
+  "query": "Mano X5 E70 3.0d - barška kalimas sįibėgėjant ir mažiau galios. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0325"
+  ],
+  "top": [
+   "P0171",
+   "318D",
+   "30FF"
+  ],
+  "abstain": true,
+  "conf": 0.138
+ },
+ {
+  "query": "liessa misinys, svilpia kazkas po kapotu, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "P0171",
+   "P0174",
+   "P2096",
+   "2BC0"
+  ],
+  "top": [
+   "P0171",
+   "P0174",
+   "P0299"
+  ],
+  "abstain": true,
+  "conf": 0.152
+ },
+ {
+  "query": "mano f30 320d - juodai rūksta pro duslintuvą ir daug ryja ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097",
+   "2BC1"
+  ],
+  "top": [
+   "P0401",
+   "P0172",
+   "P0011"
+  ],
+  "abstain": true,
+  "conf": 0.108
+ },
+ {
+  "query": "bmw e90 320i: juodai rūksta pro duslintuvą ir daug ryja ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0172",
+   "P0175",
+   "P2097",
+   "2BC1"
+  ],
+  "top": [
+   "P0401",
+   "P0172",
+   "P0011"
+  ],
+  "abstain": true,
+  "conf": 0.106
+ },
+ {
+  "query": "Sveiki, debitometras rodo nesamones, trukcioja, ar aglima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103",
+   "2778"
+  ],
+  "top": [
+   "P0500",
+   "P0101",
+   "28B4"
+  ],
+  "abstain": false,
+  "conf": 0.211
+ },
+ {
+  "query": "BMW E90 320i: debitometras rodo nesąmones, trūkčioja. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0101",
+   "P0102",
+   "P0103",
+   "2778"
+  ],
+  "top": [
+   "P0500",
+   "29CC",
+   "29CE"
+  ],
+  "abstain": true,
+  "conf": 0.146
+ },
+ {
+  "query": "kolektoriaus slegio jutiklis",
+  "type": "symptom",
+  "target": [
+   "P0106",
+   "195002"
+  ],
+  "top": [
+   "281A",
+   "281B",
+   "280E"
+  ],
+  "abstain": false,
+  "conf": 0.655
+ },
+ {
+  "query": "f30 320d: kolekotriaus slegio jutiklis, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0106",
+   "195002"
+  ],
+  "top": [
+   "281A",
+   "281B",
+   "195002"
+  ],
+  "abstain": false,
+  "conf": 0.391
+ },
+ {
+  "query": "isiurbiamo oro temperaturos jutiklis",
+  "type": "symptom",
+  "target": [
+   "P0113",
+   "29D0"
+  ],
+  "top": [
+   "29D9",
+   "29D8",
+   "29D1"
+  ],
+  "abstain": false,
+  "conf": 0.784
+ },
+ {
+  "query": "įsiurbiamo oro temperatūros jutiklis. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0113",
+   "29D0"
+  ],
+  "top": [
+   "29D9",
+   "29D8",
+   "29D1"
+  ],
+  "abstain": false,
+  "conf": 0.627
+ },
+ {
+  "query": "oro temperatūros daviklis rodo minus keturiasdešimt. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0113",
+   "29D0"
+  ],
+  "top": [
+   "299B",
+   "299A",
+   "29E4"
+  ],
+  "abstain": false,
+  "conf": 0.291
+ },
+ {
+  "query": "oro temperaturos daviklis rodo imnus keturiasdesimt ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0113",
+   "29D0"
+  ],
+  "top": [
+   "299B",
+   "299A",
+   "29E4"
+  ],
+  "abstain": false,
+  "conf": 0.314
+ },
+ {
+  "query": "mano 335i 2008 m. - per didelis pripūtimas, meta į avarinį, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0234",
+   "2C56",
+   "2C83"
+  ],
+  "top": [
+   "2C57",
+   "245700",
+   "2C86"
+  ],
+  "abstain": false,
+  "conf": 0.248
+ },
+ {
+  "query": "Turiu E87 118d, per didelis priputimas, meta i avarini, kas cia galetu buti?",
+  "type": "symptom",
+  "target": [
+   "P0234",
+   "2C56",
+   "2C83"
+  ],
+  "top": [
+   "2C57",
+   "245700",
+   "120308"
+  ],
+  "abstain": false,
+  "conf": 0.261
+ },
+ {
+  "query": "turiu bmw e90 320i, vanosas isiurbimo puseje stringa. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82"
+  ],
+  "top": [
+   "2D55",
+   "3011",
+   "2D5A"
+  ],
+  "abstain": false,
+  "conf": 0.18
+ },
+ {
+  "query": "vanosas isiubrimo puseje stringa. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82"
+  ],
+  "top": [
+   "2710",
+   "2D55",
+   "2D5A"
+  ],
+  "abstain": true,
+  "conf": 0.155
+ },
+ {
+  "query": "sveiki, isiurbimo skirstymo velenas neatitinka padeties",
+  "type": "symptom",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82"
+  ],
+  "top": [
+   "3011",
+   "2D9F",
+   "P0011"
+  ],
+  "abstain": false,
+  "conf": 0.527
+ },
+ {
+  "query": "mano e60 530i - isiurbimo skirstymo velenas neatitinka padeties. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0010",
+   "P0011",
+   "P0012",
+   "2A82"
+  ],
+  "top": [
+   "3011",
+   "2D9F",
+   "300D"
+  ],
+  "abstain": false,
+  "conf": 0.474
+ },
+ {
+  "query": "ismetimo skirstymo velenas veluoja",
+  "type": "symptom",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87"
+  ],
+  "top": [
+   "300F",
+   "300E",
+   "3012"
+  ],
+  "abstain": false,
+  "conf": 0.524
+ },
+ {
+  "query": "išmetimo skirstymo vleenas vėluoja, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0013",
+   "P0014",
+   "P0015",
+   "2A87"
+  ],
+  "top": [
+   "300F",
+   "300E",
+   "3012"
+  ],
+  "abstain": false,
+  "conf": 0.398
+ },
+ {
+  "query": "Turiu X5 E70 3.0d, skirstymo veleno daviklis, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0340",
+   "2A9A",
+   "2AA1",
+   "2D9F"
+  ],
+  "top": [
+   "300F",
+   "300E",
+   "300D"
+  ],
+  "abstain": false,
+  "conf": 0.41
+ },
+ {
+  "query": "skirstymo veleno daviklis. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P0340",
+   "2A9A",
+   "2AA1",
+   "2D9F"
+  ],
+  "top": [
+   "300F",
+   "300E",
+   "300D"
+  ],
+  "abstain": false,
+  "conf": 0.439
+ },
+ {
+  "query": "mano f30 320d - smirdi sieros vandeniliu, katalizatoriaus efektvyumas ka daryti?",
+  "type": "symptom",
+  "target": [
+   "P0420",
+   "P0430",
+   "3106"
+  ],
+  "top": [
+   "P2097",
+   "P0420",
+   "2D22"
+  ],
+  "abstain": false,
+  "conf": 0.305
+ },
+ {
+  "query": "Turiu E46 318i, deguonies jutiklis pries katalizatoriu, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P0030",
+   "P0130",
+   "P0133",
+   "P0134"
+  ],
+  "top": [
+   "3106",
+   "2D24",
+   "2D25"
+  ],
+  "abstain": false,
+  "conf": 0.338
+ },
+ {
+  "query": "deguonies jutiklis prieš katalizatorių ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0030",
+   "P0130",
+   "P0133",
+   "P0134"
+  ],
+  "top": [
+   "3106",
+   "2D0B",
+   "2D0C"
+  ],
+  "abstain": false,
+  "conf": 0.384
+ },
+ {
+  "query": "Turiu X5 E70 3.0d, vazineju trumpus atstumus po miesta, uzsidege DPF lempute, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A"
+  ],
+  "top": [
+   "29D9",
+   "P0700",
+   "2D5A"
+  ],
+  "abstain": true,
+  "conf": 0.139
+ },
+ {
+  "query": "e87 118d: važinėju trumpus atstumus po miestą, užsidegė dpf lemputė. kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "P2002",
+   "P2463",
+   "480A",
+   "481A"
+  ],
+  "top": [
+   "29D9",
+   "P0700",
+   "P0306"
+  ],
+  "abstain": true,
+  "conf": 0.129
+ },
+ {
+  "query": "kietuju daleliu jutiklis, ar galima vaziuoti?",
+  "type": "symptom",
+  "target": [
+   "2BA100"
+  ],
+  "top": [
+   "P2463",
+   "2BA100",
+   "P2002"
+  ],
+  "abstain": false,
+  "conf": 0.321
+ },
+ {
+  "query": "Sveiki, temperatūra nepakyla iki normos, salone šalta, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0128",
+   "P0597",
+   "348A",
+   "3490"
+  ],
+  "top": [
+   "29CD",
+   "293B",
+   "29DD"
+  ],
+  "abstain": false,
+  "conf": 0.235
+ },
+ {
+  "query": "Truiu F30 320d, temperatūra nepakyla iki normos, salone šalta, ar galima važiuoti?",
+  "type": "symptom",
+  "target": [
+   "P0128",
+   "P0597",
+   "348A",
+   "3490"
+  ],
+  "top": [
+   "29CD",
+   "293B",
+   "29DD"
+  ],
+  "abstain": false,
+  "conf": 0.223
+ },
+ {
+  "query": "Mano E87 118d - akumuliatorius silpnas, vos užsuka ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0562",
+   "3887"
+  ],
+  "top": [
+   "387C",
+   "3844",
+   "P0562"
+  ],
+  "abstain": false,
+  "conf": 0.297
+ },
+ {
+  "query": "F20 116i: akumuliatoruis silpnas, vos užsuka",
+  "type": "symptom",
+  "target": [
+   "P0562",
+   "3887"
+  ],
+  "top": [
+   "387C",
+   "38B4",
+   "387D"
+  ],
+  "abstain": false,
+  "conf": 0.273
+ },
+ {
+  "query": "Sveiki, žema įtampa, dega daug lempučių, kas čia galėtų būti?",
+  "type": "symptom",
+  "target": [
+   "P0562",
+   "3887"
+  ],
+  "top": [
+   "U0100",
+   "P0562",
+   "3714"
+  ],
+  "abstain": false,
+  "conf": 0.217
+ },
+ {
+  "query": "E46 318i: per auksta itampa, kas cia agletu buti?",
+  "type": "symptom",
+  "target": [
+   "P0563",
+   "3886"
+  ],
+  "top": [
+   "3714",
+   "3886",
+   "293A"
+  ],
+  "abstain": false,
+  "conf": 0.261
+ },
+ {
+  "query": "mano e46 318i - generatorius krauna per daug, kas čia galėųt būti?",
+  "type": "symptom",
+  "target": [
+   "P0563",
+   "3886"
+  ],
+  "top": [
+   "385C",
+   "3858",
+   "3848"
+  ],
+  "abstain": false,
+  "conf": 0.317
+ },
+ {
+  "query": "generatorius krauna per daug, kas cia agletu buti?",
+  "type": "symptom",
+  "target": [
+   "P0563",
+   "3886"
+  ],
+  "top": [
+   "385C",
+   "3858",
+   "3850"
+  ],
+  "abstain": false,
+  "conf": 0.343
+ },
+ {
+  "query": "f30 320d: variklio kompiuterio vidinė lkaida ką daryti?",
+  "type": "symptom",
+  "target": [
+   "P0606"
+  ],
+  "top": [
+   "38D8",
+   "38D7",
+   "38D6"
+  ],
+  "abstain": false,
+  "conf": 0.191
+ },
+ {
+  "query": "Turiu F10 520d, variklio kompiuterio vidinė klaida",
+  "type": "symptom",
+  "target": [
+   "P0606"
+  ],
+  "top": [
+   "38D8",
+   "38D7",
+   "38D6"
+  ],
+  "abstain": false,
+  "conf": 0.191
+ },
+ {
+  "query": "Turiu E46 318i, dega visos lemputės, CAN ryšys su ECU dingo, ar galima važiuoti?",
+  "type": "symptom",
+  "target": [
+   "U0100"
+  ],
+  "top": [
+   "U0121",
+   "3BCF",
+   "U0100"
+  ],
+  "abstain": false,
+  "conf": 0.207
+ },
+ {
+  "query": "dega ivsos lemputės, CAN ryšys su ECU dingo",
+  "type": "symptom",
+  "target": [
+   "U0100"
+  ],
+  "top": [
+   "U0121",
+   "3BCF",
+   "U0100"
+  ],
+  "abstain": false,
+  "conf": 0.244
+ },
+ {
+  "query": "F10 520d: dega ABS, rysio klaida su stabdziu moduliu. Kiek kainuos?",
+  "type": "symptom",
+  "target": [
+   "U0121"
+  ],
+  "top": [
+   "3325",
+   "36D0",
+   "CDB1"
+  ],
+  "abstain": false,
+  "conf": 0.269
+ },
+ {
+  "query": "Turiu E87 118d, dega ABS, rysio klaida su stabdziu moduliu ka daryti?",
+  "type": "symptom",
+  "target": [
+   "U0121"
+  ],
+  "top": [
+   "3325",
+   "36D0",
+   "CDB1"
+  ],
+  "abstain": false,
+  "conf": 0.278
+ },
+ {
+  "query": "sveiki, rato greičio daviklis, dega abs",
+  "type": "symptom",
+  "target": [
+   "C0035",
+   "C0040"
+  ],
+  "top": [
+   "P0500",
+   "C0040",
+   "C0035"
+  ],
+  "abstain": false,
+  "conf": 0.358
+ },
+ {
+  "query": "X5 E70 3.0d: kaip pakeisti valytuvų gumas, kas čia galėtų būti?",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "375C",
+   "348A",
+   "293A"
+  ],
+  "abstain": false,
+  "conf": 0.221
+ },
+ {
+  "query": "Turiu X5 E70 3.0d, kaip pakeisti valytuvų gumas, kas čia glaėtų būti?",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "375C",
+   "348A",
+   "2D0B"
+  ],
+  "abstain": false,
+  "conf": 0.218
+ },
+ {
+  "query": "Mano X5 E70 3.0d - kaip nustatyti alikrodi prietaisu skydelyje, ar galima vaziuoti?",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "32CC",
+   "32CD",
+   "3399"
+  ],
+  "abstain": false,
+  "conf": 0.297
+ },
+ {
+  "query": "e60 530i: kaip nustatyti laikrodį prietaisų skydelyje. kiek kainuos?",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "32CD",
+   "32CC",
+   "3395"
+  ],
+  "abstain": false,
+  "conf": 0.277
+ },
+ {
+  "query": "Mano F10 520d - sedynių šildymas neveikia ką daryti?",
+  "type": "ood_offtopic",
+  "target": [],
+  "top": [
+   "P0134",
+   "2D0D",
+   "2D10"
+  ],
+  "abstain": false,
+  "conf": 0.189
+ }
+]
