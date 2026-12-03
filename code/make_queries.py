@@ -13,6 +13,7 @@ kad parametrų derinimas dev rinkinyje neprasiskverbtų į test rezultatus.
 """
 import json
 import random
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -293,7 +294,7 @@ def _wrap(text: str, rng: random.Random) -> str:
 
 def _noisy_code(code: str, rng: random.Random) -> str:
     variants = [code.lower(), f"kodas {code.lower()}", f"klaida {code}"]
-    if code[0] in "PCBU":
+    if re.fullmatch(r"[PCBU][0-3][0-9A-F]{3}", code):
         variants += [f"{code[0]} {code[1:]}", f"{code[0]}-{code[1:]}",
                      code[0] + code[1:].replace("0", "O", 1),
                      f"{code[:2]} {code[2:]}".lower()]
@@ -326,7 +327,7 @@ def _ood_codes(kb_codes: set[str], rng: random.Random, k: int) -> list[str]:
 def build(split: str, seed: int) -> list[dict]:
     rng = random.Random(seed)
     kb = json.loads((ROOT / "kb" / "dtc_kb.json").read_text(encoding="utf-8"))
-    kb_codes = {e["code"] for e in kb}
+    kb_codes = {c for e in kb for c in [e["code"], *e["aliases"]]}
     concept_codes: dict[str, list[str]] = {}
     for e in kb:
         concept_codes.setdefault(e["concept"], []).append(e["code"])
@@ -334,6 +335,8 @@ def build(split: str, seed: int) -> list[dict]:
     Q = []
 
     for e in kb:
+        if e["tier"] == "sae":
+            continue
         c = e["code"]
         Q.append(dict(type="code_exact", query=c, target=[c], system=e["system"]))
         Q.append(dict(type="code_noisy", query=_noisy_code(c, rng), target=[c],
@@ -345,6 +348,8 @@ def build(split: str, seed: int) -> list[dict]:
                       target=[c], system=e["system"]))
 
     for concept, codes in concept_codes.items():
+        if concept.rstrip("0123456789") not in PHRASES:
+            continue
         system = next(e["system"] for e in kb if e["concept"] == concept)
         if concept[-1].isdigit():
             base, n = concept[:-1], int(concept[-1])

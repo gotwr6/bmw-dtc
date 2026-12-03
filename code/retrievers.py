@@ -27,9 +27,19 @@ def load_kb() -> list[dict]:
     return json.loads((ROOT / "kb" / "dtc_kb.json").read_text(encoding="utf-8"))
 
 
-def doc_text(e: dict) -> str:
-    return " ".join([e["code"], *e["aliases"], e["title"], e["description"],
-                     *e["symptoms"], *e["causes"], e["system"]])
+LANGS = ("lt", "en", "ru")
+
+
+def doc_text(e: dict, lang: str) -> str:
+    t = e["i18n"][lang]
+    return " ".join([e["code"], *e["aliases"], t["title"], t["description"],
+                     *t["symptoms"], *t["causes"], e["system"] if lang == "lt" else ""])
+
+
+def text_ids(kb: list[dict]) -> list[int]:
+    """Laisvo teksto paieška vyksta tik po aprašytus įrašus; SAE lygio įrašai
+    turi tik pavadinimą ir randami tik pagal kodą."""
+    return [i for i, e in enumerate(kb) if e["tier"] != "sae"]
 
 
 @dataclass
@@ -48,16 +58,17 @@ class BaselineTfidf:
     def __init__(self, kb, tau=0.0):
         self.kb = kb
         self.tau = tau
+        self.ids = text_ids(kb)
         self.vec = TfidfVectorizer()
-        self.X = self.vec.fit_transform([doc_text(e) for e in kb])
+        self.X = self.vec.fit_transform([" ".join(doc_text(kb[i], l) for l in LANGS) for i in self.ids])
 
     def scores(self, query: str) -> np.ndarray:
         return linear_kernel(self.vec.transform([query]), self.X).ravel()
 
     def search(self, query: str) -> Result:
         s = self.scores(query)
-        order = list(np.argsort(-s, kind="stable"))
-        conf = float(s[order[0]])
+        order = [self.ids[j] for j in np.argsort(-s, kind="stable")]
+        conf = float(s.max())
         abstain = bool(conf < self.tau)
         return Result(order, conf, abstain, "low_confidence" if abstain else "text", [], [])
 
@@ -99,22 +110,27 @@ class HybridRetriever:
             for a in e["aliases"]:
                 self.code_index.setdefault(a, []).append(i)
         self.known = set(self.code_index)
-        texts = [doc_text(e) for e in kb]
-        self.bm25 = BM25([tokens(t) for t in texts])
+        self.ids = text_ids(kb)
+        texts = {l: [doc_text(kb[i], l) for i in self.ids] for l in LANGS}
+        self.bm25 = BM25([tokens(" ".join(t)) for t in zip(*texts.values())])
+        # Kiekviena kalba turi atskirą dokumentų matricą: užklausa lyginama su
+        # kiekvienos kalbos tekstu ir imamas didžiausias panašumas.
         self.char = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5),
                                     sublinear_tf=True, preprocessor=normalize)
-        self.C = self.char.fit_transform(texts)
+        self.char.fit([t for l in LANGS for t in texts[l]])
+        self.C = {l: self.char.transform(texts[l]) for l in LANGS}
 
     def _text_rank(self, query: str):
-        c = linear_kernel(self.char.transform([query]), self.C).ravel()
+        qv = self.char.transform([query])
+        c = np.max([linear_kernel(qv, self.C[l]).ravel() for l in LANGS], axis=0)
         rc = np.empty(len(c), int); rc[np.argsort(-c, kind="stable")] = np.arange(len(c))
         fused = (1 - self.w) / (self.k + rc)
         if self.w > 0:
             b = self.bm25.scores(tokens(query))
             rb = np.empty(len(b), int); rb[np.argsort(-b, kind="stable")] = np.arange(len(b))
             fused = fused + self.w / (self.k + rb)
-        order = list(np.argsort(-fused, kind="stable"))
-        return order, float(c[order[0]])
+        best = np.argsort(-fused, kind="stable")
+        return [self.ids[j] for j in best], float(c[best[0]])
 
     def search(self, query: str) -> Result:
         known, unknown = extract_codes(query, self.known) if self.use_codes else ([], [])
@@ -141,7 +157,9 @@ class HybridRetriever:
         žodžio indėlis yra jame esančių n-gramų sandaugų suma.
         """
         qv = self.char.transform([query])
-        prod = qv.multiply(self.C[i]).tocoo()
+        j = self.ids.index(i)
+        lang = max(LANGS, key=lambda l: linear_kernel(qv, self.C[l][j]).item())
+        prod = qv.multiply(self.C[lang][j]).tocoo()
         vocab = self.char.get_feature_names_out()
         contrib = {vocab[j]: v for j, v in zip(prod.col, prod.data)}
         words = {}

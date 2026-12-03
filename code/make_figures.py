@@ -37,7 +37,7 @@ def fig_architecture():
         (2.6, 1.4, "Kodų išskyrimas\nir normalizavimas\n(PO301 → P0301)"),
         (5.0, 2.3, "Tikslus atitikmuo\nžinių bazėje\n(+ BMW ⇄ SAE sinonimai)"),
         (5.0, 0.5, "Simbolių n-gramų\nTF-IDF paieška\n(3–5 ženklai)"),
-        (7.5, 1.4, "Atsisakymo patikra\n(τ) ir atsakymo\nsudarymas lietuviškai"),
+        (7.5, 1.4, "Atsisakymo patikra\n(τ) ir atsakymo\nsudarymas LT / EN / RU"),
     ]
     for x, y, t in boxes:
         ax.add_patch(FancyBboxPatch((x, y), 2.1, 0.95, boxstyle="round,pad=0.04,rounding_size=0.08",
@@ -49,21 +49,23 @@ def fig_architecture():
         ax.annotate("", b, a, arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.2))
     ax.text(6.05, 1.75, "kodas rastas", fontsize=7.5, color=INK2, ha="center")
     ax.text(6.05, 0.2, "kodo nėra", fontsize=7.5, color=INK2, ha="center")
-    ax.text(8.55, 1.05, "žinių bazė: 111 įrašų", fontsize=7.5, color=INK2, ha="center")
+    ax.text(8.55, 1.05, f"žinių bazė: {len(kb)} įrašų", fontsize=7.5, color=INK2, ha="center")
     fig.savefig(FIG / "fig1_architektura.png"); plt.close(fig)
 
 
 def fig_kb():
+    tiers = [("bmw", "Patikrinti įrašai", BLUE), ("n55", "BMW N55 testavimo planas", ORANGE),
+             ("sae", "Tik SAE pavadinimas", AQUA)]
     systems = sorted({e["system"] for e in kb}, key=lambda s: -sum(e["system"] == s for e in kb))
-    sae = [sum(e["system"] == s and e["standard"].startswith("SAE") for e in kb) for s in systems]
-    bmw = [sum(e["system"] == s and not e["standard"].startswith("SAE") for e in kb) for s in systems]
     fig, ax = plt.subplots(figsize=(8, 3.8))
     y = np.arange(len(systems))[::-1]
-    ax.barh(y, sae, color=BLUE, height=0.6, label="SAE J2012 (bendri)")
-    ax.barh(y, bmw, left=sae, color=ORANGE, height=0.6, label="BMW gamintojo (hex)",
-            edgecolor="white", linewidth=2)
-    for yi, a, b in zip(y, sae, bmw):
-        ax.text(a + b + 0.3, yi, str(a + b), va="center", color=INK, fontsize=9)
+    left = np.zeros(len(systems))
+    for tier, label, color in tiers:
+        n = np.array([sum(e["system"] == s and e["tier"] == tier for e in kb) for s in systems])
+        ax.barh(y, n, left=left, color=color, height=0.6, label=label, edgecolor="white", linewidth=2)
+        left += n
+    for yi, total in zip(y, left):
+        ax.text(total + 4, yi, str(int(total)), va="center", color=INK, fontsize=9)
     ax.set_yticks(y, systems); ax.set_xlabel("Įrašų skaičius"); ax.grid(axis="y", visible=False)
     ax.legend(frameon=False, loc="lower right")
     fig.savefig(FIG / "fig2_ziniu_baze.png"); plt.close(fig)

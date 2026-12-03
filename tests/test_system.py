@@ -1,4 +1,5 @@
 import random
+import re
 import sys
 from pathlib import Path
 
@@ -24,8 +25,9 @@ def test_sae_roundtrip_all_codes():
 
 def test_random_cars_read_back_exactly():
     rng = random.Random(0)
-    sae = [e["code"] for e in KB if e["code"][0] in "PCBU"]
-    e_hex = [e["code"] for e in KB if len(e["code"]) == 4 and e["code"][0] not in "PCBU"]
+    is_sae = re.compile(r"[PCBU][0-3][0-9A-F]{3}").fullmatch
+    sae = [e["code"] for e in KB if is_sae(e["code"])]
+    e_hex = [e["code"] for e in KB if len(e["code"]) == 4 and not is_sae(e["code"])]
     f_hex = [e["code"] for e in KB if len(e["code"]) == 6]
     for _ in range(500):
         series = rng.choice("EF")
@@ -56,3 +58,41 @@ def test_code_extraction_noise():
 def test_unknown_code_abstains():
     r = MODEL.search("meta P1234")
     assert r.abstain and "nėra" in compose(KB, r)
+
+
+def test_vin_check_digit_and_year():
+    from datetime import date
+    from vin import decode
+    d = decode("1M8GDM9AXKP042788", date(2026, 12, 2))
+    assert d["check_digit_ok"] and d["model_year"] == 2019 and not d["is_bmw_group"]
+    assert decode("wbaph5c55ba123456", date(2026, 12, 2))["manufacturer"] == "BMW AG"
+    for bad in ["WBA123", "WBAPH5C55BA12345O"]:
+        try:
+            decode(bad)
+        except ValueError:
+            continue
+        raise AssertionError(bad)
+
+
+def test_every_entry_has_three_languages():
+    for e in KB:
+        for lang in ("lt", "en", "ru"):
+            assert e["i18n"][lang]["title"], (e["code"], lang)
+            if e["tier"] != "sae":
+                t = e["i18n"][lang]
+                assert t["description"] or t["causes"] or t["actions"], (e["code"], lang)
+        assert e["i18n"]["lt"]["title"] == e["title"]
+
+
+def test_dme_specific_code_has_both_meanings():
+    r = MODEL.search("29CC")
+    engines = {KB[i]["engines"][0] for i in r.matched if KB[i]["code"] == "29CC"}
+    assert engines == {"N54 (MSD80)", "N55 (MEVD17.2)"}
+
+
+def test_answers_in_english_and_russian():
+    r = MODEL.search("P0171")
+    assert "Possible causes" in compose(KB, r, lang="en")
+    assert "Возможные причины" in compose(KB, r, lang="ru")
+    r = MODEL.search("двигатель троит, пропуски зажигания")
+    assert not r.abstain and KB[r.ranking[0]]["system"] == "Uždegimas ir kaitinimas"

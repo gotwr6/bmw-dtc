@@ -48,6 +48,8 @@ def add(code, standard, module, system, concept, title, description, symptoms,
 
 ORD = {1: "pirmame", 2: "antrame", 3: "trečiame", 4: "ketvirtame",
        5: "penktame", 6: "šeštame"}
+ORD_GEN = {1: "pirmojo", 2: "antrojo", 3: "trečiojo", 4: "ketvirtojo",
+           5: "penktojo", 6: "šeštojo"}
 
 # ---------------------------------------------------------------- Uždegimas
 add("P0300", SAE, "DME", "Uždegimas ir kaitinimas", "misfire_multi",
@@ -74,7 +76,7 @@ add("29CC", BMW_E, "DME", "Uždegimas ir kaitinimas", "misfire_multi",
      "oro nuotėkis", "purkštukai"],
     ["pirmiausia patikrinti kuro sistemos kodus (29DC, 29F2)",
      "sukeisti rites tarp cilindrų ir stebėti, ar gedimas keliauja"],
-    3, ["N52", "N54", "N55"], "BMW DME kodų sąrašas (revue-technique-auto.fr)",
+    3, ["N54 (MSD80)"], "BMW DME kodų sąrašas (revue-technique-auto.fr)",
     aliases=["P0300"], related=["29DC", "29F2"])
 
 for n, hexcode in zip(range(1, 7), ["29CD", "29CE", "29CF", "29D0", "29D1", "29D2"]):
@@ -101,7 +103,7 @@ for n, hexcode in zip(range(1, 7), ["29CD", "29CE", "29CF", "29D0", "29D1", "29D
          f"{n} cilindro purkštukas (N54 dažnai)"],
         [f"sukeisti {n} cilindro ritę su gretimu", "pakeisti žvakes",
          "N54 varikliui patikrinti purkštuką"],
-        3, ["N52", "N54", "N55"], "N54 kodų sąrašas (spoolstreet.com)",
+        3, ["N54 (MSD80)"], "N54 kodų sąrašas (spoolstreet.com)",
         aliases=[f"P030{n}"])
 
 add("29D9", BMW_E, "DME", "Uždegimas ir kaitinimas", "misfire_lowfuel",
@@ -111,7 +113,7 @@ add("29D9", BMW_E, "DME", "Uždegimas ir kaitinimas", "misfire_lowfuel",
     ["trūkčiojo, kai degė kuro rezervo lemputė", "variklio lemputė"],
     ["važiavimas su beveik tuščiu baku"],
     ["įpilti kuro", "ištrinti klaidą ir stebėti, ar kartojasi"],
-    1, ["N52", "N54", "N55"], "N54 kodų sąrašas (spoolstreet.com)")
+    1, ["N54 (MSD80)"], "N54 kodų sąrašas (spoolstreet.com)")
 
 add("P0325", SAE, "DME", "Uždegimas ir kaitinimas", "knock_sensor",
     "Detonacijos jutiklio 1 grandinė (1 cilindrų eilė)",
@@ -283,7 +285,7 @@ for n in range(2, 7):
 for e in KB:
     if e["concept"].startswith("injector_cyl"):
         n = int(e["concept"][-1])
-        e["description"] = (f"Valdymo blokas aptiko {ORD[n]} cilindro purkštuko "
+        e["description"] = (f"Valdymo blokas aptiko {ORD_GEN[n]} cilindro purkštuko "
                             f"elektros grandinės gedimą: nutrūkęs laidas, "
                             f"trumpasis jungimas arba sugedusi apvija.")
         e["symptoms"] = [f"{n} cilindras nedirba", "variklis dreba",
@@ -892,7 +894,7 @@ def main():
     assert len(codes) == len(set(codes)), "kodai kartojasi"
     for e in KB:
         assert e["description"] and e["symptoms"] and e["causes"] and e["actions"], e["code"]
-    out = ROOT / "kb" / "dtc_kb.json"
+    out = ROOT / "kb" / "base_kb.json"
     out.write_text(json.dumps(KB, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(KB)} įrašų -> {out}")
 

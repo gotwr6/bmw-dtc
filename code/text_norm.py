@@ -1,7 +1,7 @@
 """Lietuviško teksto normalizavimas ir DTC kodų išskyrimas iš laisvo teksto."""
 import re
 
-_DIACR = str.maketrans("ąčęėįšųūžĄČĘĖĮŠŲŪŽ", "aceeisuuzACEEISUUZ")
+_DIACR = str.maketrans("ąčęėįšųūžĄČĘĖĮŠŲŪŽёЁ", "aceeisuuzACEEISUUZеЕ")
 
 # Lietuvių kalbos galūnės be diakritikų, ilgiausios pirmos.
 _SUFFIXES = sorted("""
@@ -10,7 +10,7 @@ ius iui ais ias ios iam osi esi asi iu ia as is ys us os es ai ei ui au ti si
 a e i o u y
 """.split(), key=len, reverse=True)
 
-_WORD = re.compile(r"[a-z0-9]+")
+_WORD = re.compile(r"[a-z0-9а-я]+")
 
 
 def strip_diacritics(text: str) -> str:
@@ -47,9 +47,10 @@ _MODEL = re.compile(r"^\d{3}D$")
 def extract_codes(text: str, known: set[str]) -> tuple[list[str], list[str]]:
     """Grąžina (žinomi kodai, nežinomi kodai) eilės tvarka.
 
-    Grynai dešimtainis skaičius (pvz. metai 2008) ir BMW modelio žymėjimas
-    (pvz. 320d) laikomi kodu tik tada, kai jie yra žinių bazėje; kiti hex su
-    raidėmis ir SAE formatas laikomi kodais visada.
+    Grynai dešimtainis skaičius (pvz. metai 2008), BMW modelio žymėjimas
+    (pvz. 320d) ir vien raidžių hex (pvz. CDAB) laikomi kodu tik tada, kai jie
+    yra žinių bazėje; kiti hex su skaitmenimis ir raidėmis bei SAE formatas
+    laikomi kodais visada.
     """
     up = text.upper()
     found_known, found_unknown = [], []
@@ -65,7 +66,9 @@ def extract_codes(text: str, known: set[str]) -> tuple[list[str], list[str]]:
     sae_free = _SAE.sub(" ", up)
     for m in _HEX.finditer(sae_free):
         code = m.group(1)
-        if not any(c.isdigit() for c in code):
+        # Vien raidžių hex (pvz. CDAB) yra kodas tik tada, kai jis yra bazėje,
+        # kitaip žodžiai kaip „FACE“ būtų laikomi nežinomais kodais.
+        if not any(c.isdigit() for c in code) and code not in known:
             continue
         if (code.isdigit() or _MODEL.match(code)) and code not in known:
             continue

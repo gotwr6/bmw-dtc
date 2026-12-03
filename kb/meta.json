@@ -1,0 +1,114 @@
+{
+ "systems": {
+  "Uždegimas ir kaitinimas": [
+   "Ignition and glow plugs",
+   "Зажигание и накаливание"
+  ],
+  "Kuro sistema ir mišinys": [
+   "Fuel system and mixture",
+   "Топливная система и смесь"
+  ],
+  "Oro tiekimas ir pripūtimas": [
+   "Air intake and boost",
+   "Впуск и наддув"
+  ],
+  "Skirstymo velenai ir VANOS": [
+   "Camshafts and VANOS",
+   "Распредвалы и VANOS"
+  ],
+  "Išmetimas ir emisijos": [
+   "Exhaust and emissions",
+   "Выпуск и экология"
+  ],
+  "Aušinimas": [
+   "Cooling",
+   "Охлаждение"
+  ],
+  "Elektra, valdymo blokai ir ryšys": [
+   "Electrics, control units and communication",
+   "Электрика, блоки управления и связь"
+  ],
+  "Transmisija ir važiuoklė": [
+   "Transmission and chassis",
+   "Трансмиссия и шасси"
+  ]
+ },
+ "standards": {
+  "SAE J2012 (bendras OBD-II kodas)": [
+   "SAE J2012 (generic OBD-II code)",
+   "SAE J2012 (общий код OBD-II)"
+  ],
+  "BMW gamintojo kodas (E serija, 4 ženklų hex)": [
+   "BMW manufacturer code (E series, 4-digit hex)",
+   "Код BMW (серия E, 4 знака hex)"
+  ],
+  "BMW gamintojo kodas (F/G serija, 6 ženklų hex)": [
+   "BMW manufacturer code (F/G series, 6-digit hex)",
+   "Код BMW (серия F/G, 6 знаков hex)"
+  ],
+  "BMW gamintojo kodas (4 ženklų hex)": [
+   "BMW manufacturer code (4-digit hex)",
+   "Код BMW (4 знака hex)"
+  ]
+ },
+ "engines": {
+  "visi benzininiai": [
+   "all petrol",
+   "все бензиновые"
+  ],
+  "visi": [
+   "all",
+   "все"
+  ],
+  "E serijos benzininiai": [
+   "E-series petrol",
+   "бензиновые серии E"
+  ],
+  "F serija (pvz. F10, F25, F30)": [
+   "F series (e.g. F10, F25, F30)",
+   "серия F (напр. F10, F25, F30)"
+  ],
+  "V8 ir V12 benzininiai (N62, N63)": [
+   "V8 and V12 petrol (N62, N63)",
+   "бензиновые V8 и V12 (N62, N63)"
+  ],
+  "6 cilindrų su dviem katalizatoriais, V8": [
+   "6-cylinder with two catalysts, V8",
+   "6-цилиндровые с двумя катализаторами, V8"
+  ],
+  "senesni benzininiai": [
+   "older petrol",
+   "старые бензиновые"
+  ],
+  "visi su automatine dėže": [
+   "all with automatic transmission",
+   "все с АКПП"
+  ]
+ },
+ "sources": {
+  "N54 kodų sąrašas (spoolstreet.com)": [
+   "N54 code list (spoolstreet.com)",
+   "список кодов N54 (spoolstreet.com)"
+  ],
+  "BMW DME kodų sąrašas (revue-technique-auto.fr)": [
+   "BMW DME code list (revue-technique-auto.fr)",
+   "список кодов BMW DME (revue-technique-auto.fr)"
+  ],
+  "NHTSA PE08032 / BMW SI dėl HPFP": [
+   "NHTSA PE08032 / BMW SI on the HPFP",
+   "NHTSA PE08032 / BMW SI по ТНВД"
+  ],
+  "bendruomenės šaltinis (bmwtuning.co), ne BMW SI": [
+   "community source (bmwtuning.co), not a BMW SI",
+   "источник сообщества (bmwtuning.co), не BMW SI"
+  ],
+  "SAE J2012-DA; e90post.com (MSV80 atitikmuo)": [
+   "SAE J2012-DA; e90post.com (MSV80 equivalent)",
+   "SAE J2012-DA; e90post.com (аналог MSV80)"
+  ],
+  "BMW MEVD17.2 testavimo planas": [
+   "BMW MEVD17.2 test plan",
+   "план проверки BMW MEVD17.2"
+  ]
+ }
+}

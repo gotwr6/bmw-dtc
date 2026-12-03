@@ -1,0 +1,3734 @@
+[
+{
+"code": "P0001",
+"en": "Fuel Volume Regulator A Control Circuit/Open"
+},
+{
+"code": "P0002",
+"en": "Fuel Volume Regulator A Control Circuit Performance"
+},
+{
+"code": "P0003",
+"en": "Fuel Volume Regulator A Control Circuit Low"
+},
+{
+"code": "P0004",
+"en": "Fuel Volume Regulator A Control Circuit High"
+},
+{
+"code": "P0005",
+"en": "Fuel Shutoff Valve A Control Circuit/Open"
+},
+{
+"code": "P0006",
+"en": "Fuel Shutoff Valve A Control Circuit Low"
+},
+{
+"code": "P0007",
+"en": "Fuel Shutoff Valve A Control Circuit High"
+},
+{
+"code": "P0008",
+"en": "Engine Position System Performance Bank 1"
+},
+{
+"code": "P0009",
+"en": "Engine Position System Performance Bank 2"
+},
+{
+"code": "P0011",
+"en": "A Camshaft Position - Timing Over-Advanced or System Performance Bank 1"
+},
+{
+"code": "P0012",
+"en": "A Camshaft Position - Timing Over-Retarded Bank 1"
+},
+{
+"code": "P0013",
+"en": "B Camshaft Position Actuator A Control Circuit/Open Bank 1"
+},
+{
+"code": "P0014",
+"en": "B Camshaft Position - Timing Over-Advanced or System Performance Bank 1"
+},
+{
+"code": "P0015",
+"en": "B Camshaft Position - Timing Over-Retarded Bank 1"
+},
+{
+"code": "P0016",
+"en": "Crankshaft Position - Camshaft Position Correlation Bank 1 Sensor A"
+},
+{
+"code": "P0017",
+"en": "Crankshaft Position - Camshaft Position Correlation Bank 1 Sensor B"
+},
+{
+"code": "P0018",
+"en": "Crankshaft Position - Camshaft Position Correlation Bank 2 Sensor A"
+},
+{
+"code": "P0019",
+"en": "Crankshaft Position - Camshaft Position Correlation Bank 2 Sensor B"
+},
+{
+"code": "P0020",
+"en": "A Camshaft Position Actuator A Control Circuit/Open Bank 2"
+},
+{
+"code": "P0021",
+"en": "A Camshaft Position - Timing Over-Advanced or System Performance Bank 2"
+},
+{
+"code": "P0022",
+"en": "A Camshaft Position - Timing Over-Retarded Bank 2"
+},
+{
+"code": "P0023",
+"en": "B Camshaft Position Actuator A Control Circuit/Open Bank 2"
+},
+{
+"code": "P0024",
+"en": "B Camshaft Position - Timing Over-Advanced or System Performance Bank 2"
+},
+{
+"code": "P0025",
+"en": "B Camshaft Position - Timing Over-Retarded Bank 2"
+},
+{
+"code": "P0026",
+"en": "Intake Valve Control Solenoid Circuit Range/Performance Bank 1"
+},
+{
+"code": "P0027",
+"en": "Exhaust Valve Control Solenoid Circuit Range/Performance Bank 1"
+},
+{
+"code": "P0028",
+"en": "Intake Valve Control Solenoid Circuit Range/Performance Bank 2"
+},
+{
+"code": "P0029",
+"en": "Exhaust Valve Control Solenoid Circuit Range/Performance Bank 2"
+},
+{
+"code": "P0030",
+"en": "HO2S Heater Control Circuit Bank 1 Sensor 1"
+},
+{
+"code": "P0031",
+"en": "HO2S Heater Control Circuit Low Bank 1 Sensor 1"
+},
+{
+"code": "P0032",
+"en": "HO2S Heater Control Circuit High Bank 1 Sensor 1"
+},
+{
+"code": "P0033",
+"en": "Turbocharger/Supercharger Bypass Valve A Control Circuit"
+},
+{
+"code": "P0034",
+"en": "Turbocharger/Supercharger Bypass Valve A Control Circuit Low"
+},
+{
+"code": "P0035",
+"en": "Turbocharger/Supercharger Bypass Valve A Control Circuit High"
+},
+{
+"code": "P0036",
+"en": "HO2S Heater Control Circuit Bank 1 Sensor 2"
+},
+{
+"code": "P0037",
+"en": "HO2S Heater Control Circuit Low Bank 1 Sensor 2"
+},
+{
+"code": "P0038",
+"en": "HO2S Heater Control Circuit High Bank 1 Sensor 2"
+},
+{
+"code": "P0039",
+"en": "Turbocharger/Supercharger Bypass Valve A Control Circuit Range/Performance"
+},
+{
+"code": "P0040",
+"en": "O2 Sensor Signals Swapped Bank 1 Sensor 1/Bank 2 Sensor 1"
+},
+{
+"code": "P0041",
+"en": "O2 Sensor Signals Swapped Bank 1 Sensor 2/Bank 2 Sensor 2"
+},
+{
+"code": "P0042",
+"en": "HO2S Heater Control Circuit Bank 1 Sensor 3"
+},
+{
+"code": "P0043",
+"en": "HO2S Heater Control Circuit Low Bank 1 Sensor 3"
+},
+{
+"code": "P0044",
+"en": "HO2S Heater Control Circuit High Bank 1 Sensor 3"
+},
+{
+"code": "P0045",
+"en": "Turbocharger/Supercharger Boost Control A Circuit/Open"
+},
+{
+"code": "P0046",
+"en": "Turbocharger/Supercharger Boost Control A Circuit Range/Performance"
+},
+{
+"code": "P0047",
+"en": "Turbocharger/Supercharger Boost Control A Circuit Low"
+},
+{
+"code": "P0048",
+"en": "Turbocharger/Supercharger Boost Control A Circuit High"
+},
+{
+"code": "P0049",
+"en": "Turbocharger/Supercharger A Turbine Overspeed"
+},
+{
+"code": "P0050",
+"en": "HO2S Heater Control Circuit Bank 2 Sensor 1"
+},
+{
+"code": "P0051",
+"en": "HO2S Heater Control Circuit Low Bank 2 Sensor 1"
+},
+{
+"code": "P0052",
+"en": "HO2S Heater Control Circuit High Bank 2 Sensor 1"
+},
+{
+"code": "P0053",
+"en": "HO2S Heater Resistance Bank 1 Sensor 1"
+},
+{
+"code": "P0054",
+"en": "HO2S Heater Resistance Bank 1 Sensor 2"
+},
+{
+"code": "P0055",
+"en": "HO2S Heater Resistance Bank 1 Sensor 3"
+},
+{
+"code": "P0056",
+"en": "HO2S Heater Control Circuit Bank 2 Sensor 2"
+},
+{
+"code": "P0057",
+"en": "HO2S Heater Control Circuit Low Bank 2 Sensor 2"
+},
+{
+"code": "P0058",
+"en": "HO2S Heater Control Circuit High Bank 2 Sensor 2"
+},
+{
+"code": "P0059",
+"en": "HO2S Heater Resistance Bank 2 Sensor 1"
+},
+{
+"code": "P0060",
+"en": "HO2S Heater Resistance Bank 2 Sensor 2"
+},
+{
+"code": "P0061",
+"en": "HO2S Heater Resistance Bank 2 Sensor 3"
+},
+{
+"code": "P0062",
+"en": "HO2S Heater Control Circuit Bank 2 Sensor 3"
+},
+{
+"code": "P0063",
+"en": "HO2S Heater Control Circuit Low Bank 2 Sensor 3"
+},
+{
+"code": "P0064",
+"en": "HO2S Heater Control Circuit High Bank 2 Sensor 3"
+},
+{
+"code": "P0065",
+"en": "Air Assisted Injector Control Range/Performance"
+},
+{
+"code": "P0066",
+"en": "Air Assisted Injector Control Circuit Low"
+},
+{
+"code": "P0067",
+"en": "Air Assisted Injector Control Circuit High"
+},
+{
+"code": "P0068",
+"en": "MAP/MAF - Throttle Position Correlation"
+},
+{
+"code": "P0069",
+"en": "Manifold Absolute Pressure - Barometric Pressure Correlation"
+},
+{
+"code": "P0070",
+"en": "Ambient Air Temperature Sensor Circuit A"
+},
+{
+"code": "P0071",
+"en": "Ambient Air Temperature Sensor Circuit A Range/Performance"
+},
+{
+"code": "P0072",
+"en": "Ambient Air Temperature Sensor Circuit A Low"
+},
+{
+"code": "P0073",
+"en": "Ambient Air Temperature Sensor Circuit A High"
+},
+{
+"code": "P0074",
+"en": "Ambient Air Temperature Sensor Circuit A Intermittent/Erratic"
+},
+{
+"code": "P0075",
+"en": "Intake Valve Control Solenoid Circuit Bank 1"
+},
+{
+"code": "P0076",
+"en": "Intake Valve Control Solenoid Circuit Low Bank 1"
+},
+{
+"code": "P0077",
+"en": "Intake Valve Control Solenoid Circuit High Bank 1"
+},
+{
+"code": "P0078",
+"en": "Exhaust Valve Control Solenoid Circuit Bank 1"
+},
+{
+"code": "P0079",
+"en": "Exhaust Valve Control Solenoid Circuit Low Bank 1"
+},
+{
+"code": "P0080",
+"en": "Exhaust Valve Control Solenoid Circuit High Bank 1"
+},
+{
+"code": "P0081",
+"en": "Intake Valve Control Solenoid Circuit Bank 2"
+},
+{
+"code": "P0082",
+"en": "Intake Valve Control Solenoid Circuit Low Bank 2"
+},
+{
+"code": "P0083",
+"en": "Intake Valve Control Solenoid Circuit High Bank 2"
+},
+{
+"code": "P0084",
+"en": "Exhaust Valve Control Solenoid Circuit Bank 2"
+},
+{
+"code": "P0085",
+"en": "Exhaust Valve Control Solenoid Circuit Low Bank 2"
+},
+{
+"code": "P0086",
+"en": "Exhaust Valve Control Solenoid Circuit High Bank 2"
+},
+{
+"code": "P0087",
+"en": "Fuel Rail/System Pressure - Too Low Bank 1"
+},
+{
+"code": "P0088",
+"en": "Fuel Rail/System Pressure - Too High Bank 1"
+},
+{
+"code": "P0089",
+"en": "Fuel Pressure Regulator A Performance"
+},
+{
+"code": "P0090",
+"en": "Fuel Pressure Regulator A Control Circuit/Open"
+},
+{
+"code": "P0091",
+"en": "Fuel Pressure Regulator A Control Circuit Low"
+},
+{
+"code": "P0092",
+"en": "Fuel Pressure Regulator A Control Circuit High"
+},
+{
+"code": "P0093",
+"en": "Fuel System Leak Detected - Large Leak"
+},
+{
+"code": "P0094",
+"en": "Fuel System Leak Detected - Small Leak"
+},
+{
+"code": "P0095",
+"en": "Intake Air Temperature Sensor 2 Circuit Bank 1"
+},
+{
+"code": "P0096",
+"en": "Intake Air Temperature Sensor 2 Circuit Range/Performance Bank 1"
+},
+{
+"code": "P0097",
+"en": "Intake Air Temperature Sensor 2 Circuit Low Bank 1"
+},
+{
+"code": "P0098",
+"en": "Intake Air Temperature Sensor 2 Circuit High Bank 1"
+},
+{
+"code": "P0099",
+"en": "Intake Air Temperature Sensor 2 Circuit Intermittent/Erratic Bank 1"
+},
+{
+"code": "P0100",
+"en": "Mass or Volume Air Flow Sensor A Circuit"
+},
+{
+"code": "P0121",
+"en": "Throttle/Pedal Position Sensor/Switch A Circuit Range/Performance"
+},
+{
+"code": "P0122",
+"en": "Throttle/Pedal Position Sensor/Switch A Circuit Low"
+},
+{
+"code": "P0123",
+"en": "Throttle/Pedal Position Sensor/Switch A Circuit High"
+},
+{
+"code": "P0124",
+"en": "Throttle/Pedal Position Sensor/Switch A Circuit Intermittent"
+},
+{
+"code": "P0125",
+"en": "Insufficient Coolant Temperature for Closed Loop Fuel Control"
+},
+{
+"code": "P0126",
+"en": "Insufficient Coolant Temperature for Stable Operation"
+},
+{
+"code": "P0127",
+"en": "Intake Air Temperature Too High"
+},
+{
+"code": "P0128",
+"en": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)"
+},
+{
+"code": "P0129",
+"en": "Barometric Pressure Too Low"
+},
+{
+"code": "P0130",
+"en": "O2 Sensor Circuit Bank 1 Sensor 1"
+},
+{
+"code": "P0131",
+"en": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 1"
+},
+{
+"code": "P0132",
+"en": "O2 Sensor Circuit High Voltage Bank 1 Sensor 1"
+},
+{
+"code": "P0134",
+"en": "O2 Sensor Circuit No Activity Detected Bank 1 Sensor 1"
+},
+{
+"code": "P0136",
+"en": "O2 Sensor Circuit Bank 1 Sensor 2"
+},
+{
+"code": "P0137",
+"en": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 2"
+},
+{
+"code": "P0138",
+"en": "O2 Sensor Circuit High Voltage Bank 1 Sensor 2"
+},
+{
+"code": "P0139",
+"en": "O2 Sensor Circuit Slow Response Bank 1 Sensor 2"
+},
+{
+"code": "P0140",
+"en": "O2 Sensor Circuit No Activity Detected Bank 1 Sensor 2"
+},
+{
+"code": "P0141",
+"en": "O2 Sensor Heater Circuit Bank 1 Sensor 2"
+},
+{
+"code": "P0142",
+"en": "O2 Sensor Circuit Bank 1 Sensor 3"
+},
+{
+"code": "P0143",
+"en": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 3"
+},
+{
+"code": "P0144",
+"en": "O2 Sensor Circuit High Voltage Bank 1 Sensor 3"
+},
+{
+"code": "P0145",
+"en": "O2 Sensor Circuit Slow Response Bank 1 Sensor 3"
+},
+{
+"code": "P0146",
+"en": "O2 Sensor Circuit No Activity Detected Bank 1 Sensor 3"
+},
+{
+"code": "P0147",
+"en": "O2 Sensor Heater Circuit Bank 1 Sensor 3"
+},
+{
+"code": "P0148",
+"en": "Fuel Delivery Error"
+},
+{
+"code": "P0149",
+"en": "Fuel Timing Error"
+},
+{
+"code": "P0150",
+"en": "O2 Sensor Circuit Bank 2 Sensor 1"
+},
+{
+"code": "P0151",
+"en": "O2 Sensor Circuit Low Voltage Bank 2 Sensor 1"
+},
+{
+"code": "P0152",
+"en": "O2 Sensor Circuit High Voltage Bank 2 Sensor 1"
+},
+{
+"code": "P0153",
+"en": "O2 Sensor Circuit Slow Response Bank 2 Sensor 1"
+},
+{
+"code": "P0154",
+"en": "O2 Sensor Circuit No Activity Detected Bank 2 Sensor 1"
+},
+{
+"code": "P0155",
+"en": "O2 Sensor Heater Circuit Bank 2 Sensor 1"
+},
+{
+"code": "P0156",
+"en": "O2 Sensor Circuit Bank 2 Sensor 2"
+},
+{
+"code": "P0157",
+"en": "O2 Sensor Circuit Low Voltage Bank 2 Sensor 2"
+},
+{
+"code": "P0158",
+"en": "O2 Sensor Circuit High Voltage Bank 2 Sensor 2"
+},
+{
+"code": "P0159",
+"en": "O2 Sensor Circuit Slow Response Bank 2 Sensor 2"
+},
+{
+"code": "P0160",
+"en": "O2 Sensor Circuit No Activity Detected Bank 2 Sensor 2"
+},
+{
+"code": "P0161",
+"en": "O2 Sensor Heater Circuit Bank 2 Sensor 2"
+},
+{
+"code": "P0162",
+"en": "O2 Sensor Circuit Bank 2 Sensor 3"
+},
+{
+"code": "P0163",
+"en": "O2 Sensor Circuit Low Voltage Bank 2 Sensor 3"
+},
+{
+"code": "P0164",
+"en": "O2 Sensor Circuit High Voltage Bank 2 Sensor 3"
+},
+{
+"code": "P0165",
+"en": "O2 Sensor Circuit Slow Response Bank 2 Sensor 3"
+},
+{
+"code": "P0166",
+"en": "O2 Sensor Circuit No Activity Detected Bank 2 Sensor 3"
+},
+{
+"code": "P0167",
+"en": "O2 Sensor Heater Circuit Bank 2 Sensor 3"
+},
+{
+"code": "P0168",
+"en": "Fuel Temperature Too High"
+},
+{
+"code": "P0169",
+"en": "Incorrect Fuel Composition"
+},
+{
+"code": "P0170",
+"en": "Fuel Trim Bank 1"
+},
+{
+"code": "P0171",
+"en": "System Too Lean Bank 1"
+},
+{
+"code": "P0172",
+"en": "System Too Rich Bank 1"
+},
+{
+"code": "P0173",
+"en": "Fuel Trim Bank 2"
+},
+{
+"code": "P0176",
+"en": "Fuel Composition Sensor Circuit"
+},
+{
+"code": "P0177",
+"en": "Fuel Composition Sensor Circuit Range/Performance"
+},
+{
+"code": "P0178",
+"en": "Fuel Composition Sensor Circuit Low"
+},
+{
+"code": "P0179",
+"en": "Fuel Composition Sensor Circuit High"
+},
+{
+"code": "P0180",
+"en": "Fuel Temperature Sensor A Circuit"
+},
+{
+"code": "P0181",
+"en": "Fuel Temperature Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0182",
+"en": "Fuel Temperature Sensor A Circuit Low"
+},
+{
+"code": "P0183",
+"en": "Fuel Temperature Sensor A Circuit High"
+},
+{
+"code": "P0184",
+"en": "Fuel Temperature Sensor A Circuit Intermittent"
+},
+{
+"code": "P0185",
+"en": "Fuel Temperature Sensor B Circuit"
+},
+{
+"code": "P0186",
+"en": "Fuel Temperature Sensor B Circuit Range/Performance"
+},
+{
+"code": "P0187",
+"en": "Fuel Temperature Sensor B Circuit Low"
+},
+{
+"code": "P0188",
+"en": "Fuel Temperature Sensor B Circuit High"
+},
+{
+"code": "P0189",
+"en": "Fuel Temperature Sensor B Circuit Intermittent"
+},
+{
+"code": "P0190",
+"en": "Fuel Rail Pressure Sensor Circuit Bank 1"
+},
+{
+"code": "P0191",
+"en": "Fuel Rail Pressure Sensor Circuit Range/Performance Bank 1"
+},
+{
+"code": "P0192",
+"en": "Fuel Rail Pressure Sensor Circuit Low Bank 1"
+},
+{
+"code": "P0193",
+"en": "Fuel Rail Pressure Sensor Circuit High Bank 1"
+},
+{
+"code": "P0194",
+"en": "Fuel Rail Pressure Sensor Circuit Intermittent/Erratic Bank 1"
+},
+{
+"code": "P0195",
+"en": "Engine Oil Temperature Sensor A Circuit"
+},
+{
+"code": "P0196",
+"en": "Engine Oil Temperature Sensor A Range/Performance"
+},
+{
+"code": "P0197",
+"en": "Engine Oil Temperature Sensor A Circuit Low"
+},
+{
+"code": "P0198",
+"en": "Engine Oil Temperature Sensor A Circuit High"
+},
+{
+"code": "P0199",
+"en": "Engine Oil Temperature Sensor A Circuit Intermittent/Erratic"
+},
+{
+"code": "P0200",
+"en": "Injector Circuit/Open"
+},
+{
+"code": "P0201",
+"en": "Cylinder 1 Injector A Circuit"
+},
+{
+"code": "P0202",
+"en": "Cylinder 2 Injector A Circuit"
+},
+{
+"code": "P0203",
+"en": "Cylinder 3 Injector A Circuit"
+},
+{
+"code": "P0204",
+"en": "Cylinder 4 Injector A Circuit"
+},
+{
+"code": "P0205",
+"en": "Cylinder 5 Injector A Circuit"
+},
+{
+"code": "P0206",
+"en": "Cylinder 6 Injector A Circuit"
+},
+{
+"code": "P0213",
+"en": "Cold Start Injector 1"
+},
+{
+"code": "P0214",
+"en": "Cold Start Injector 2"
+},
+{
+"code": "P0215",
+"en": "Engine Shutoff Solenoid"
+},
+{
+"code": "P0216",
+"en": "Injector/Injection Timing Control Circuit"
+},
+{
+"code": "P0217",
+"en": "Engine Coolant Over Temperature Condition"
+},
+{
+"code": "P0218",
+"en": "Transmission Fluid Temperature Sensor A Over Temperature Condition"
+},
+{
+"code": "P0219",
+"en": "Engine Overspeed Condition"
+},
+{
+"code": "P0220",
+"en": "Throttle/Pedal Position Sensor/Switch B Circuit"
+},
+{
+"code": "P0221",
+"en": "Throttle/Pedal Position Sensor/Switch B Circuit Range/Performance"
+},
+{
+"code": "P0222",
+"en": "Throttle/Pedal Position Sensor/Switch B Circuit Low"
+},
+{
+"code": "P0223",
+"en": "Throttle/Pedal Position Sensor/Switch B Circuit High"
+},
+{
+"code": "P0224",
+"en": "Throttle/Pedal Position Sensor/Switch B Circuit Intermittent"
+},
+{
+"code": "P0225",
+"en": "Throttle/Pedal Position Sensor/Switch C Circuit"
+},
+{
+"code": "P0226",
+"en": "Throttle/Pedal Position Sensor/Switch C Circuit Range/Performance"
+},
+{
+"code": "P0227",
+"en": "Throttle/Pedal Position Sensor/Switch C Circuit Low"
+},
+{
+"code": "P0228",
+"en": "Throttle/Pedal Position Sensor/Switch C Circuit High"
+},
+{
+"code": "P0229",
+"en": "Throttle/Pedal Position Sensor/Switch C Circuit Intermittent"
+},
+{
+"code": "P0230",
+"en": "Fuel Pump Primary Circuit"
+},
+{
+"code": "P0231",
+"en": "Fuel Pump Secondary Circuit Low"
+},
+{
+"code": "P0232",
+"en": "Fuel Pump Secondary Circuit High"
+},
+{
+"code": "P0233",
+"en": "Fuel Pump Secondary Circuit Intermittent"
+},
+{
+"code": "P0234",
+"en": "Turbocharger/Supercharger A Overboost Condition"
+},
+{
+"code": "P0235",
+"en": "Turbocharger/Supercharger Boost Sensor A Circuit"
+},
+{
+"code": "P0236",
+"en": "Turbocharger/Supercharger Boost Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0237",
+"en": "Turbocharger/Supercharger Boost Sensor A Circuit Low"
+},
+{
+"code": "P0238",
+"en": "Turbocharger/Supercharger Boost Sensor A Circuit High"
+},
+{
+"code": "P0239",
+"en": "Turbocharger/Supercharger Boost Sensor B Circuit"
+},
+{
+"code": "P0240",
+"en": "Turbocharger/Supercharger Boost Sensor B Circuit Range/Performance"
+},
+{
+"code": "P0241",
+"en": "Turbocharger/Supercharger Boost Sensor B Circuit Low"
+},
+{
+"code": "P0242",
+"en": "Turbocharger/Supercharger Boost Sensor B Circuit High"
+},
+{
+"code": "P0243",
+"en": "Turbocharger/Supercharger Wastegate Actuator A"
+},
+{
+"code": "P0244",
+"en": "Turbocharger/Supercharger Wastegate Actuator A Range/Performance"
+},
+{
+"code": "P0245",
+"en": "Turbocharger/Supercharger Wastegate Actuator A Low"
+},
+{
+"code": "P0246",
+"en": "Turbocharger/Supercharger Wastegate Actuator A High"
+},
+{
+"code": "P0247",
+"en": "Turbocharger/Supercharger Wastegate Actuator B"
+},
+{
+"code": "P0248",
+"en": "Turbocharger/Supercharger Wastegate Actuator B Range/Performance"
+},
+{
+"code": "P0249",
+"en": "Turbocharger/Supercharger Wastegate Actuator B Low"
+},
+{
+"code": "P0250",
+"en": "Turbocharger/Supercharger Wastegate Actuator B High"
+},
+{
+"code": "P0251",
+"en": "Injection Pump Fuel Metering Control A (Cam/Rotor/Injector)"
+},
+{
+"code": "P0252",
+"en": "Injection Pump Fuel Metering Control A Range/Performance (Cam/Rotor/Injector)"
+},
+{
+"code": "P0253",
+"en": "Injection Pump Fuel Metering Control A Low (Cam/Rotor/Injector)"
+},
+{
+"code": "P0254",
+"en": "Injection Pump Fuel Metering Control A High (Cam/Rotor/Injector)"
+},
+{
+"code": "P0255",
+"en": "Injection Pump Fuel Metering Control A Intermittent (Cam/Rotor/Injector)"
+},
+{
+"code": "P0256",
+"en": "Injection Pump Fuel Metering Control B (Cam/Rotor/Injector)"
+},
+{
+"code": "P0257",
+"en": "Injection Pump Fuel Metering Control B Range/Performance (Cam/Rotor/Injector)"
+},
+{
+"code": "P0258",
+"en": "Injection Pump Fuel Metering Control B Low (Cam/Rotor/Injector)"
+},
+{
+"code": "P0259",
+"en": "Injection Pump Fuel Metering Control B High (Cam/Rotor/Injector)"
+},
+{
+"code": "P0260",
+"en": "Injection Pump Fuel Metering Control B Intermittent (Cam/Rotor/Injector)"
+},
+{
+"code": "P0261",
+"en": "Cylinder 1 Injector A Circuit Low"
+},
+{
+"code": "P0262",
+"en": "Cylinder 1 Injector A Circuit High"
+},
+{
+"code": "P0263",
+"en": "Cylinder 1 Contribution/Balance"
+},
+{
+"code": "P0264",
+"en": "Cylinder 2 Injector A Circuit Low"
+},
+{
+"code": "P0265",
+"en": "Cylinder 2 Injector A Circuit High"
+},
+{
+"code": "P0266",
+"en": "Cylinder 2 Contribution/Balance"
+},
+{
+"code": "P0267",
+"en": "Cylinder 3 Injector A Circuit Low"
+},
+{
+"code": "P0268",
+"en": "Cylinder 3 Injector A Circuit High"
+},
+{
+"code": "P0269",
+"en": "Cylinder 3 Contribution/Balance"
+},
+{
+"code": "P0270",
+"en": "Cylinder 4 Injector A Circuit Low"
+},
+{
+"code": "P0271",
+"en": "Cylinder 4 Injector A Circuit High"
+},
+{
+"code": "P0272",
+"en": "Cylinder 4 Contribution/Balance"
+},
+{
+"code": "P0273",
+"en": "Cylinder 5 Injector A Circuit Low"
+},
+{
+"code": "P0274",
+"en": "Cylinder 5 Injector A Circuit High"
+},
+{
+"code": "P0275",
+"en": "Cylinder 5 Contribution/Balance"
+},
+{
+"code": "P0276",
+"en": "Cylinder 6 Injector A Circuit Low"
+},
+{
+"code": "P0277",
+"en": "Cylinder 6 Injector A Circuit High"
+},
+{
+"code": "P0278",
+"en": "Cylinder 6 Contribution/Balance"
+},
+{
+"code": "P0297",
+"en": "Vehicle Overspeed Condition"
+},
+{
+"code": "P0298",
+"en": "Engine Oil Over Temperature"
+},
+{
+"code": "P0299",
+"en": "Turbocharger/Supercharger A Underboost Condition"
+},
+{
+"code": "P0300",
+"en": "Random/Multiple Cylinder Misfire Detected"
+},
+{
+"code": "P0301",
+"en": "Cylinder 1 Misfire Detected"
+},
+{
+"code": "P0302",
+"en": "Cylinder 2 Misfire Detected"
+},
+{
+"code": "P0303",
+"en": "Cylinder 3 Misfire Detected"
+},
+{
+"code": "P0304",
+"en": "Cylinder 4 Misfire Detected"
+},
+{
+"code": "P0305",
+"en": "Cylinder 5 Misfire Detected"
+},
+{
+"code": "P0306",
+"en": "Cylinder 6 Misfire Detected"
+},
+{
+"code": "P0313",
+"en": "Misfire Detected With Low Fuel"
+},
+{
+"code": "P0314",
+"en": "Single Cylinder Misfire (Cylinder not Specified)"
+},
+{
+"code": "P0315",
+"en": "Crankshaft Position System Variation Not Learned"
+},
+{
+"code": "P0316",
+"en": "Engine Misfire Detected on Startup (First 1000 Revolutions)"
+},
+{
+"code": "P0317",
+"en": "Rough Road Hardware Not Present"
+},
+{
+"code": "P0318",
+"en": "Rough Road Sensor A Signal Circuit"
+},
+{
+"code": "P0319",
+"en": "Rough Road Sensor B Signal Circuit"
+},
+{
+"code": "P0320",
+"en": "Ignition/Distributor Engine Speed Input Circuit"
+},
+{
+"code": "P0321",
+"en": "Ignition/Distributor Engine Speed Input Circuit Range/Performance"
+},
+{
+"code": "P0322",
+"en": "Ignition/Distributor Engine Speed Input Circuit No Signal"
+},
+{
+"code": "P0323",
+"en": "Ignition/Distributor Engine Speed Input Circuit Intermittent"
+},
+{
+"code": "P0324",
+"en": "Knock/Combustion Vibration Control System Error"
+},
+{
+"code": "P0325",
+"en": "Knock/Combustion Vibration Sensor A Circuit"
+},
+{
+"code": "P0326",
+"en": "Knock/Combustion Vibration Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0327",
+"en": "Knock/Combustion Vibration Sensor A Circuit Low"
+},
+{
+"code": "P0328",
+"en": "Knock/Combustion Vibration Sensor A Circuit High"
+},
+{
+"code": "P0329",
+"en": "Knock/Combustion Vibration Sensor A Circuit Intermittent"
+},
+{
+"code": "P0330",
+"en": "Knock/Combustion Vibration Sensor B Circuit"
+},
+{
+"code": "P0331",
+"en": "Knock/Combustion Vibration Sensor B Circuit Range/Performance"
+},
+{
+"code": "P0332",
+"en": "Knock/Combustion Vibration Sensor B Circuit Low"
+},
+{
+"code": "P0333",
+"en": "Knock/Combustion Vibration Sensor B Circuit High"
+},
+{
+"code": "P0334",
+"en": "Knock/Combustion Vibration Sensor B Circuit Intermittent"
+},
+{
+"code": "P0335",
+"en": "Crankshaft Position Sensor A Circuit"
+},
+{
+"code": "P0336",
+"en": "Crankshaft Position Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0337",
+"en": "Crankshaft Position Sensor A Circuit Low"
+},
+{
+"code": "P0338",
+"en": "Crankshaft Position Sensor A Circuit High"
+},
+{
+"code": "P0339",
+"en": "Crankshaft Position Sensor A Circuit Intermittent"
+},
+{
+"code": "P0340",
+"en": "Camshaft Position Sensor A Circuit Bank 1 or Single Sensor"
+},
+{
+"code": "P0341",
+"en": "Camshaft Position Sensor A Circuit Range/Performance Bank 1 or Single Sensor"
+},
+{
+"code": "P0342",
+"en": "Camshaft Position Sensor A Circuit Low Bank 1 or Single Sensor"
+},
+{
+"code": "P0343",
+"en": "Camshaft Position Sensor A Circuit High Bank 1 or Single Sensor"
+},
+{
+"code": "P0344",
+"en": "Camshaft Position Sensor A Circuit Intermittent Bank 1 or Single Sensor"
+},
+{
+"code": "P0345",
+"en": "Camshaft Position Sensor A Circuit Bank 2"
+},
+{
+"code": "P0346",
+"en": "Camshaft Position Sensor A Circuit Range/Performance Bank 2"
+},
+{
+"code": "P0347",
+"en": "Camshaft Position Sensor A Circuit Low Bank 2"
+},
+{
+"code": "P0348",
+"en": "Camshaft Position Sensor A Circuit High Bank 2"
+},
+{
+"code": "P0349",
+"en": "Camshaft Position Sensor A Circuit Intermittent Bank 2"
+},
+{
+"code": "P0350",
+"en": "Ignition Coil Primary/Secondary Circuit/Open"
+},
+{
+"code": "P0351",
+"en": "Ignition Coil A Primary Control Circuit/Open"
+},
+{
+"code": "P0352",
+"en": "Ignition Coil B Primary Control Circuit/Open"
+},
+{
+"code": "P0353",
+"en": "Ignition Coil C Primary Control Circuit/Open"
+},
+{
+"code": "P0354",
+"en": "Ignition Coil D Primary Control Circuit/Open"
+},
+{
+"code": "P0355",
+"en": "Ignition Coil E Primary Control Circuit/Open"
+},
+{
+"code": "P0356",
+"en": "Ignition Coil F Primary Control Circuit/Open"
+},
+{
+"code": "P0357",
+"en": "Ignition Coil G Primary Control Circuit/Open"
+},
+{
+"code": "P0358",
+"en": "Ignition Coil H Primary Control Circuit/Open"
+},
+{
+"code": "P0359",
+"en": "Ignition Coil I Primary Control Circuit/Open"
+},
+{
+"code": "P0360",
+"en": "Ignition Coil J Primary Control Circuit/Open"
+},
+{
+"code": "P0361",
+"en": "Ignition Coil K Primary Control Circuit/Open"
+},
+{
+"code": "P0362",
+"en": "Ignition Coil L Primary Control Circuit/Open"
+},
+{
+"code": "P0363",
+"en": "Misfire Detected - Fueling Disabled"
+},
+{
+"code": "P0364",
+"en": "DC/AC Converter Control Module Control Circuit Range/Performance"
+},
+{
+"code": "P0365",
+"en": "Camshaft Position Sensor B Circuit Bank 1"
+},
+{
+"code": "P0366",
+"en": "Camshaft Position Sensor B Circuit Range/Performance Bank 1"
+},
+{
+"code": "P0367",
+"en": "Camshaft Position Sensor B Circuit Low Bank 1"
+},
+{
+"code": "P0368",
+"en": "Camshaft Position Sensor B Circuit High Bank 1"
+},
+{
+"code": "P0369",
+"en": "Camshaft Position Sensor B Circuit Intermittent Bank 1"
+},
+{
+"code": "P0370",
+"en": "Timing Reference High Resolution Signal A"
+},
+{
+"code": "P0371",
+"en": "Timing Reference High Resolution Signal A Too Many Pulses"
+},
+{
+"code": "P0372",
+"en": "Timing Reference High Resolution Signal A Too Few Pulses"
+},
+{
+"code": "P0373",
+"en": "Timing Reference High Resolution Signal A Intermittent/Erratic Pulses"
+},
+{
+"code": "P0374",
+"en": "Timing Reference High Resolution Signal A No Pulses"
+},
+{
+"code": "P0375",
+"en": "Timing Reference High Resolution Signal B"
+},
+{
+"code": "P0376",
+"en": "Timing Reference High Resolution Signal B Too Many Pulses"
+},
+{
+"code": "P0377",
+"en": "Timing Reference High Resolution Signal B Too Few Pulses"
+},
+{
+"code": "P0378",
+"en": "Timing Reference High Resolution Signal B Intermittent/Erratic Pulses"
+},
+{
+"code": "P0379",
+"en": "Timing Reference High Resolution Signal B No Pulses"
+},
+{
+"code": "P0380",
+"en": "Glow Plug/Heater Circuit A"
+},
+{
+"code": "P0381",
+"en": "Glow Plug/Heater Indicator Control Circuit/Open"
+},
+{
+"code": "P0382",
+"en": "Glow Plug/Heater Circuit B"
+},
+{
+"code": "P0383",
+"en": "Glow Plug Control Module 1 Control Circuit Low"
+},
+{
+"code": "P0384",
+"en": "Glow Plug Control Module 1 Control Circuit High"
+},
+{
+"code": "P0385",
+"en": "Crankshaft Position Sensor B Circuit"
+},
+{
+"code": "P0386",
+"en": "Crankshaft Position Sensor B Circuit Range/Performance"
+},
+{
+"code": "P0387",
+"en": "Crankshaft Position Sensor B Circuit Low"
+},
+{
+"code": "P0388",
+"en": "Crankshaft Position Sensor B Circuit High"
+},
+{
+"code": "P0389",
+"en": "Crankshaft Position Sensor B Circuit Intermittent"
+},
+{
+"code": "P0390",
+"en": "Camshaft Position Sensor B Circuit Bank 2"
+},
+{
+"code": "P0391",
+"en": "Camshaft Position Sensor B Circuit Range/Performance Bank 2"
+},
+{
+"code": "P0392",
+"en": "Camshaft Position Sensor B Circuit Low Bank 2"
+},
+{
+"code": "P0393",
+"en": "Camshaft Position Sensor B Circuit High Bank 2"
+},
+{
+"code": "P0394",
+"en": "Camshaft Position Sensor B Circuit Intermittent Bank 2"
+},
+{
+"code": "P0395",
+"en": "Cylinder 1 Pressure Sensor Circuit"
+},
+{
+"code": "P0396",
+"en": "Cylinder 1 Pressure Sensor Circuit Range/Performance"
+},
+{
+"code": "P0397",
+"en": "Cylinder 1 Pressure Sensor Circuit Low"
+},
+{
+"code": "P0398",
+"en": "Cylinder 1 Pressure Sensor Circuit High"
+},
+{
+"code": "P0399",
+"en": "Cylinder 1 Pressure Sensor Circuit Intermittent/Erratic"
+},
+{
+"code": "P0400",
+"en": "EGR A Flow"
+},
+{
+"code": "P0401",
+"en": "EGR A Flow Insufficient Detected"
+},
+{
+"code": "P0402",
+"en": "EGR A Flow Excessive Detected"
+},
+{
+"code": "P0403",
+"en": "EGR A Control Circuit/Open"
+},
+{
+"code": "P0404",
+"en": "EGR A Control Circuit Range/Performance"
+},
+{
+"code": "P0405",
+"en": "EGR Sensor A Circuit Low"
+},
+{
+"code": "P0406",
+"en": "EGR Sensor A Circuit High"
+},
+{
+"code": "P0407",
+"en": "EGR Sensor B Circuit Low"
+},
+{
+"code": "P0408",
+"en": "EGR Sensor B Circuit High"
+},
+{
+"code": "P0409",
+"en": "EGR Sensor A Circuit"
+},
+{
+"code": "P0410",
+"en": "AIR System A"
+},
+{
+"code": "P0411",
+"en": "AIR System A Incorrect Flow Detected"
+},
+{
+"code": "P0412",
+"en": "AIR System Switching Valve A Circuit"
+},
+{
+"code": "P0413",
+"en": "AIR System Switching Valve A Circuit Open"
+},
+{
+"code": "P0414",
+"en": "AIR System Switching Valve A Circuit Shorted"
+},
+{
+"code": "P0415",
+"en": "AIR System Switching Valve B Circuit"
+},
+{
+"code": "P0416",
+"en": "AIR System Switching Valve B Circuit Open"
+},
+{
+"code": "P0417",
+"en": "AIR System Switching Valve B Circuit Shorted"
+},
+{
+"code": "P0418",
+"en": "AIR System Control A Circuit"
+},
+{
+"code": "P0419",
+"en": "AIR System Control B Circuit"
+},
+{
+"code": "P0420",
+"en": "Catalyst System Efficiency Below Threshold Bank 1"
+},
+{
+"code": "P0421",
+"en": "Catalyst 1 Efficiency Below Threshold Bank 1"
+},
+{
+"code": "P0422",
+"en": "Catalyst 2 Efficiency Below Threshold Bank 1"
+},
+{
+"code": "P0423",
+"en": "Heated Catalyst Efficiency Below Threshold Bank 1"
+},
+{
+"code": "P0424",
+"en": "Heated Catalyst Temperature Below Threshold Bank 1"
+},
+{
+"code": "P0425",
+"en": "Catalyst Temperature Sensor Circuit Bank 1 Sensor 1"
+},
+{
+"code": "P0426",
+"en": "Catalyst Temperature Sensor Circuit Range/Performance Bank 1 Sensor 1"
+},
+{
+"code": "P0427",
+"en": "Catalyst Temperature Sensor Circuit Low Bank 1 Sensor 1"
+},
+{
+"code": "P0428",
+"en": "Catalyst Temperature Sensor Circuit High Bank 1 Sensor 1"
+},
+{
+"code": "P0429",
+"en": "Catalyst Heater Control Circuit/Open Bank 1"
+},
+{
+"code": "P0430",
+"en": "Catalyst System Efficiency Below Threshold Bank 2"
+},
+{
+"code": "P0431",
+"en": "Catalyst 1 Efficiency Below Threshold Bank 2"
+},
+{
+"code": "P0432",
+"en": "Catalyst 2 Efficiency Below Threshold Bank 2"
+},
+{
+"code": "P0433",
+"en": "Heated Catalyst Efficiency Below Threshold Bank 2"
+},
+{
+"code": "P0434",
+"en": "Heated Catalyst Temperature Below Threshold Bank 2"
+},
+{
+"code": "P0435",
+"en": "Catalyst Temperature Sensor Circuit Bank 2 Sensor 1"
+},
+{
+"code": "P0436",
+"en": "Catalyst Temperature Sensor Circuit Range/Performance Bank 2 Sensor 1"
+},
+{
+"code": "P0437",
+"en": "Catalyst Temperature Sensor Circuit Low Bank 2 Sensor 1"
+},
+{
+"code": "P0438",
+"en": "Catalyst Temperature Sensor Circuit High Bank 2 Sensor 1"
+},
+{
+"code": "P0439",
+"en": "Catalyst Heater Control Circuit/Open Bank 2"
+},
+{
+"code": "P0440",
+"en": "EVAP System"
+},
+{
+"code": "P0441",
+"en": "EVAP System Incorrect Purge Flow"
+},
+{
+"code": "P0443",
+"en": "EVAP System Purge Control Valve A Circuit"
+},
+{
+"code": "P0444",
+"en": "EVAP System Purge Control Valve A Circuit Open"
+},
+{
+"code": "P0445",
+"en": "EVAP System Purge Control Valve A Circuit Shorted"
+},
+{
+"code": "P0446",
+"en": "EVAP System Vent Control Circuit"
+},
+{
+"code": "P0447",
+"en": "EVAP System Vent Control Circuit Open"
+},
+{
+"code": "P0448",
+"en": "EVAP System Vent Control Circuit Shorted"
+},
+{
+"code": "P0449",
+"en": "EVAP System Vent Valve Control Circuit/Open"
+},
+{
+"code": "P0450",
+"en": "EVAP System Pressure Sensor/Switch A Circuit"
+},
+{
+"code": "P0451",
+"en": "EVAP System Pressure Sensor/Switch A Circuit Range/Performance"
+},
+{
+"code": "P0452",
+"en": "EVAP System Pressure Sensor/Switch A Circuit Low"
+},
+{
+"code": "P0453",
+"en": "EVAP System Pressure Sensor/Switch A Circuit High"
+},
+{
+"code": "P0454",
+"en": "EVAP System Pressure Sensor/Switch A Circuit Intermittent"
+},
+{
+"code": "P0456",
+"en": "EVAP System Leak Detected (very small leak)"
+},
+{
+"code": "P0457",
+"en": "EVAP System Leak Detected (fuel cap loose/off)"
+},
+{
+"code": "P0458",
+"en": "EVAP System Purge Control Valve A Circuit Low"
+},
+{
+"code": "P0459",
+"en": "EVAP System Purge Control Valve A Circuit High"
+},
+{
+"code": "P0460",
+"en": "Fuel Level Sensor A Circuit"
+},
+{
+"code": "P0461",
+"en": "Fuel Level Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0462",
+"en": "Fuel Level Sensor A Circuit Low"
+},
+{
+"code": "P0463",
+"en": "Fuel Level Sensor A Circuit High"
+},
+{
+"code": "P0464",
+"en": "Fuel Level Sensor A Circuit Intermittent"
+},
+{
+"code": "P0465",
+"en": "EVAP Purge Flow Sensor Circuit"
+},
+{
+"code": "P0466",
+"en": "EVAP Purge Flow Sensor Circuit Range/Performance"
+},
+{
+"code": "P0467",
+"en": "EVAP Purge Flow Sensor Circuit Low"
+},
+{
+"code": "P0468",
+"en": "EVAP Purge Flow Sensor Circuit High"
+},
+{
+"code": "P0469",
+"en": "EVAP Purge Flow Sensor Circuit Intermittent"
+},
+{
+"code": "P0470",
+"en": "Exhaust Pressure Sensor A Circuit"
+},
+{
+"code": "P0471",
+"en": "Exhaust Pressure Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0472",
+"en": "Exhaust Pressure Sensor A Circuit Low"
+},
+{
+"code": "P0473",
+"en": "Exhaust Pressure Sensor A Circuit High"
+},
+{
+"code": "P0474",
+"en": "Exhaust Pressure Sensor A Circuit Intermittent/Erratic"
+},
+{
+"code": "P0475",
+"en": "Exhaust Pressure Control Valve A"
+},
+{
+"code": "P0476",
+"en": "Exhaust Pressure Control Valve A Range/Performance"
+},
+{
+"code": "P0477",
+"en": "Exhaust Pressure Control Valve A Low"
+},
+{
+"code": "P0478",
+"en": "Exhaust Pressure Control Valve A High"
+},
+{
+"code": "P0479",
+"en": "Exhaust Pressure Control Valve A Intermittent"
+},
+{
+"code": "P0480",
+"en": "Fan 1 Control Circuit"
+},
+{
+"code": "P0481",
+"en": "Fan 2 Control Circuit"
+},
+{
+"code": "P0482",
+"en": "Fan 3 Control Circuit"
+},
+{
+"code": "P0483",
+"en": "Fan Rationality Check"
+},
+{
+"code": "P0484",
+"en": "Fan Circuit Current High"
+},
+{
+"code": "P0485",
+"en": "Fan Power/Ground Circuit"
+},
+{
+"code": "P0486",
+"en": "EGR Sensor B Circuit"
+},
+{
+"code": "P0487",
+"en": "EGR Throttle Control Circuit A /Open"
+},
+{
+"code": "P0488",
+"en": "EGR Throttle Control Circuit A Range/Performance"
+},
+{
+"code": "P0489",
+"en": "EGR A Control Circuit Low"
+},
+{
+"code": "P0490",
+"en": "EGR A Control Circuit High"
+},
+{
+"code": "P0491",
+"en": "AIR System Insufficient Flow Bank 1"
+},
+{
+"code": "P0492",
+"en": "AIR System Insufficient Flow Bank 2"
+},
+{
+"code": "P0493",
+"en": "Fan Overspeed"
+},
+{
+"code": "P0494",
+"en": "Fan 1 Underspeed"
+},
+{
+"code": "P0495",
+"en": "Fan 1 Overspeed"
+},
+{
+"code": "P0496",
+"en": "EVAP System High Purge Flow"
+},
+{
+"code": "P0497",
+"en": "EVAP System Low Purge Flow"
+},
+{
+"code": "P0498",
+"en": "EVAP System Vent Valve Control Circuit Low"
+},
+{
+"code": "P0499",
+"en": "EVAP System Vent Valve Control Circuit High"
+},
+{
+"code": "P0500",
+"en": "Vehicle Speed Sensor A Circuit"
+},
+{
+"code": "P0501",
+"en": "Vehicle Speed Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0502",
+"en": "Vehicle Speed Sensor A Circuit Low"
+},
+{
+"code": "P0503",
+"en": "Vehicle Speed Sensor A Circuit Intermittent/Erratic/High"
+},
+{
+"code": "P0504",
+"en": "Brake Switch A/B Correlation"
+},
+{
+"code": "P0505",
+"en": "Idle Control System"
+},
+{
+"code": "P0506",
+"en": "Idle Control System RPM - Lower Than Expected"
+},
+{
+"code": "P0508",
+"en": "Idle Air Control System Circuit Low"
+},
+{
+"code": "P0509",
+"en": "Idle Air Control System Circuit High"
+},
+{
+"code": "P0510",
+"en": "Closed Throttle Position Switch"
+},
+{
+"code": "P0511",
+"en": "Idle Air Control Circuit"
+},
+{
+"code": "P0512",
+"en": "Starter Request Circuit"
+},
+{
+"code": "P0513",
+"en": "Incorrect Immobilizer Key"
+},
+{
+"code": "P0514",
+"en": "Battery Temperature Sensor Circuit Range/Performance"
+},
+{
+"code": "P0515",
+"en": "Battery Temperature Sensor Circuit"
+},
+{
+"code": "P0516",
+"en": "Battery Temperature Sensor Circuit Low"
+},
+{
+"code": "P0517",
+"en": "Battery Temperature Sensor Circuit High"
+},
+{
+"code": "P0518",
+"en": "Idle Air Control Circuit Intermittent"
+},
+{
+"code": "P0519",
+"en": "Idle Air Control System Performance"
+},
+{
+"code": "P0520",
+"en": "Engine Oil Pressure Sensor/Switch A Circuit"
+},
+{
+"code": "P0521",
+"en": "Engine Oil Pressure Sensor/Switch A Range/Performance"
+},
+{
+"code": "P0522",
+"en": "Engine Oil Pressure Sensor/Switch A Low"
+},
+{
+"code": "P0523",
+"en": "Engine Oil Pressure Sensor/Switch A High"
+},
+{
+"code": "P0524",
+"en": "Engine Oil Pressure Too Low"
+},
+{
+"code": "P0525",
+"en": "Cruise Control Servo Control Circuit Range/Performance"
+},
+{
+"code": "P0526",
+"en": "Fan Speed Sensor Circuit"
+},
+{
+"code": "P0527",
+"en": "Fan Speed Sensor Circuit Range/Performance"
+},
+{
+"code": "P0528",
+"en": "Fan Speed Sensor Circuit No Signal"
+},
+{
+"code": "P0529",
+"en": "Fan Speed Sensor Circuit Intermittent"
+},
+{
+"code": "P0530",
+"en": "A/C Refrigerant Pressure Sensor A Circuit"
+},
+{
+"code": "P0531",
+"en": "A/C Refrigerant Pressure Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0532",
+"en": "A/C Refrigerant Pressure Sensor A Circuit Low"
+},
+{
+"code": "P0533",
+"en": "A/C Refrigerant Pressure Sensor A Circuit High"
+},
+{
+"code": "P0534",
+"en": "A/C Refrigerant Charge Loss"
+},
+{
+"code": "P0535",
+"en": "A/C Evaporator Temperature Sensor Circuit"
+},
+{
+"code": "P0536",
+"en": "A/C Evaporator Temperature Sensor Circuit Range/Performance"
+},
+{
+"code": "P0537",
+"en": "A/C Evaporator Temperature Sensor Circuit Low"
+},
+{
+"code": "P0538",
+"en": "A/C Evaporator Temperature Sensor Circuit High"
+},
+{
+"code": "P0539",
+"en": "A/C Evaporator Temperature Sensor Circuit Intermittent"
+},
+{
+"code": "P0540",
+"en": "Intake Air Heater A Circuit"
+},
+{
+"code": "P0541",
+"en": "Intake Air Heater A Circuit Low"
+},
+{
+"code": "P0542",
+"en": "Intake Air Heater A Circuit High"
+},
+{
+"code": "P0543",
+"en": "Intake Air Heater A Circuit Open"
+},
+{
+"code": "P0544",
+"en": "Exhaust Gas Temperature Sensor Circuit Bank 1 Sensor 1"
+},
+{
+"code": "P0545",
+"en": "Exhaust Gas Temperature Sensor Circuit Low Bank 1 Sensor 1"
+},
+{
+"code": "P0546",
+"en": "Exhaust Gas Temperature Sensor Circuit High Bank 1 Sensor 1"
+},
+{
+"code": "P0547",
+"en": "Exhaust Gas Temperature Sensor Circuit Bank 2 Sensor 1"
+},
+{
+"code": "P0548",
+"en": "Exhaust Gas Temperature Sensor Circuit Low Bank 2 Sensor 1"
+},
+{
+"code": "P0549",
+"en": "Exhaust Gas Temperature Sensor Circuit High Bank 2 Sensor 1"
+},
+{
+"code": "P0550",
+"en": "Power Steering Pressure Sensor/Switch Circuit"
+},
+{
+"code": "P0551",
+"en": "Power Steering Pressure Sensor/Switch Circuit Range/Performance"
+},
+{
+"code": "P0552",
+"en": "Power Steering Pressure Sensor/Switch Circuit Low"
+},
+{
+"code": "P0553",
+"en": "Power Steering Pressure Sensor/Switch Circuit High"
+},
+{
+"code": "P0554",
+"en": "Power Steering Pressure Sensor/Switch Circuit Intermittent"
+},
+{
+"code": "P0555",
+"en": "Brake Booster Pressure Sensor Circuit"
+},
+{
+"code": "P0556",
+"en": "Brake Booster Pressure Sensor Circuit Range/Performance"
+},
+{
+"code": "P0557",
+"en": "Brake Booster Pressure Sensor Circuit Low"
+},
+{
+"code": "P0558",
+"en": "Brake Booster Pressure Sensor Circuit High"
+},
+{
+"code": "P0559",
+"en": "Brake Booster Pressure Sensor Circuit Intermittent"
+},
+{
+"code": "P0560",
+"en": "System Voltage"
+},
+{
+"code": "P0561",
+"en": "System Voltage Unstable"
+},
+{
+"code": "P0562",
+"en": "System Voltage Low"
+},
+{
+"code": "P0563",
+"en": "System Voltage High"
+},
+{
+"code": "P0564",
+"en": "Cruise Control Multi-Function Input A Circuit"
+},
+{
+"code": "P0565",
+"en": "Cruise Control On Signal"
+},
+{
+"code": "P0566",
+"en": "Cruise Control Off Signal"
+},
+{
+"code": "P0567",
+"en": "Cruise Control Resume Signal"
+},
+{
+"code": "P0568",
+"en": "Cruise Control Set Signal"
+},
+{
+"code": "P0569",
+"en": "Cruise Control Coast Signal"
+},
+{
+"code": "P0570",
+"en": "Cruise Control Accelerate Signal"
+},
+{
+"code": "P0571",
+"en": "Brake Switch A Circuit"
+},
+{
+"code": "P0572",
+"en": "Brake Switch A Circuit Low"
+},
+{
+"code": "P0573",
+"en": "Brake Switch A Circuit High"
+},
+{
+"code": "P0574",
+"en": "Cruise Control System - Vehicle Speed Too High"
+},
+{
+"code": "P0575",
+"en": "Cruise Control Input Circuit"
+},
+{
+"code": "P0576",
+"en": "Cruise Control Input Circuit Low"
+},
+{
+"code": "P0577",
+"en": "Cruise Control Input Circuit High"
+},
+{
+"code": "P0578",
+"en": "Cruise Control Multi-Function Input A Circuit Stuck"
+},
+{
+"code": "P0579",
+"en": "Cruise Control Multi-Function Input A Circuit Range/Performance"
+},
+{
+"code": "P0580",
+"en": "Cruise Control Multi-Function Input A Circuit Low"
+},
+{
+"code": "P0581",
+"en": "Cruise Control Multi-Function Input A Circuit High"
+},
+{
+"code": "P0582",
+"en": "Cruise Control Vacuum Control Circuit/Open"
+},
+{
+"code": "P0583",
+"en": "Cruise Control Vacuum Control Circuit Low"
+},
+{
+"code": "P0584",
+"en": "Cruise Control Vacuum Control Circuit High"
+},
+{
+"code": "P0585",
+"en": "Cruise Control Multi-Function Input A/B Correlation"
+},
+{
+"code": "P0586",
+"en": "Cruise Control Vent Control Circuit/Open"
+},
+{
+"code": "P0587",
+"en": "Cruise Control Vent Control Circuit Low"
+},
+{
+"code": "P0588",
+"en": "Cruise Control Vent Control Circuit High"
+},
+{
+"code": "P0589",
+"en": "Cruise Control Multi-Function Input B Circuit"
+},
+{
+"code": "P0590",
+"en": "Cruise Control Multi-Function Input B Circuit Stuck"
+},
+{
+"code": "P0591",
+"en": "Cruise Control Multi-Function Input B Circuit Range/Performance"
+},
+{
+"code": "P0592",
+"en": "Cruise Control Multi-Function Input B Circuit Low"
+},
+{
+"code": "P0593",
+"en": "Cruise Control Multi-Function Input B Circuit High"
+},
+{
+"code": "P0594",
+"en": "Cruise Control Servo Control Circuit/Open"
+},
+{
+"code": "P0595",
+"en": "Cruise Control Servo Control Circuit Low"
+},
+{
+"code": "P0596",
+"en": "Cruise Control Servo Control Circuit High"
+},
+{
+"code": "P0597",
+"en": "Thermostat Heater Control Circuit/Open"
+},
+{
+"code": "P0598",
+"en": "Thermostat Heater Control Circuit Low"
+},
+{
+"code": "P0599",
+"en": "Thermostat Heater Control Circuit High"
+},
+{
+"code": "P0600",
+"en": "Serial Communication Link"
+},
+{
+"code": "P0601",
+"en": "Internal Control Module Memory Checksum Error"
+},
+{
+"code": "P0602",
+"en": "Control Module Programming Error"
+},
+{
+"code": "P0603",
+"en": "Internal Control Module Keep Alive Memory (KAM) Error"
+},
+{
+"code": "P0604",
+"en": "Internal Control Module Random Access Memory (RAM) Error"
+},
+{
+"code": "P0605",
+"en": "Internal Control Module Read Only Memory (ROM) Error"
+},
+{
+"code": "P0606",
+"en": "Control Module Processor"
+},
+{
+"code": "P0607",
+"en": "Control Module Performance"
+},
+{
+"code": "P0608",
+"en": "Control Module VSS Output A"
+},
+{
+"code": "P0609",
+"en": "Control Module VSS Output B"
+},
+{
+"code": "P0610",
+"en": "Control Module Vehicle Options Error"
+},
+{
+"code": "P0611",
+"en": "Fuel Injector Control Module Performance"
+},
+{
+"code": "P0612",
+"en": "Fuel Injector Control Module Relay Control"
+},
+{
+"code": "P0613",
+"en": "TCM Processor"
+},
+{
+"code": "P0614",
+"en": "ECM/TCM Incompatible"
+},
+{
+"code": "P0615",
+"en": "Starter Relay A Circuit"
+},
+{
+"code": "P0616",
+"en": "Starter Relay A Circuit Low"
+},
+{
+"code": "P0617",
+"en": "Starter Relay A Circuit High"
+},
+{
+"code": "P0620",
+"en": "Generator Control Circuit"
+},
+{
+"code": "P0621",
+"en": "Generator Lamp/L Terminal Circuit"
+},
+{
+"code": "P0622",
+"en": "Generator Field/F Terminal Circuit"
+},
+{
+"code": "P0623",
+"en": "Generator Lamp Control Circuit"
+},
+{
+"code": "P0624",
+"en": "Fuel Cap Lamp Control Circuit"
+},
+{
+"code": "P0625",
+"en": "Generator Field/F Terminal Circuit Low"
+},
+{
+"code": "P0626",
+"en": "Generator Field/F Terminal Circuit High"
+},
+{
+"code": "P0627",
+"en": "Fuel Pump A Control Circuit/Open"
+},
+{
+"code": "P0628",
+"en": "Fuel Pump A Control Circuit Low"
+},
+{
+"code": "P0629",
+"en": "Fuel Pump A Control Circuit High"
+},
+{
+"code": "P0630",
+"en": "VIN Not Programmed or Incompatible - ECM/PCM"
+},
+{
+"code": "P0631",
+"en": "VIN Not Programmed or Incompatible - TCM"
+},
+{
+"code": "P0632",
+"en": "Odometer Not Programmed - ECM/PCM"
+},
+{
+"code": "P0633",
+"en": "Immobilizer Key Not Programmed - ECM/PCM"
+},
+{
+"code": "P0634",
+"en": "Control Module Internal Temperature A Too High"
+},
+{
+"code": "P0635",
+"en": "Power Steering Control Circuit"
+},
+{
+"code": "P0636",
+"en": "Power Steering Control Circuit Low"
+},
+{
+"code": "P0637",
+"en": "Power Steering Control Circuit High"
+},
+{
+"code": "P0638",
+"en": "Throttle Actuator Control Range/Performance Bank 1"
+},
+{
+"code": "P0639",
+"en": "Throttle Actuator Control Range/Performance Bank 2"
+},
+{
+"code": "P0640",
+"en": "Intake Air Heater Control Circuit"
+},
+{
+"code": "P0641",
+"en": "Sensor Reference Voltage A Circuit/Open"
+},
+{
+"code": "P0642",
+"en": "Sensor Reference Voltage A Circuit Low"
+},
+{
+"code": "P0643",
+"en": "Sensor Reference Voltage A Circuit High"
+},
+{
+"code": "P0644",
+"en": "Driver Display Serial Communication Circuit"
+},
+{
+"code": "P0645",
+"en": "A/C Clutch Relay Control Circuit"
+},
+{
+"code": "P0646",
+"en": "A/C Clutch Relay Control Circuit Low"
+},
+{
+"code": "P0647",
+"en": "A/C Clutch Relay Control Circuit High"
+},
+{
+"code": "P0648",
+"en": "Immobilizer Lamp Control Circuit"
+},
+{
+"code": "P0649",
+"en": "Speed Control Lamp Control Circuit"
+},
+{
+"code": "P0650",
+"en": "MIL Control Circuit/Open"
+},
+{
+"code": "P0651",
+"en": "Sensor Reference Voltage B Circuit/Open"
+},
+{
+"code": "P0652",
+"en": "Sensor Reference Voltage B Circuit Low"
+},
+{
+"code": "P0653",
+"en": "Sensor Reference Voltage B Circuit High"
+},
+{
+"code": "P0654",
+"en": "Engine RPM Output Circuit/Open"
+},
+{
+"code": "P0655",
+"en": "Engine Hot Lamp Output Control Circuit"
+},
+{
+"code": "P0656",
+"en": "Fuel Level Output Circuit"
+},
+{
+"code": "P0657",
+"en": "Actuator Supply Voltage A Circuit/Open"
+},
+{
+"code": "P0658",
+"en": "Actuator Supply Voltage A Circuit Low"
+},
+{
+"code": "P0659",
+"en": "Actuator Supply Voltage A Circuit High"
+},
+{
+"code": "P0660",
+"en": "Intake Manifold Tuning Valve Control Circuit/Open Bank 1"
+},
+{
+"code": "P0661",
+"en": "Intake Manifold Tuning Valve Control Circuit Low Bank 1"
+},
+{
+"code": "P0662",
+"en": "Intake Manifold Tuning Valve Control Circuit High Bank 1"
+},
+{
+"code": "P0663",
+"en": "Intake Manifold Tuning Valve Control Circuit/Open Bank 2"
+},
+{
+"code": "P0664",
+"en": "Intake Manifold Tuning Valve Control Circuit Low Bank 2"
+},
+{
+"code": "P0665",
+"en": "Intake Manifold Tuning Valve Control Circuit High Bank 2"
+},
+{
+"code": "P0666",
+"en": "Control Module Internal Temperature Sensor A Circuit"
+},
+{
+"code": "P0667",
+"en": "Control Module Internal Temperature Sensor A Range/Performance"
+},
+{
+"code": "P0668",
+"en": "Control Module Internal Temperature Sensor A Circuit Low"
+},
+{
+"code": "P0669",
+"en": "Control Module Internal Temperature Sensor A Circuit High"
+},
+{
+"code": "P0670",
+"en": "Glow Plug Control Module 1 Control Circuit/Open"
+},
+{
+"code": "P0671",
+"en": "Cylinder 1 Glow Plug Circuit/Open"
+},
+{
+"code": "P0672",
+"en": "Cylinder 2 Glow Plug Circuit/Open"
+},
+{
+"code": "P0673",
+"en": "Cylinder 3 Glow Plug Circuit/Open"
+},
+{
+"code": "P0674",
+"en": "Cylinder 4 Glow Plug Circuit/Open"
+},
+{
+"code": "P0675",
+"en": "Cylinder 5 Glow Plug Circuit/Open"
+},
+{
+"code": "P0676",
+"en": "Cylinder 6 Glow Plug Circuit/Open"
+},
+{
+"code": "P0683",
+"en": "Glow Plug Control Module 1 to PCM Communication Circuit"
+},
+{
+"code": "P0684",
+"en": "Glow Plug Control Module 1 to PCM Communication Circuit Range/Performance"
+},
+{
+"code": "P0685",
+"en": "ECM/PCM Power Relay Control Circuit/Open"
+},
+{
+"code": "P0686",
+"en": "ECM/PCM Power Relay Control Circuit Low"
+},
+{
+"code": "P0687",
+"en": "ECM/PCM Power Relay Control Circuit High"
+},
+{
+"code": "P0688",
+"en": "ECM/PCM Power Relay Sense Circuit/Open"
+},
+{
+"code": "P0689",
+"en": "ECM/PCM Power Relay Sense Circuit Low"
+},
+{
+"code": "P0690",
+"en": "ECM/PCM Power Relay Sense Circuit High"
+},
+{
+"code": "P0691",
+"en": "Fan 1 Control Circuit Low"
+},
+{
+"code": "P0692",
+"en": "Fan 1 Control Circuit High"
+},
+{
+"code": "P0693",
+"en": "Fan 2 Control Circuit Low"
+},
+{
+"code": "P0694",
+"en": "Fan 2 Control Circuit High"
+},
+{
+"code": "P0695",
+"en": "Fan 3 Control Circuit Low"
+},
+{
+"code": "P0696",
+"en": "Fan 3 Control Circuit High"
+},
+{
+"code": "P0697",
+"en": "Sensor Reference Voltage C Circuit/Open"
+},
+{
+"code": "P0698",
+"en": "Sensor Reference Voltage C Circuit Low"
+},
+{
+"code": "P0699",
+"en": "Sensor Reference Voltage C Circuit High"
+},
+{
+"code": "P0700",
+"en": "Transmission Control System (MIL Request)"
+},
+{
+"code": "P0701",
+"en": "Transmission Control System Range/Performance"
+},
+{
+"code": "P0702",
+"en": "Transmission Control System Electrical"
+},
+{
+"code": "P0703",
+"en": "Brake Switch B Circuit"
+},
+{
+"code": "P0704",
+"en": "Clutch Switch Input Circuit"
+},
+{
+"code": "P0705",
+"en": "Transmission Range Sensor A Circuit (PRNDL Input)"
+},
+{
+"code": "P0706",
+"en": "Transmission Range Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0707",
+"en": "Transmission Range Sensor A Circuit Low"
+},
+{
+"code": "P0708",
+"en": "Transmission Range Sensor A Circuit High"
+},
+{
+"code": "P0709",
+"en": "Transmission Range Sensor A Circuit Intermittent"
+},
+{
+"code": "P0710",
+"en": "Transmission Fluid Temperature Sensor A Circuit"
+},
+{
+"code": "P0711",
+"en": "Transmission Fluid Temperature Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0712",
+"en": "Transmission Fluid Temperature Sensor A Circuit Low"
+},
+{
+"code": "P0713",
+"en": "Transmission Fluid Temperature Sensor A Circuit High"
+},
+{
+"code": "P0714",
+"en": "Transmission Fluid Temperature Sensor A Circuit Intermittent"
+},
+{
+"code": "P0715",
+"en": "Input/Turbine Shaft Speed Sensor A Circuit"
+},
+{
+"code": "P0716",
+"en": "Input/Turbine Shaft Speed Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0717",
+"en": "Input/Turbine Shaft Speed Sensor A Circuit No Signal"
+},
+{
+"code": "P0718",
+"en": "Input/Turbine Shaft Speed Sensor A Circuit Intermittent"
+},
+{
+"code": "P0719",
+"en": "Brake Switch B Circuit Low"
+},
+{
+"code": "P0720",
+"en": "Output Shaft Speed Sensor Circuit"
+},
+{
+"code": "P0721",
+"en": "Output Shaft Speed Sensor Circuit Range/Performance"
+},
+{
+"code": "P0722",
+"en": "Output Shaft Speed Sensor Circuit No Signal"
+},
+{
+"code": "P0723",
+"en": "Output Shaft Speed Sensor Circuit Intermittent"
+},
+{
+"code": "P0724",
+"en": "Brake Switch B Circuit High"
+},
+{
+"code": "P0725",
+"en": "Engine Speed Input Circuit"
+},
+{
+"code": "P0726",
+"en": "Engine Speed Input Circuit Range/Performance"
+},
+{
+"code": "P0727",
+"en": "Engine Speed Input Circuit No Signal"
+},
+{
+"code": "P0728",
+"en": "Engine Speed Input Circuit Intermittent"
+},
+{
+"code": "P0729",
+"en": "Gear 6 Incorrect Ratio"
+},
+{
+"code": "P0730",
+"en": "Incorrect Gear Ratio"
+},
+{
+"code": "P0731",
+"en": "Gear 1 Incorrect Ratio"
+},
+{
+"code": "P0732",
+"en": "Gear 2 Incorrect Ratio"
+},
+{
+"code": "P0733",
+"en": "Gear 3 Incorrect Ratio"
+},
+{
+"code": "P0734",
+"en": "Gear 4 Incorrect Ratio"
+},
+{
+"code": "P0735",
+"en": "Gear 5 Incorrect Ratio"
+},
+{
+"code": "P0736",
+"en": "Reverse Incorrect Ratio"
+},
+{
+"code": "P0737",
+"en": "TCM Engine Speed Output Circuit"
+},
+{
+"code": "P0738",
+"en": "TCM Engine Speed Output Circuit Low"
+},
+{
+"code": "P0739",
+"en": "TCM Engine Speed Output Circuit High"
+},
+{
+"code": "P0740",
+"en": "Torque Converter Clutch Circuit/Open"
+},
+{
+"code": "P0741",
+"en": "Torque Converter Clutch Circuit Performance/Stuck Off"
+},
+{
+"code": "P0742",
+"en": "Torque Converter Clutch Circuit Stuck On"
+},
+{
+"code": "P0743",
+"en": "Torque Converter Clutch Circuit Electrical"
+},
+{
+"code": "P0744",
+"en": "Torque Converter Clutch Circuit Intermittent"
+},
+{
+"code": "P0745",
+"en": "Pressure Control Solenoid A"
+},
+{
+"code": "P0746",
+"en": "Pressure Control Solenoid A Performance/Stuck Off"
+},
+{
+"code": "P0747",
+"en": "Pressure Control Solenoid A Stuck On"
+},
+{
+"code": "P0748",
+"en": "Pressure Control Solenoid A Electrical"
+},
+{
+"code": "P0749",
+"en": "Pressure Control Solenoid A Intermittent"
+},
+{
+"code": "P0750",
+"en": "Shift Solenoid A"
+},
+{
+"code": "P0751",
+"en": "Shift Solenoid A Performance/Stuck Off"
+},
+{
+"code": "P0752",
+"en": "Shift Solenoid A Stuck On"
+},
+{
+"code": "P0753",
+"en": "Shift Solenoid A Electrical"
+},
+{
+"code": "P0754",
+"en": "Shift Solenoid A Intermittent"
+},
+{
+"code": "P0755",
+"en": "Shift Solenoid B"
+},
+{
+"code": "P0756",
+"en": "Shift Solenoid B Performance/Stuck Off"
+},
+{
+"code": "P0757",
+"en": "Shift Solenoid B Stuck On"
+},
+{
+"code": "P0758",
+"en": "Shift Solenoid B Electrical"
+},
+{
+"code": "P0759",
+"en": "Shift Solenoid B Intermittent"
+},
+{
+"code": "P0760",
+"en": "Shift Solenoid C"
+},
+{
+"code": "P0761",
+"en": "Shift Solenoid C Performance/Stuck Off"
+},
+{
+"code": "P0762",
+"en": "Shift Solenoid C Stuck On"
+},
+{
+"code": "P0763",
+"en": "Shift Solenoid C Electrical"
+},
+{
+"code": "P0764",
+"en": "Shift Solenoid C Intermittent"
+},
+{
+"code": "P0765",
+"en": "Shift Solenoid D"
+},
+{
+"code": "P0766",
+"en": "Shift Solenoid D Performance/Stuck Off"
+},
+{
+"code": "P0767",
+"en": "Shift Solenoid D Stuck On"
+},
+{
+"code": "P0768",
+"en": "Shift Solenoid D Electrical"
+},
+{
+"code": "P0769",
+"en": "Shift Solenoid D Intermittent"
+},
+{
+"code": "P0770",
+"en": "Shift Solenoid E"
+},
+{
+"code": "P0771",
+"en": "Shift Solenoid E Performance/Stuck Off"
+},
+{
+"code": "P0772",
+"en": "Shift Solenoid E Stuck On"
+},
+{
+"code": "P0773",
+"en": "Shift Solenoid E Electrical"
+},
+{
+"code": "P0774",
+"en": "Shift Solenoid E Intermittent"
+},
+{
+"code": "P0775",
+"en": "Pressure Control Solenoid B"
+},
+{
+"code": "P0776",
+"en": "Pressure Control Solenoid B Performance/Stuck Off"
+},
+{
+"code": "P0777",
+"en": "Pressure Control Solenoid B Stuck On"
+},
+{
+"code": "P0778",
+"en": "Pressure Control Solenoid B Electrical"
+},
+{
+"code": "P0779",
+"en": "Pressure Control Solenoid B Intermittent"
+},
+{
+"code": "P0780",
+"en": "Shift Error"
+},
+{
+"code": "P0781",
+"en": "1-2 Shift"
+},
+{
+"code": "P0782",
+"en": "2-3 Shift"
+},
+{
+"code": "P0783",
+"en": "3-4 Shift"
+},
+{
+"code": "P0784",
+"en": "4-5 Shift"
+},
+{
+"code": "P0785",
+"en": "Shift Timing Solenoid A"
+},
+{
+"code": "P0786",
+"en": "Shift Timing Solenoid A Range/Performance"
+},
+{
+"code": "P0787",
+"en": "Shift Timing Solenoid A Low"
+},
+{
+"code": "P0788",
+"en": "Shift Timing Solenoid A High"
+},
+{
+"code": "P0789",
+"en": "Shift Timing Solenoid A Intermittent"
+},
+{
+"code": "P0790",
+"en": "Normal/Performance Switch Circuit"
+},
+{
+"code": "P0791",
+"en": "Intermediate Shaft Speed Sensor A Circuit"
+},
+{
+"code": "P0792",
+"en": "Intermediate Shaft Speed Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0793",
+"en": "Intermediate Shaft Speed Sensor A Circuit No Signal"
+},
+{
+"code": "P0794",
+"en": "Intermediate Shaft Speed Sensor A Circuit Intermittent"
+},
+{
+"code": "P0795",
+"en": "Pressure Control Solenoid C"
+},
+{
+"code": "P0796",
+"en": "Pressure Control Solenoid C Performance/Stuck Off"
+},
+{
+"code": "P0797",
+"en": "Pressure Control Solenoid C Stuck On"
+},
+{
+"code": "P0798",
+"en": "Pressure Control Solenoid C Electrical"
+},
+{
+"code": "P0799",
+"en": "Pressure Control Solenoid C Intermittent"
+},
+{
+"code": "P0800",
+"en": "Transfer Case Control System (MIL Request)"
+},
+{
+"code": "P0801",
+"en": "Reverse Inhibit Control Circuit/Open"
+},
+{
+"code": "P0802",
+"en": "Transmission Control System MIL Request Circuit/Open"
+},
+{
+"code": "P0803",
+"en": "Upshift/Skip Shift Solenoid Control Circuit"
+},
+{
+"code": "P0804",
+"en": "Upshift/Skip Shift Lamp Control Circuit"
+},
+{
+"code": "P0805",
+"en": "Clutch Position Sensor A Circuit"
+},
+{
+"code": "P0806",
+"en": "Clutch Position Sensor A Circuit Range/Performance"
+},
+{
+"code": "P0807",
+"en": "Clutch Position Sensor A Circuit Low"
+},
+{
+"code": "P0808",
+"en": "Clutch Position Sensor A Circuit High"
+},
+{
+"code": "P0809",
+"en": "Clutch Position Sensor A Circuit Intermittent"
+},
+{
+"code": "P0810",
+"en": "Clutch Position Control Error"
+},
+{
+"code": "P0811",
+"en": "Excessive Clutch A Slippage"
+},
+{
+"code": "P0812",
+"en": "Reverse Input Circuit"
+},
+{
+"code": "P0813",
+"en": "Reverse Output Circuit"
+},
+{
+"code": "P0814",
+"en": "Transmission Range Display Circuit"
+},
+{
+"code": "P0815",
+"en": "Upshift Switch Circuit"
+},
+{
+"code": "P0816",
+"en": "Downshift Switch Circuit"
+},
+{
+"code": "P0817",
+"en": "Starter Disable Circuit/Open"
+},
+{
+"code": "P0818",
+"en": "Driveline Disconnect Switch Input Circuit"
+},
+{
+"code": "P0819",
+"en": "Up and Down Shift Switch to Transmission Range Correlation"
+},
+{
+"code": "P0820",
+"en": "Gear Lever X-Y Position Sensor Circuit"
+},
+{
+"code": "P0821",
+"en": "Gear Lever X Position Sensor 1 Circuit"
+},
+{
+"code": "P0822",
+"en": "Gear Lever Y Position Sensor 1 Circuit"
+},
+{
+"code": "P0823",
+"en": "Gear Lever X Position Sensor 1 Circuit Intermittent/Erratic"
+},
+{
+"code": "P0824",
+"en": "Gear Lever Y Position Sensor 1 Circuit Intermittent/Erratic"
+},
+{
+"code": "P0825",
+"en": "Gear Lever Push-Pull Switch (Shift Anticipate)"
+},
+{
+"code": "P0826",
+"en": "Up and Down Shift Switch Circuit"
+},
+{
+"code": "P0827",
+"en": "Up and Down Shift Switch Circuit Low"
+},
+{
+"code": "P0828",
+"en": "Up and Down Shift Switch Circuit High"
+},
+{
+"code": "P0829",
+"en": "5-6 Shift"
+},
+{
+"code": "P0830",
+"en": "Clutch Pedal Switch A Circuit"
+},
+{
+"code": "P0831",
+"en": "Clutch Pedal Switch A Circuit Low"
+},
+{
+"code": "P0832",
+"en": "Clutch Pedal Switch A Circuit High"
+},
+{
+"code": "P0833",
+"en": "Clutch Pedal Switch B Circuit"
+},
+{
+"code": "P0834",
+"en": "Clutch Pedal Switch B Circuit Low"
+},
+{
+"code": "P0835",
+"en": "Clutch Pedal Switch B Circuit High"
+},
+{
+"code": "P0836",
+"en": "Four Wheel Drive (4WD) Switch Circuit"
+},
+{
+"code": "P0837",
+"en": "Four Wheel Drive (4WD) Switch Circuit Range/Performance"
+},
+{
+"code": "P0838",
+"en": "Four Wheel Drive (4WD) Switch Circuit Low"
+},
+{
+"code": "P0839",
+"en": "Four Wheel Drive (4WD) Switch Circuit High"
+},
+{
+"code": "P0840",
+"en": "Transmission Fluid Pressure Sensor/Switch A Circuit"
+},
+{
+"code": "P0841",
+"en": "Transmission Fluid Pressure Sensor/Switch A Circuit Range/Performance"
+},
+{
+"code": "P0842",
+"en": "Transmission Fluid Pressure Sensor/Switch A Circuit Low"
+},
+{
+"code": "P0843",
+"en": "Transmission Fluid Pressure Sensor/Switch A Circuit High"
+},
+{
+"code": "P0844",
+"en": "Transmission Fluid Pressure Sensor/Switch A Circuit Intermittent"
+},
+{
+"code": "P0845",
+"en": "Transmission Fluid Pressure Sensor/Switch B Circuit"
+},
+{
+"code": "P0846",
+"en": "Transmission Fluid Pressure Sensor/Switch B Circuit Range/Performance"
+},
+{
+"code": "P0847",
+"en": "Transmission Fluid Pressure Sensor/Switch B Circuit Low"
+},
+{
+"code": "P0848",
+"en": "Transmission Fluid Pressure Sensor/Switch B Circuit High"
+},
+{
+"code": "P0849",
+"en": "Transmission Fluid Pressure Sensor/Switch B Circuit Intermittent"
+},
+{
+"code": "P0850",
+"en": "Park/Neutral Switch Input Circuit"
+},
+{
+"code": "P0851",
+"en": "Park/Neutral Switch Input Circuit Low"
+},
+{
+"code": "P0852",
+"en": "Park/Neutral Switch Input Circuit High"
+},
+{
+"code": "P0853",
+"en": "Drive Switch Input Circuit"
+},
+{
+"code": "P0854",
+"en": "Drive Switch Input Circuit Low"
+},
+{
+"code": "P0855",
+"en": "Drive Switch Input Circuit High"
+},
+{
+"code": "P0856",
+"en": "Traction Control Input Signal"
+},
+{
+"code": "P0857",
+"en": "Traction Control Input Signal Range/Performance"
+},
+{
+"code": "P0858",
+"en": "Traction Control Input Signal Low"
+},
+{
+"code": "P0859",
+"en": "Traction Control Input Signal High"
+},
+{
+"code": "P0860",
+"en": "Gear Shift Control Module A Communication Circuit"
+},
+{
+"code": "P0861",
+"en": "Gear Shift Control Module A Communication Circuit Low"
+},
+{
+"code": "P0862",
+"en": "Gear Shift Control Module A Communication Circuit High"
+},
+{
+"code": "P0863",
+"en": "TCM Communication Circuit"
+},
+{
+"code": "P0864",
+"en": "TCM Communication Circuit Range/Performance"
+},
+{
+"code": "P0865",
+"en": "TCM Communication Circuit Low"
+},
+{
+"code": "P0866",
+"en": "TCM Communication Circuit High"
+},
+{
+"code": "P0867",
+"en": "Transmission Fluid Pressure"
+},
+{
+"code": "P0868",
+"en": "Transmission Fluid Pressure Low"
+},
+{
+"code": "P0869",
+"en": "Transmission Fluid Pressure High"
+},
+{
+"code": "P0870",
+"en": "Transmission Fluid Pressure Sensor/Switch C Circuit"
+},
+{
+"code": "P0871",
+"en": "Transmission Fluid Pressure Sensor/Switch C Circuit Range/Performance"
+},
+{
+"code": "P0872",
+"en": "Transmission Fluid Pressure Sensor/Switch C Circuit Low"
+},
+{
+"code": "P0873",
+"en": "Transmission Fluid Pressure Sensor/Switch C Circuit High"
+},
+{
+"code": "P0874",
+"en": "Transmission Fluid Pressure Sensor/Switch C Circuit Intermittent"
+},
+{
+"code": "P0875",
+"en": "Transmission Fluid Pressure Sensor/Switch D Circuit"
+},
+{
+"code": "P0876",
+"en": "Transmission Fluid Pressure Sensor/Switch D Circuit Range/Performance"
+},
+{
+"code": "P0877",
+"en": "Transmission Fluid Pressure Sensor/Switch D Circuit Low"
+},
+{
+"code": "P0878",
+"en": "Transmission Fluid Pressure Sensor/Switch D Circuit High"
+},
+{
+"code": "P0879",
+"en": "Transmission Fluid Pressure Sensor/Switch D Circuit Intermittent"
+},
+{
+"code": "P0880",
+"en": "TCM Power Input Signal"
+},
+{
+"code": "P0881",
+"en": "TCM Power Input Signal Range/Performance"
+},
+{
+"code": "P0882",
+"en": "TCM Power Input Signal Low"
+},
+{
+"code": "P0883",
+"en": "TCM Power Input Signal High"
+},
+{
+"code": "P0884",
+"en": "TCM Power Input Signal Intermittent"
+},
+{
+"code": "P0885",
+"en": "TCM Power Relay Control Circuit/Open"
+},
+{
+"code": "P0886",
+"en": "TCM Power Relay Control Circuit Low"
+},
+{
+"code": "P0887",
+"en": "TCM Power Relay Control Circuit High"
+},
+{
+"code": "P0888",
+"en": "TCM Power Relay Sense Circuit"
+},
+{
+"code": "P0889",
+"en": "TCM Power Relay Sense Circuit Range/Performance"
+},
+{
+"code": "P0890",
+"en": "TCM Power Relay Sense Circuit Low"
+},
+{
+"code": "P0891",
+"en": "TCM Power Relay Sense Circuit High"
+},
+{
+"code": "P0892",
+"en": "TCM Power Relay Sense Circuit Intermittent"
+},
+{
+"code": "P0893",
+"en": "Multiple Gears Engaged"
+},
+{
+"code": "P0894",
+"en": "Transmission Component Slipping"
+},
+{
+"code": "P0895",
+"en": "Shift Time Too Short"
+},
+{
+"code": "P0896",
+"en": "Shift Time Too Long"
+},
+{
+"code": "P0897",
+"en": "Transmission Fluid Deteriorated"
+},
+{
+"code": "P0898",
+"en": "Transmission Control System MIL Request Circuit Low"
+},
+{
+"code": "P0899",
+"en": "Transmission Control System MIL Request Circuit High"
+},
+{
+"code": "P0900",
+"en": "Clutch A Actuator Control Circuit/Open"
+},
+{
+"code": "P0901",
+"en": "Clutch A Actuator Control Circuit Range/Performance"
+},
+{
+"code": "P0902",
+"en": "Clutch A Actuator Control Circuit Low"
+},
+{
+"code": "P0903",
+"en": "Clutch A Actuator Control Circuit High"
+},
+{
+"code": "P0904",
+"en": "Gate Select Position Circuit A"
+},
+{
+"code": "P0905",
+"en": "Gate Select Position Circuit A Range/Performance"
+},
+{
+"code": "P0906",
+"en": "Gate Select Position Circuit A Low"
+},
+{
+"code": "P0907",
+"en": "Gate Select Position Circuit A High"
+},
+{
+"code": "P0908",
+"en": "Gate Select Position Circuit A Intermittent"
+},
+{
+"code": "P0909",
+"en": "Gate Select Control Error"
+},
+{
+"code": "P0910",
+"en": "Gate Select Actuator Circuit/Open"
+},
+{
+"code": "P0911",
+"en": "Gate Select Actuator Circuit Range/Performance"
+},
+{
+"code": "P0912",
+"en": "Gate Select Actuator Circuit Low"
+},
+{
+"code": "P0913",
+"en": "Gate Select Actuator Circuit High"
+},
+{
+"code": "P0914",
+"en": "Gear Shift Position Circuit A"
+},
+{
+"code": "P0915",
+"en": "Gear Shift Position Circuit A Range/Performance"
+},
+{
+"code": "P0916",
+"en": "Gear Shift Position Circuit A Low"
+},
+{
+"code": "P0917",
+"en": "Gear Shift Position Circuit A High"
+},
+{
+"code": "P0918",
+"en": "Gear Shift Position Circuit A Intermittent"
+},
+{
+"code": "P0919",
+"en": "Gear Shift Position Control Error"
+},
+{
+"code": "P0920",
+"en": "Gear Shift Forward Actuator Circuit/Open"
+},
+{
+"code": "P0921",
+"en": "Gear Shift Forward Actuator Circuit Range/Performance"
+},
+{
+"code": "P0922",
+"en": "Gear Shift Forward Actuator Circuit Low"
+},
+{
+"code": "P0923",
+"en": "Gear Shift Forward Actuator Circuit High"
+},
+{
+"code": "P0924",
+"en": "Gear Shift Reverse Actuator Circuit/Open"
+},
+{
+"code": "P0925",
+"en": "Gear Shift Reverse Actuator Circuit Range/Performance"
+},
+{
+"code": "P0926",
+"en": "Gear Shift Reverse Actuator Circuit Low"
+},
+{
+"code": "P0927",
+"en": "Gear Shift Reverse Actuator Circuit High"
+},
+{
+"code": "P0928",
+"en": "Gear Shift Lock Solenoid/Actuator Control Circuit A/Open"
+},
+{
+"code": "P0929",
+"en": "Gear Shift Lock Solenoid/Actuator Control Circuit A Range/Performance"
+},
+{
+"code": "P0930",
+"en": "Gear Shift Lock Solenoid/Actuator Control Circuit A Low"
+},
+{
+"code": "P0931",
+"en": "Gear Shift Lock Solenoid/Actuator Control Circuit A High"
+},
+{
+"code": "P0932",
+"en": "Hydraulic Pressure Sensor Circuit"
+},
+{
+"code": "P0933",
+"en": "Hydraulic Pressure Sensor Range/Performance"
+},
+{
+"code": "P0934",
+"en": "Hydraulic Pressure Sensor Circuit Low"
+},
+{
+"code": "P0935",
+"en": "Hydraulic Pressure Sensor Circuit High"
+},
+{
+"code": "P0936",
+"en": "Hydraulic Pressure Sensor Circuit Intermittent"
+},
+{
+"code": "P0937",
+"en": "Hydraulic Oil Temperature Sensor Circuit"
+},
+{
+"code": "P0938",
+"en": "Hydraulic Oil Temperature Sensor Range/Performance"
+},
+{
+"code": "P0939",
+"en": "Hydraulic Oil Temperature Sensor Circuit Low"
+},
+{
+"code": "P0940",
+"en": "Hydraulic Oil Temperature Sensor Circuit High"
+},
+{
+"code": "P0941",
+"en": "Hydraulic Oil Temperature Sensor Circuit Intermittent"
+},
+{
+"code": "P0942",
+"en": "Hydraulic Pressure Unit"
+},
+{
+"code": "P0943",
+"en": "Hydraulic Pressure Unit Cycling Period Too Short"
+},
+{
+"code": "P0944",
+"en": "Hydraulic Pressure Unit Loss of Pressure"
+},
+{
+"code": "P0945",
+"en": "Hydraulic Pump Relay/Control Circuit/Open"
+},
+{
+"code": "P0946",
+"en": "Hydraulic Pump Relay/Control Circuit Range/Performance"
+},
+{
+"code": "P0947",
+"en": "Hydraulic Pump Relay/Control Circuit Low"
+},
+{
+"code": "P0948",
+"en": "Hydraulic Pump Relay/Control Circuit High"
+},
+{
+"code": "P0949",
+"en": "Auto Shift Manual Adaptive Learning Not Complete"
+},
+{
+"code": "P0950",
+"en": "Auto Shift Manual Control Circuit"
+},
+{
+"code": "P0951",
+"en": "Auto Shift Manual Control Circuit Range/Performance"
+},
+{
+"code": "P0952",
+"en": "Auto Shift Manual Control Circuit Low"
+},
+{
+"code": "P0953",
+"en": "Auto Shift Manual Control Circuit High"
+},
+{
+"code": "P0954",
+"en": "Auto Shift Manual Control Circuit Intermittent"
+},
+{
+"code": "P0955",
+"en": "Auto Shift Manual Mode Circuit"
+},
+{
+"code": "P0956",
+"en": "Auto Shift Manual Mode Circuit Range/Performance"
+},
+{
+"code": "P0957",
+"en": "Auto Shift Manual Mode Circuit Low"
+},
+{
+"code": "P0958",
+"en": "Auto Shift Manual Mode Circuit High"
+},
+{
+"code": "P0959",
+"en": "Auto Shift Manual Mode Circuit Intermittent"
+},
+{
+"code": "P0960",
+"en": "Pressure Control Solenoid A Control Circuit/Open"
+},
+{
+"code": "P0961",
+"en": "Pressure Control Solenoid A Control Circuit Range/Performance"
+},
+{
+"code": "P0962",
+"en": "Pressure Control Solenoid A Control Circuit Low"
+},
+{
+"code": "P0963",
+"en": "Pressure Control Solenoid A Control Circuit High"
+},
+{
+"code": "P0964",
+"en": "Pressure Control Solenoid B Control Circuit/Open"
+},
+{
+"code": "P0965",
+"en": "Pressure Control Solenoid B Control Circuit Range/Performance"
+},
+{
+"code": "P0966",
+"en": "Pressure Control Solenoid B Control Circuit Low"
+},
+{
+"code": "P0967",
+"en": "Pressure Control Solenoid B Control Circuit High"
+},
+{
+"code": "P0968",
+"en": "Pressure Control Solenoid C Control Circuit/Open"
+},
+{
+"code": "P0969",
+"en": "Pressure Control Solenoid C Control Circuit Range/Performance"
+},
+{
+"code": "P0970",
+"en": "Pressure Control Solenoid C Control Circuit Low"
+},
+{
+"code": "P0971",
+"en": "Pressure Control Solenoid C Control Circuit High"
+},
+{
+"code": "P0972",
+"en": "Shift Solenoid A Control Circuit Range/Performance"
+},
+{
+"code": "P0973",
+"en": "Shift Solenoid A Control Circuit Low"
+},
+{
+"code": "P0974",
+"en": "Shift Solenoid A Control Circuit High"
+},
+{
+"code": "P0975",
+"en": "Shift Solenoid B Control Circuit Range/Performance"
+},
+{
+"code": "P0976",
+"en": "Shift Solenoid B Control Circuit Low"
+},
+{
+"code": "P0977",
+"en": "Shift Solenoid B Control Circuit High"
+},
+{
+"code": "P0978",
+"en": "Shift Solenoid C Control Circuit Range/Performance"
+},
+{
+"code": "P0979",
+"en": "Shift Solenoid C Control Circuit Low"
+},
+{
+"code": "P0980",
+"en": "Shift Solenoid C Control Circuit High"
+},
+{
+"code": "P0981",
+"en": "Shift Solenoid D Control Circuit Range/Performance"
+},
+{
+"code": "P0982",
+"en": "Shift Solenoid D Control Circuit Low"
+},
+{
+"code": "P0983",
+"en": "Shift Solenoid D Control Circuit High"
+},
+{
+"code": "P0984",
+"en": "Shift Solenoid E Control Circuit Range/Performance"
+},
+{
+"code": "P0985",
+"en": "Shift Solenoid E Control Circuit Low"
+},
+{
+"code": "P0986",
+"en": "Shift Solenoid E Control Circuit High"
+},
+{
+"code": "P0987",
+"en": "Transmission Fluid Pressure Sensor/Switch E Circuit"
+},
+{
+"code": "P0988",
+"en": "Transmission Fluid Pressure Sensor/Switch E Circuit Range/Performance"
+},
+{
+"code": "P0989",
+"en": "Transmission Fluid Pressure Sensor/Switch E Circuit Low"
+},
+{
+"code": "P0990",
+"en": "Transmission Fluid Pressure Sensor/Switch E Circuit High"
+},
+{
+"code": "P0991",
+"en": "Transmission Fluid Pressure Sensor/Switch E Circuit Intermittent"
+},
+{
+"code": "P0992",
+"en": "Transmission Fluid Pressure Sensor/Switch F Circuit"
+},
+{
+"code": "P0993",
+"en": "Transmission Fluid Pressure Sensor/Switch F Circuit Range/Performance"
+},
+{
+"code": "P0994",
+"en": "Transmission Fluid Pressure Sensor/Switch F Circuit Low"
+},
+{
+"code": "P0995",
+"en": "Transmission Fluid Pressure Sensor/Switch F Circuit High"
+},
+{
+"code": "P0996",
+"en": "Transmission Fluid Pressure Sensor/Switch F Circuit Intermittent"
+},
+{
+"code": "P0997",
+"en": "Shift Solenoid F Control Circuit Range/Performance"
+},
+{
+"code": "P0998",
+"en": "Shift Solenoid F Control Circuit Low"
+},
+{
+"code": "P0999",
+"en": "Shift Solenoid F Control Circuit High"
+}
+]
